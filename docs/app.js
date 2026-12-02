@@ -16,6 +16,9 @@
   const state = {
     year: YEARS.includes(store.get("year", 2006)) ? store.get("year", 2006) : 2006,
     hearts: new Set(store.get("hearts", [])),
+    done: new Set(store.get("done", [])),          // episodes listened to the end
+    prog: store.get("prog", {}),                    // "n" or "n.part" -> seconds reached
+    last: store.get("last", null),                  // { n, part, t, at } most recent episode played
     q: "", sort: "plays", rotw: false, limit: 100, open: new Set(),
     gq: "", gopen: new Set(),
   };
@@ -57,8 +60,27 @@
     if (box && box.getBoundingClientRect().top < 0) box.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
+  // ---------- listening progress (this browser only) ----------
+  let TICK = null;
+  const pkey = (n, part) => String(n) + (part ? "." + part : "");
+  function saveProgress() {
+    store.set("done", [...state.done]); store.set("prog", state.prog); store.set("last", state.last);
+  }
+  function setLast(n, part, t) {
+    state.last = { n, part: part || 0, t: Math.floor(t || 0), at: Date.now() };
+    saveProgress();
+  }
+  function markDone(n, yes) {
+    if (yes) { state.done.add(n); for (const k of Object.keys(state.prog)) if (k.split(".")[0] === String(n)) delete state.prog[k]; }
+    else state.done.delete(n);
+    saveProgress();
+  }
+
   function mountPlayer(ep, partIdx) {
     PLAYER = null; PLAYER_ID = null;
+    clearInterval(TICK);
+    const key = pkey(ep.n, partIdx);
+    const resumeAt = state.done.has(ep.n) ? 0 : (state.prog[key] || 0);
     const box = document.getElementById("player");
     const parts = ep.v.filter((v) => !v[1].startsWith("alt"));
     const alts = ep.v.filter((v) => v[1].startsWith("alt"));
@@ -76,7 +98,26 @@
       if (ytReady) {
         box.innerHTML = '<div id="yt"></div>';
         PLAYER_ID = id;
-        PLAYER = new YT.Player("yt", { videoId: id, playerVars: { rel: 0, playsinline: 1 }, events: { onError: () => tryAt(i + 1) } });
+        const p = new YT.Player("yt", {
+          videoId: id,
+          playerVars: { rel: 0, playsinline: 1, start: resumeAt > 30 ? resumeAt : 0 },
+          events: {
+            onError: () => tryAt(i + 1),
+            onStateChange: (ev) => {
+              clearInterval(TICK);
+              if (ev.data === 1) {                       // playing: save position every 5 s
+                const save = () => {
+                  const t = Math.floor(p.getCurrentTime() || 0), d = p.getDuration() || 0;
+                  state.prog[key] = t; setLast(ep.n, partIdx, t);
+                  if (d && t > d - 90 && parts.length <= 1) { markDone(ep.n, true); updateDoneBtn(ep.n); }
+                };
+                save(); TICK = setInterval(save, 5000);
+              }
+              if (ev.data === 0 && parts.length <= 1) { markDone(ep.n, true); updateDoneBtn(ep.n); }  // ended
+            },
+          },
+        });
+        PLAYER = p;
       } else {
         PLAYER_ID = id;
         box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?rel=0" title="Trance Around The World ' + ep.n + '" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
@@ -104,7 +145,7 @@
   function tracklist(ep) {
     if (!ep.t.length) return '<p class="sub">No tracklist was found for this episode.</p>';
     let html = ep.t.some((t) => t[7] != null)
-      ? '<p class="sub seek-tip">Tap a time to jump to that track. Times from <a href="https://cuenation.com/?page=cues&amp;folder=tatw" target="_blank" rel="noopener">CueNation</a>.</p>'
+      ? '<p class="sub seek-tip">Tap a time to jump to that track.</p>'
       : "", n = 0;
     for (const hour of [1, 2]) {
       const ts = ep.t.filter((t) => t[6] === hour);
@@ -124,10 +165,32 @@
       eps.map((e) =>
         '<li><a href="#ep-' + e.n + '"' + (e.n === ep.n ? ' aria-current="true"' : "") + ">" +
         '<span class="l1"><span class="num">#' + e.n + '</span><span class="dt"' + (e.est ? ' title="Estimated air date"' : "") + ">" + esc(short(e.d)) + "</span>" +
+        (state.done.has(e.n) ? '<span class="lst" title="Listened">✓</span>' : (Object.keys(state.prog).some((k) => k.split(".")[0] === String(e.n)) || (state.last && state.last.n === e.n)) ? '<span class="lst part" title="In progress">◐</span>' : "") +
         (state.hearts.has(e.n) ? '<span class="hrt" aria-label="hearted">' + HEART + "</span>" : "") +
         (e.v.length ? "" : '<span class="nov">no video</span>') + "</span>" +
         '<span class="gst">' + (e.g ? '<span class="gl">Guest mix</span> ' + esc(e.g) : '<span class="gl">No guest mix listed</span>') + "</span>" +
         "</a></li>").join("") + "</ol></section>";
+  }
+
+  let CURRENT = 0, CURRENT_PART = 0;
+  function updateDoneBtn(n) {
+    const b = document.getElementById("done");
+    if (!b || CURRENT !== n) return;
+    const on = state.done.has(n);
+    b.setAttribute("aria-pressed", on); b.textContent = on ? "✓ Listened" : "Mark as listened";
+  }
+  function continueBar(current) {
+    const l = state.last;
+    if (!l || !EPS[l.n - 1] || l.n === current) return "";
+    const e = EPS[l.n - 1];
+    const finished = state.done.has(l.n);
+    const next = finished ? EPS.find((x) => x.n > l.n && !state.done.has(x.n) && x.v.length) : null;
+    if (finished && !next) return "";
+    const target = finished ? next : e;
+    const label = finished
+      ? "Up next: <b>#" + target.n + "</b> · " + esc(year(target.d))
+      : "Pick up where you left off: <b>#" + e.n + "</b>" + (l.t > 30 ? " · " + clock(l.t) + " in" : "") + " · " + esc(year(e.d));
+    return '<a class="continue" href="#ep-' + target.n + '"><span>' + label + '</span><span aria-hidden="true">→</span></a>';
   }
 
   function renderEpisode(n, week) {
@@ -135,6 +198,9 @@
     if (week) ({ ep, ended } = episodeForYear(state.year));
     const parts = ep.v.filter((v) => !v[1].startsWith("alt"));
     const hearted = state.hearts.has(ep.n);
+    CURRENT = ep.n; CURRENT_PART = 0;
+    const listened = state.done.has(ep.n);
+    const resume = !listened ? (state.prog[pkey(ep.n, 0)] || 0) : 0;
     const yearPills = week
       ? '<div class="pills"><span class="lbl">Rewind to</span>' + YEARS.map((y) =>
           '<button class="pill" data-year="' + y + '" aria-pressed="' + (y === state.year) + '">' + y + "</button>").join("") + "</div>"
@@ -145,12 +211,15 @@
       : "";
     const heartList = [...state.hearts].sort((a, b) => a - b);
     app.innerHTML =
+      continueBar(ep.n) +
       '<section class="ep"><div class="ep-main">' + yearPills +
       '<div class="player" id="player"></div>' + partPills +
       '<div><div class="kicker">' + (week ? "This week in " + state.year : "Episode " + ep.n) + "</div>" +
       '<div class="ep-title"><h1>Trance Around The World #' + ep.n + "</h1>" +
-      '<button class="btn heart" id="heart" aria-pressed="' + hearted + '" aria-label="' + (hearted ? "Remove from" : "Add to") + ' your hearts">' + HEART + (hearted ? "Hearted" : "Heart") + "</button></div>" +
-      '<p class="meta">Aired ' + (ep.est ? "about " : "") + "<b>" + esc(longDate(ep.d)) + "</b>" + (ep.g ? " · Guest mix: <b>" + esc(ep.g) + "</b>" : "") + "</p></div>" +
+      '<button class="btn heart" id="heart" aria-pressed="' + hearted + '" aria-label="' + (hearted ? "Remove from" : "Add to") + ' your hearts">' + HEART + (hearted ? "Hearted" : "Heart") + "</button>" +
+      '<button class="btn" id="done" aria-pressed="' + listened + '">' + (listened ? "✓ Listened" : "Mark as listened") + "</button></div>" +
+      '<p class="meta">Aired ' + (ep.est ? "about " : "") + "<b>" + esc(longDate(ep.d)) + "</b>" + (ep.g ? " · Guest mix: <b>" + esc(ep.g) + "</b>" : "") + "</p>" +
+      (resume > 30 ? '<p class="sub resume">Resuming from ' + clock(resume) + ' · <button class="linkish" id="restart">Start over</button></p>' : "") + "</div>" +
       (ended ? '<p class="note">TATW ended with #450 in Bangalore on 10 November 2012, the show that became Group Therapy 001, so 2012 plays the finale from here on.</p>' : "") +
       '<div class="row">' +
       (ep.n > 1 ? '<a class="btn" href="#ep-' + (ep.n - 1) + '">← #' + (ep.n - 1) + "</a>" : "") +
@@ -165,11 +234,19 @@
       "</div></aside></section>";
 
     mountPlayer(ep, 0);
+    document.getElementById("done").addEventListener("click", () => {
+      markDone(ep.n, !state.done.has(ep.n));
+      if (state.done.has(ep.n) && (!state.last || state.last.n === ep.n)) setLast(ep.n, 0, 0);
+      updateDoneBtn(ep.n);
+    });
+    const rs = document.getElementById("restart");
+    if (rs) rs.addEventListener("click", () => { delete state.prog[pkey(ep.n, 0)]; saveProgress(); seek(0); rs.parentElement.remove(); });
     app.querySelectorAll("[data-year]").forEach((b) => b.addEventListener("click", () => {
       state.year = +b.dataset.year; store.set("year", state.year); renderEpisode(0, true);
     }));
     app.querySelectorAll("[data-part]").forEach((b) => b.addEventListener("click", () => {
       app.querySelectorAll("[data-part]").forEach((x) => x.setAttribute("aria-pressed", x === b));
+      CURRENT_PART = +b.dataset.part;
       mountPlayer(ep, +b.dataset.part);
     }));
     document.getElementById("heart").addEventListener("click", () => {
@@ -363,6 +440,10 @@
 
   // A song link in a tracklist opens Every track filtered to that song
   app.addEventListener("click", (e) => {
+    if (e.target.closest("#ytopen")) {
+      const n = +(location.hash.match(/ep-(\d+)/) || [])[1] || CURRENT;
+      if (n) setLast(n, CURRENT_PART, state.last && state.last.n === n ? state.last.t : 0);
+    }
     const b = e.target.closest("button[data-seek]");
     if (b) { seek(+b.dataset.seek); return; }
     const a = e.target.closest("a[data-song]");
@@ -373,7 +454,7 @@
     if (location.hash === "#tracks") { e.preventDefault(); renderTracks(); }
   });
 
-  Promise.all([fetch("data/episodes.json?v=20261202c").then((r) => r.json()), fetch("data/songs.json?v=20261202c").then((r) => r.json())])
+  Promise.all([fetch("data/episodes.json?v=20261202e").then((r) => r.json()), fetch("data/songs.json?v=20261202e").then((r) => r.json())])
     .then(([eps, songs]) => {
       EPS = eps; SONGS = songs;
       for (const e of EPS) for (const t of e.t) {
