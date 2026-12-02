@@ -421,9 +421,24 @@
       "</article>";
   }
 
+  // ---------- anonymous page counts (GoatCounter) ----------
+  // Each tab and episode is counted as its own page, e.g. /ep-324, /tracks
+  function countView(h) {
+    const m = h.match(/^ep-(\d+)$/);
+    const title = m ? "Episode " + m[1] : { week: "This week", tracks: "Every track", guests: "Guest mixes", about: "About" }[h] || h;
+    document.title = title + " · TATW Time Machine";
+    let tries = 0;
+    const send = () => {
+      if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/" + h, title });
+      else if (tries++ < 20) setTimeout(send, 500);
+    };
+    send();
+  }
+
   // ---------- routing ----------
   function route() {
     const h = location.hash.slice(1) || "week";
+    countView(h);
     const m = h.match(/^ep-(\d{1,3})$/);
     const tab = m ? "" : h;
     document.querySelectorAll(".tabs a").forEach((a) => {
@@ -454,7 +469,7 @@
     if (location.hash === "#tracks") { e.preventDefault(); renderTracks(); }
   });
 
-  Promise.all([fetch("data/episodes.json?v=20261202e").then((r) => r.json()), fetch("data/songs.json?v=20261202e").then((r) => r.json())])
+  Promise.all([fetch("data/episodes.json?v=20261202f").then((r) => r.json()), fetch("data/songs.json?v=20261202f").then((r) => r.json())])
     .then(([eps, songs]) => {
       EPS = eps; SONGS = songs;
       for (const e of EPS) for (const t of e.t) {
