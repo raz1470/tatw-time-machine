@@ -55,6 +55,8 @@
     const tryAt = (i) => {
       if (i >= queue.length) return fail("This upload is no longer available on YouTube.");
       const id = queue[i][0];
+      const open = document.getElementById("ytopen");
+      if (open) open.href = "https://www.youtube.com/watch?v=" + encodeURIComponent(id);
       if (ytReady) {
         box.innerHTML = '<div id="yt"></div>';
         new YT.Player("yt", { videoId: id, playerVars: { rel: 0, playsinline: 1 }, events: { onError: () => tryAt(i + 1) } });
@@ -130,7 +132,9 @@
       '<div class="row">' +
       (ep.n > 1 ? '<a class="btn" href="#ep-' + (ep.n - 1) + '">← #' + (ep.n - 1) + "</a>" : "") +
       (ep.n < 450 ? '<a class="btn" href="#ep-' + (ep.n + 1) + '">#' + (ep.n + 1) + " →</a>" : "") +
-      (week ? "" : '<a class="btn" href="#week">This week</a>') + "</div>" +
+      (week ? "" : '<a class="btn" href="#week">This week</a>') +
+      (ep.v.length ? '<a class="btn" id="ytopen" href="#" target="_blank" rel="noopener">Open in YouTube app</a>' : "") + "</div>" +
+      (ep.v.length ? '<p class="sub yt-tip">On a phone, open it in the YouTube app to keep listening with the screen off (YouTube Premium).</p>' : "") +
       yearList(ep) + '</div><aside class="ep-side"><div class="card"><h2>Tracklist</h2>' + tracklist(ep) + "</div>" +
       '<div class="card"><h2>Your hearts</h2>' + (heartList.length
         ? '<div class="chips">' + heartList.map((h) => '<a class="chip" href="#ep-' + h + '">#' + h + " · " + year(EPS[h - 1].d) + "</a>").join("") + "</div>"

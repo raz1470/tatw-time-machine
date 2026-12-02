@@ -145,3 +145,4 @@ a.pick-t:hover { color: var(--blue); }
   .pill, .btn, .tabs a { transition: background-color 0.15s, color 0.15s; }
 }
 .pick .btn { align-self: flex-start; margin-top: 6px; }
+.yt-tip { margin: -6px 0 0; font-size: 13px; color: var(--mute); }
