@@ -373,7 +373,7 @@
     if (location.hash === "#tracks") { e.preventDefault(); renderTracks(); }
   });
 
-  Promise.all([fetch("data/episodes.json?v=20261202b").then((r) => r.json()), fetch("data/songs.json?v=20261202b").then((r) => r.json())])
+  Promise.all([fetch("data/episodes.json?v=20261202c").then((r) => r.json()), fetch("data/songs.json?v=20261202c").then((r) => r.json())])
     .then(([eps, songs]) => {
       EPS = eps; SONGS = songs;
       for (const e of EPS) for (const t of e.t) {

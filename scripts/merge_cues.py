@@ -22,7 +22,8 @@ cues = json.load(open(sys.argv[1] if len(sys.argv) > 1 else "tatw-cues.json"))
 MULTI = {301, 350, 400, 450}
 TAGS = {"record of the week": "Record of the Week", "web vote winner": "Web Vote Winner",
         "stuck in the box": "Stuck in the Box", "unsung hero": "Unsung Hero"}
-SKIP = re.compile(r"^(trance around the world|tatw).*(intro|talking|outro)|^(intro|talking|outro)$|^id\s*-?\s*id$", re.I)
+SKIP = re.compile(r"^(trance around the world|tatw).*(intro|talking|outro)|^(intro|talking|outro)$", re.I)
+IDJUNK = re.compile(r"^(id\s*id|unknown\s*unknown)$", re.I)
 
 
 def norm(s):
@@ -112,7 +113,7 @@ for n, cs in sorted(by_ep.items()):
     if not mine:
         # No tracklist in the YouTube description: use the cue sheet's
         filled_eps += 1
-        for i, (s, a, t) in enumerate(ct, 1):
+        for i, (s, a, t) in enumerate([x for x in ct if not IDJUNK.match(norm(x[1] + " " + x[2]))], 1):
             tag = ""
             m = re.search(r"\s*\[(record of the week|web ?vote winner|stuck in the box|unsung hero)\]", t, re.I)
             if m:
@@ -129,7 +130,8 @@ for n, cs in sorted(by_ep.items()):
         timed_tracks += len(ct)
         continue
     j, hits = 0, 0
-    for r in mine:
+    used = {}  # our row index -> cue index
+    for ri, r in enumerate(mine):
         target = norm(r["artist"] + " " + r["title"])
         best, best_k = 0, None
         for k in range(j, min(j + 6, len(ct))):  # look a few tracks ahead only
@@ -138,8 +140,18 @@ for n, cs in sorted(by_ep.items()):
                 best, best_k = sc, k
         if best_k is not None and best >= 70:
             r["start_s"] = ct[best_k][0]
+            used[ri] = best_k
             j = best_k + 1
             hits += 1
+    # Fill gaps by position: unmatched tracks between two matches (e.g. "Unknown - Unknown")
+    # take the unmatched cue times in the same gap, when the counts agree.
+    anchors = [(-1, -1)] + sorted(used.items()) + [(len(mine), len(ct))]
+    for (r0, c0), (r1, c1) in zip(anchors, anchors[1:]):
+        gap_r, gap_c = list(range(r0 + 1, r1)), list(range(c0 + 1, c1))
+        if gap_r and len(gap_r) == len(gap_c):
+            for ri, ci in zip(gap_r, gap_c):
+                mine[ri]["start_s"] = ct[ci][0]
+                hits += 1
     if hits:
         timed_eps += 1
         timed_tracks += hits

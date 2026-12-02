@@ -39,7 +39,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 2,18,2,Aquanauts,Deep Sea (Martin Eyerer Mix),Stuck In The Box,,,DXWjOkfLxC4,,s01905,v01954
 2,19,2,Airwave,Ladyblue,,1992 Flight,,DXWjOkfLxC4,,s00918,v01955
 3,1,1,Smith & Pledger,Forever,,Anjunabeats,,adKblZ0oNEE,17,s00314,v01956
-3,2,1,White Room,White Room,,CDr,,adKblZ0oNEE,,s00202,v00060
+3,2,1,White Room,White Room,,CDr,,adKblZ0oNEE,429,s00202,v00060
 3,3,1,4 Strings,Back to Basics,,Liquid,,adKblZ0oNEE,875,s00919,v00715
 3,4,1,Stephen Kroos,Phantazmz,,Anjunabeats,,adKblZ0oNEE,1223,s00512,v00280
 3,5,1,OceanLab,Satellite,Floris de Haan Remix,,Remix Competition Entry #1,adKblZ0oNEE,1550,s00005,v00116
@@ -187,7 +187,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 11,16,1,Sensorica,Few Days Away,John Askew Red Square Mix,KR,,A8EHerqnYuU,5785,s00513,v00730
 11,17,1,Britney Spears,Everytime,Above & Beyond's Club Mix,Jive,Web Vote Winner,A8EHerqnYuU,6155,s00205,v02031
 12,1,1,Scintilator,The Festival,,Tsunami,,mPunDckNSfA,0,s00207,v00066
-12,2,1,Unknown,Fever,,Spinnin,,mPunDckNSfA,,,
+12,2,1,Unknown,Fever,,Spinnin,,mPunDckNSfA,341,,
 12,3,1,Usual Aspect,Mr Blue,Thrillseekers Remix,Motion Music,,mPunDckNSfA,880,s01959,v02032
 12,4,1,Ferry Corsten,It's Time,Flashover Mix,Tsunami,Record of the Week,mPunDckNSfA,1321,s00935,v00737
 12,5,1,Jas van Houten,Loco Love E.P.,,Shah Records,,mPunDckNSfA,1686,s00933,v00735
@@ -196,14 +196,14 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 12,8,1,Pro Sonic,Ready 4 Life,Riley and Durant Mix,Dedicated,,mPunDckNSfA,2785,s01960,v02034
 12,9,1,Empyrial Sun,Twisted Reality,,ATCR,,mPunDckNSfA,3161,s01961,v02035
 12,10,1,Audiofreak,hed noise,,Whooptastic,,mPunDckNSfA,3555,s01962,v02036
-12,11,1,Unknown,Unknown,,,,mPunDckNSfA,,,
+12,11,1,Unknown,Unknown,,,,mPunDckNSfA,3888,,
 12,12,1,Nickleson,Yin,Solid Globe Mix,Fundemental,,mPunDckNSfA,4215,s01963,v02037
 12,13,2,8 wonders,the morning after,Thrillseekers remix,,Guest mix,mPunDckNSfA,4507,s00937,v02038
 12,14,2,George Hales,Autumn Falls,St John vs Locust Remix,,,mPunDckNSfA,4910,s01964,v02039
-12,15,2,TBA,TBA,Robert Nickson Remix,,,mPunDckNSfA,,,
+12,15,2,TBA,TBA,Robert Nickson Remix,,,mPunDckNSfA,5308,,
 12,16,2,Fractal Structure,Lost Sequence,Original Mix,,,mPunDckNSfA,5759,s01965,v02040
 12,17,2,Vascotia,Calibro,Sonicvibe Remix,,,mPunDckNSfA,6170,s01966,v02041
-12,18,2,Kyau vs. Albert,Velvet Morning,Mirco De Govia Remix,Euphonic & Anjunabeats,Ralph Kyau (Euphonic) Interview,mPunDckNSfA,,s00315,v02042
+12,18,2,Kyau vs. Albert,Velvet Morning,Mirco De Govia Remix,Euphonic & Anjunabeats,Ralph Kyau (Euphonic) Interview,mPunDckNSfA,6460,s00315,v02042
 12,19,2,Ronski Speed,E.O.S,Positive Ways Mix,Euphonic,,mPunDckNSfA,6742,s00514,v00739
 12,20,2,Randy Katana,In Silence,Txitxarro Mix,Spinnin',Web Vote Winner,mPunDckNSfA,7022,s00073,v00042
 13,1,1,Leama & Moor,Shades of Blue,,CDr,,u5n0J0fhd1M,0,s01967,v02043
@@ -217,7 +217,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 13,9,1,Menno de Jong,Guanxi,Super8 Remix,,Web Vote Winner,u5n0J0fhd1M,2806,s00072,v00741
 13,10,2,Randy Katana,One Solid Wave,Sam Sharp Mix,Reset,Guest mix,u5n0J0fhd1M,3543,s01970,v02047
 13,11,2,Mark Norman,Phantom Manor,,Black Hole,,u5n0J0fhd1M,3981,s00931,v00733
-13,12,2,Mauro Picocko,Untitled,CDR,,,u5n0J0fhd1M,,s01971,v02048
+13,12,2,Mauro Picocko,Untitled,CDR,,,u5n0J0fhd1M,4406,s01971,v02048
 13,13,2,Gleave & Johnson,Hardcore Muthaf****r,,CDR,,u5n0J0fhd1M,4792,s01972,v02049
 13,14,2,Green Martian,Ladies & Gentleman,,Bonzai,,u5n0J0fhd1M,5243,s01973,v02050
 13,15,2,Ferry Corsten,It's Time,Flashover Mix,Tsunami,,u5n0J0fhd1M,5504,s00935,v00737
@@ -245,7 +245,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 15,5,1,Arksun,Desire,,CDr,,eRhfWQe0ysY,1093,s00517,v00285
 15,6,1,Winkee,Whisper,,Unity CDr,,eRhfWQe0ysY,1376,s00319,v00284
 15,7,1,Recluse,Isle Dauphine,Probspot Remix,,,eRhfWQe0ysY,1684,s01979,v02058
-15,8,1,Unknown,Alt+F4,,CDr,Web Vote Winner,eRhfWQe0ysY,,,
+15,8,1,Unknown,Alt+F4,,CDr,Web Vote Winner,eRhfWQe0ysY,2018,,
 15,9,1,Oliver Prime,Radiance,Scratch Bandicoot Deep Mix,Reset,,eRhfWQe0ysY,2450,s00318,v02059
 15,10,1,Fractured Structure,Coloured Melody,,CDr,,eRhfWQe0ysY,2796,s01980,v02060
 15,11,2,Kosmas epsilon,shame?,,eq grey,Guest mix,eRhfWQe0ysY,3128,s01981,v02061
@@ -269,7 +269,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 16,8,1,Remy,Scrambled,,Additive,,iySXu2n0gBM,2791,s00942,v02072
 16,9,1,Rusch & Murray,The Promise,Ronski Speed Remix,Anjunabeats,,iySXu2n0gBM,3202,s00320,v00748
 16,10,2,Unknown,Searching For Substance,,CDR,Guest mix,iySXu2n0gBM,3726,,
-16,11,2,Tilt,Unknown,,Lost Language,,iySXu2n0gBM,,,
+16,11,2,Tilt,Unknown,,Lost Language,,iySXu2n0gBM,4196,,
 16,12,2,Unknown,Over Again,,CDR,,iySXu2n0gBM,4561,,
 16,13,2,Space Manouvres Remix,,,White,,iySXu2n0gBM,4940,s01991,v02073
 16,14,2,Powerplant,Gold,Probspot Mix,CDr,,iySXu2n0gBM,5409,s01992,v02074
@@ -337,7 +337,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 20,2,1,Endre,I Kill For You,Original Mix,Anjunabeats,,lA8_CTJ9CH8,528,s00074,v00122
 20,3,1,Miika Kuisma,Sonic Kiss,,JooF,,lA8_CTJ9CH8,995,s00211,v00069
 20,4,1,Ridgewalkers Feat. El,Find,Andy Moor Remix,CDr,Record of the Week,lA8_CTJ9CH8,1371,s00011,v00018
-20,5,1,Unknown,Life,,CDr,,lA8_CTJ9CH8,,,
+20,5,1,Unknown,Life,,CDr,,lA8_CTJ9CH8,1785,,
 20,6,1,Above & Beyond,No One On Earth,Above & Beyond's San Francisco Mix,Anjunabeats,,lA8_CTJ9CH8,2244,s00003,v00752
 20,7,1,Cyclone,Riviera,,Fundamental,,lA8_CTJ9CH8,2605,s00209,v00121
 20,8,1,Factoria,Twisting Free,,CDr,,lA8_CTJ9CH8,2987,s00519,v00753
@@ -357,7 +357,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 21,2,1,Vadim Zhukov,Exit,Robert Nickson Remix,Armada,,dV-uYWIdKjU,307,s02019,v02122
 21,3,1,Filterheads,Yimanya,,CDr,,dV-uYWIdKjU,653,s00951,v00755
 21,4,1,Miika Kuisma,Sonic Kiss,,JooF,Record of the Week,dV-uYWIdKjU,1024,s00211,v00069
-21,5,1,Unknown,Life,,CDr,,dV-uYWIdKjU,,,
+21,5,1,Unknown,Life,,CDr,,dV-uYWIdKjU,1437,,
 21,6,1,Above & Beyond,No One On Earth,Above & Beyond's San Francisco Mix,Anjunabeats,,dV-uYWIdKjU,1885,s00003,v00752
 21,7,1,Cyclone,Riviera,,Fundamental,,dV-uYWIdKjU,2239,s00209,v00121
 21,8,1,Probspot,TV Dinner,,Armada,,dV-uYWIdKjU,2643,s02020,v02123
@@ -392,7 +392,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 22,16,2,Sam Sharp,Deep,,Spinnin,,uChpcBaW5sY,5927,s00520,v00286
 22,17,2,Alt+F4,Alt+F4,,AnjunaDigital,Web Vote Winner,uChpcBaW5sY,6162,s00075,v00070
 22,18,2,Paul van Dyk,Autumn,Matthew Adams Remix,CDr,,uChpcBaW5sY,6597,s02032,v02139
-22,19,2,Above & Beyond,Surrender,,Anjunabeats,,uChpcBaW5sY,,s02033,v02140
+22,19,2,Above & Beyond,Surrender,,Anjunabeats,,uChpcBaW5sY,7048,s02033,v02140
 24,1,1,Dido,Sand In My Shoes,Above & Beyond's UV Mix,Nettwerk,,PMWLqfcbw74,16,s00104,v00125
 24,2,1,Rico Soarez,TV Dinner,,ASOT,,PMWLqfcbw74,485,s02034,v02141
 24,3,1,Stephen J. Kroos,Instamatick,,Anjunabeats,,PMWLqfcbw74,982,s00326,v00124
@@ -438,7 +438,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 26,6,1,Signum,The Timelord,Signum's spectral balance mix,ASOT,,2bG28bGk-Ig,2067,s00329,v02155
 26,7,1,Rio Addicts,Crossroads,Original Mix,Electronic Elements,,2bG28bGk-Ig,2539,s00525,v02156
 26,8,1,Active Sight,Out Of Our Lives,,CDr,,2bG28bGk-Ig,2927,s00213,v00072
-26,9,2,Unknown,Unknown,,White,Guest mix,2bG28bGk-Ig,,,
+26,9,2,Unknown,Unknown,,White,Guest mix,2bG28bGk-Ig,3361,,
 26,10,2,Kyau vs. Albert,Not With You,Ronski Speed Dub Mix,Euphonic,,2bG28bGk-Ig,3880,s00323,v02157
 26,11,2,Inertia,The Emerald,,Discover,,2bG28bGk-Ig,4197,s02043,v02158
 26,12,2,Sander van Doorn,Punk'd,SVD Mix,White,,2bG28bGk-Ig,4650,s00103,v00065
@@ -473,7 +473,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 28,5,1,Nikola Gala,Subterra,,,,KwGF1f2FUvM,1668,s02047,v02165
 28,6,1,Redanka,Waves,,,,KwGF1f2FUvM,2084,s00331,v00291
 28,7,1,Super8,Cre8,,,Web Vote Winner,KwGF1f2FUvM,2471,s00076,v00071
-28,8,1,Bossanova,Stone Cold,Agnelli & Nelson Remix,,,KwGF1f2FUvM,,s00527,v02166
+28,8,1,Bossanova,Stone Cold,Agnelli & Nelson Remix,,,KwGF1f2FUvM,2933,s00527,v02166
 28,9,1,Active Sight,Out of Our Lives,,,,KwGF1f2FUvM,3377,s00213,v00072
 28,10,2,Starkid,Crayons,Leama & Moor Mix,Release,Guest mix,KwGF1f2FUvM,3719,s00327,v00287
 28,11,2,Elevation,Largo,Mark Otten Mix,ASOT,,KwGF1f2FUvM,4194,s02048,v02167
@@ -514,13 +514,13 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 30,9,1,Adam Sheridan,Another Tomorrow,,CDr,,aGqfyaM4Hjw,3467,s00965,v00771
 30,10,2,Paul van Dyk and Peter Heppner,Wir Sind Wir,Pvd Club Mix,,Guest mix,aGqfyaM4Hjw,3914,s02055,v02181
 30,11,2,Robert Gitelman,Children Of The Sun,,,,aGqfyaM4Hjw,4328,s02056,v02182
-30,12,2,Untitled,Spin,,,,aGqfyaM4Hjw,,s02057,v02183
+30,12,2,Untitled,Spin,,,,aGqfyaM4Hjw,4598,s02057,v02183
 30,13,2,Floyd,Any Given Day,Dave Joy Remix,,,aGqfyaM4Hjw,5062,s02058,v02184
 30,14,2,Techno Punk,Energize,Pvd Remix,,,aGqfyaM4Hjw,5380,s02059,v02185
 30,15,2,Redanka,Waves,Unimatrix Dub,CDr,,aGqfyaM4Hjw,5639,s00331,v02186
 30,16,2,Probspot,Midnight,,Lost Language,,aGqfyaM4Hjw,6054,s02060,v02187
 30,17,2,P.O.S,Gravity,,AnjunaDigital,Web Vote Winner,aGqfyaM4Hjw,6371,s00012,v00043
-30,18,2,Bossanova,Stone Cold,,Tsunami,,aGqfyaM4Hjw,,s00527,v00772
+30,18,2,Bossanova,Stone Cold,,Tsunami,,aGqfyaM4Hjw,6718,s00527,v00772
 31,1,1,Koala,Fantasy,,CDr,,osFSgzq9lpI,,s02061,v02188
 31,2,1,Gabriel & Dresden,Portobello,,CDr,,osFSgzq9lpI,0,s02062,v02189
 31,3,1,Yilmaz Altahan,Eighties,,CDr,,osFSgzq9lpI,242,s00150,v00293
@@ -533,8 +533,8 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 31,10,2,Deep Orbit,Air,Genix Remix,KYR,Guest mix,osFSgzq9lpI,3005,s00949,v02191
 31,11,2,Recluse,Emotional Void,,Deep Blue UK,,osFSgzq9lpI,3398,s00966,v02192
 31,12,2,Solarstone+Scott Bond,Red Line Highway,,MIE,,osFSgzq9lpI,3730,s00967,v02193
-31,13,2,Unknown,Unknown,,,,osFSgzq9lpI,,,
-31,14,2,Alex Morph,Unification,,CDr,,osFSgzq9lpI,,s02064,v02194
+31,13,2,Unknown,Unknown,,,,osFSgzq9lpI,4165,,
+31,14,2,Alex Morph,Unification,,CDr,,osFSgzq9lpI,4555,s02064,v02194
 31,15,2,Airwave,Last Flight to Gaia,,Bonzai Progressive,,osFSgzq9lpI,4814,s00962,v00768
 31,16,2,P.O.S,Gravity,AnjunaDigital) C,,Web Vote Winner,osFSgzq9lpI,5225,s00012,v02195
 31,17,2,Super8,Cre8,Mirco de Govia Remix,Anjunabeats) C,,osFSgzq9lpI,5573,s00076,v00769
@@ -543,7 +543,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 33,1,1,Hiratzka & Kazell,Venice Dawn,,SR2 Music,,mfGs6BTMvY8,15,s00528,v00294
 33,2,1,Avanto,The Flute,,Electric Sauna Records,,mfGs6BTMvY8,530,s00968,v02196
 33,3,1,3XM,Calculator/Avalanche,,Red Silver Recordings,,mfGs6BTMvY8,921,s02065,v02197
-33,4,1,Unknown,Unknown,,,Record of the Week,mfGs6BTMvY8,,,
+33,4,1,Unknown,Unknown,,,Record of the Week,mfGs6BTMvY8,1237,,
 33,5,1,Mike Koglin vs JFK,Relentless,,Noys,,mfGs6BTMvY8,1689,s00522,v00763
 33,6,1,Tiesto,Ancient History,,Nebula,,mfGs6BTMvY8,2133,s00969,v00773
 33,7,1,Big Top,Sub,,CDr,,mfGs6BTMvY8,2539,s02066,v02198
@@ -560,22 +560,22 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 33,18,2,Mike Koglin,Silence,2005 Remake,NOYS,,mfGs6BTMvY8,6844,s00971,v02204
 34,1,1,P.O.S.,Gravity,Arksun Mix,,,csRHUOipLAM,11,s00012,v00774
 34,2,1,Robert Nickson,Twisted By Design,,,,csRHUOipLAM,540,s02071,v02205
-34,3,1,Unknown,Unknown,,,,csRHUOipLAM,,,
+34,3,1,Unknown,Unknown,,,,csRHUOipLAM,998,,
 34,4,1,Yilmaz Altanhan,Eighties,Record Of The Week,,Record of the Week,csRHUOipLAM,1452,s00150,v02206
 34,5,1,Leama & Moor,Shades Of Red,,,,csRHUOipLAM,1834,s02072,v02207
-34,6,1,ID,,,,,csRHUOipLAM,,,
+34,6,1,ID,,,,,csRHUOipLAM,2583,,
 34,7,1,ID,,,,,csRHUOipLAM,,,
 34,8,1,Ridgewalkers feat El,Find,Andy Moor Remix,,,csRHUOipLAM,2992,s00011,v00018
 34,9,1,Mike Koglin,Silence,,2005 Remake,,csRHUOipLAM,3373,s00971,v02208
-34,10,2,ID,,,,Guest mix,csRHUOipLAM,,,
+34,10,2,ID,,,,Guest mix,csRHUOipLAM,3802,,
 34,11,2,Tilt,12,Orkidea Remix,,,csRHUOipLAM,4188,s00529,v02209
 34,12,2,Mirco de Govia,Voller Sterne,Super8 Remix,,,csRHUOipLAM,4575,s00328,v00288
 34,13,2,Young Parisians feat. Ben Lost,Jump The Next Train,Kyau Vs. Albert Remix,,,csRHUOipLAM,4919,s00216,v00129
-34,14,2,ID,,,,,csRHUOipLAM,,,
+34,14,2,ID,,,,,csRHUOipLAM,5278,,
 34,15,2,Art Of Trance,Mongoose,Tek^Tonik Remix,,,csRHUOipLAM,5586,s00215,v00074
 34,16,2,Miika Kuisma,Twisted,Miika's Alternative Mix,,,csRHUOipLAM,5993,s00332,v00128
 34,17,2,Ferry Corsten,Holding On (Above & Beyond Remix),Web Vote Winner,,,csRHUOipLAM,6322,s02073,v02210
-34,18,2,ID,,,,,csRHUOipLAM,,,
+34,18,2,ID,,,,,csRHUOipLAM,6735,,
 35,1,1,Young Parisians Feat. Ben Lost,Jump The Next Train,Kyau vs Albert Remix,Euphonic,,pT3Y9klFCIU,14,s00216,v00129
 35,2,1,Primo Lux,Flame,,,,pT3Y9klFCIU,446,s02074,v02211
 35,3,1,White Room,Someday,,Womb,,pT3Y9klFCIU,877,s02075,v02212
@@ -583,7 +583,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 35,5,1,Kyau vs Albert,Made of Sun,,Euphonic,,pT3Y9klFCIU,1771,s00047,v00775
 35,6,1,Alt F4,Alt F4,,Anjunabeats,,pT3Y9klFCIU,2027,s02076,v02213
 35,7,1,Sean Walsh,Time Lapse,,Gesture Music,,pT3Y9klFCIU,2418,s02077,v02214
-35,8,1,Unknown,Unknown,,CDR,,pT3Y9klFCIU,,,
+35,8,1,Unknown,Unknown,,CDR,,pT3Y9klFCIU,2794,,
 35,9,1,Yimaz Altanhan,80's,,CDR,,pT3Y9klFCIU,3286,s00972,v02215
 35,10,2,Rene Amesz,I Love Sex,,Deep Focus,Guest mix,pT3Y9klFCIU,3617,s02078,v02216
 35,11,2,Plastique Vision & MOS,Toyz in Panic,,Unsigned,,pT3Y9klFCIU,4023,s02079,v02217
@@ -595,7 +595,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 35,17,2,Questia,Crystal Clouds,,ASOT,Stuck in the Box,pT3Y9klFCIU,6272,s02084,v02222
 35,18,2,Solid Globe,Malgosia - The Theme,,Fundamental,,pT3Y9klFCIU,6707,s02085,v02223
 36,1,1,Rowan Blades & Chris Lake,Filth,Greed is Evil Mix,Alternative Route,,SuxgS0NtN4c,11,s00973,v00776
-36,2,1,Unknown,Unknown,,,,SuxgS0NtN4c,,,
+36,2,1,Unknown,Unknown,,,,SuxgS0NtN4c,329,,
 36,3,1,Kyau vs. Albert,Made of Sun,KvA Hard Dub,CDr,,SuxgS0NtN4c,824,s00047,v02224
 36,4,1,Activa,In Essence,Matt Hardwick vs. Smith & Pledger Remix,Somatic Sense,Record of the Week,SuxgS0NtN4c,1165,s00531,v00296
 36,5,1,P.O.S,Gravity,Arksun Remix,AnjunaDigital,,SuxgS0NtN4c,1567,s00012,v00774
@@ -623,7 +623,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 38,9,1,P.O.S,Gravity,,AnjunaDigital,,XNbRUIYXquE,,s00012,v00043
 38,10,2,Sayla,Second Thought,Octagen Remix,Dedicated,Will be added soon.,XNbRUIYXquE,2954,s02092,v02236
 38,11,2,Activa,In Essence,Matt Hardwick vs. Smith & Pledger Remix,,,XNbRUIYXquE,3330,s00531,v00296
-38,12,2,Untitled,Untitled,,,Web Vote Winner,XNbRUIYXquE,,s00151,v00044
+38,12,2,Untitled,Untitled,,,Web Vote Winner,XNbRUIYXquE,3682,s00151,v00044
 38,13,2,Rowan Blade & Chris Lake,Filth,Greed is Evil Mix,Alternative Route,,XNbRUIYXquE,4178,s00973,v00776
 38,14,2,Ozgur Can,Irony,,White Label,,XNbRUIYXquE,4531,s02093,v02237
 39,1,1,Saltlake,Sunset Highway,,Dedicated,,n6y1-3iR6fw,16,s02094,v02238
@@ -639,14 +639,14 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 39,11,2,Andrew Bennet,Ocean Drive,Probspot Remix,CDR,,n6y1-3iR6fw,4103,s02100,v02245
 39,12,2,Leonid Rudenko,Solo On My Soul,,CDR,,n6y1-3iR6fw,4434,s02101,v02246
 39,13,2,Antares,Rose Garden,,CDR,,n6y1-3iR6fw,4809,s02102,v02247
-39,14,2,Untitled,Hypnowaves,,Electric Sauna,,n6y1-3iR6fw,,s02103,v02248
+39,14,2,Untitled,Hypnowaves,,Electric Sauna,,n6y1-3iR6fw,5249,s02103,v02248
 39,15,2,Vincent de Moor pres. Flashbang,Energy Reflect,,Yakuza,,n6y1-3iR6fw,5700,s00532,v00297
 39,16,2,Kyau vs. Albert,Made Of Sun,Kyau vs. Albert Hard Dub,Anjunabeats,,n6y1-3iR6fw,6136,s00047,v00778
 39,17,2,Activa,In Essence,Matt Hardwick vs. Smith & Pledger Remix,,Web Vote Winner,n6y1-3iR6fw,6455,s00531,v00296
 39,18,2,Mike Shiver & Elevation,Hurricane,,Captured,,n6y1-3iR6fw,6856,s00976,v02249
 39,19,2,Eelke Kleijn,Enchanted,,CDR,,n6y1-3iR6fw,7212,s02104,v02250
 41,1,1,Peaktwins,Hypnowaves,Castaneda Remix,Elektrik Sauna,,TZYhWTY6i94,10,s02105,v02251
-41,2,1,Airwave,Lady Blue,Live Mix,Banshee Worx,,TZYhWTY6i94,,s02106,v02252
+41,2,1,Airwave,Lady Blue,Live Mix,Banshee Worx,,TZYhWTY6i94,515,s02106,v02252
 41,3,1,Vincent de Moor pres. Flashbang,Energy Reflect,,Yakuza,,TZYhWTY6i94,891,s00532,v00297
 41,4,1,Audioholics,External Key,,Electronic Elements,Record of the Week,TZYhWTY6i94,1289,s02107,v02253
 41,5,1,Dominic Plaza,Sounds Rushing,David West Remix,CDr,,TZYhWTY6i94,1577,s02108,v02254
@@ -660,7 +660,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 41,13,2,Tiesto,Ancient History,,Nebula,,TZYhWTY6i94,4524,s00969,v00773
 41,14,2,Lamoen,Increase,Original Mix] Silicon,,,TZYhWTY6i94,4676,s02114,v02261
 41,15,2,Cosmic v Freefall,Skydive,2004,W/L,,TZYhWTY6i94,5031,s02115,v02262
-41,16,2,Unknown,Unknown,,CDr,,TZYhWTY6i94,,,
+41,16,2,Unknown,Unknown,,CDr,,TZYhWTY6i94,5441,,
 41,17,2,Solar Factor,Global Getaways,,Banshee Worx,,TZYhWTY6i94,5941,s02116,v02263
 41,18,2,Kyau vs. Albert,Falling Anywhere,,Anjunabeats,Web Vote Winner,TZYhWTY6i94,6279,s00334,v00298
 41,19,2,Zage,Evolution 404,,CDr,,TZYhWTY6i94,6676,s02117,v02264
@@ -672,7 +672,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 42,6,1,OceanLab,Satellite,Floris de Haan mix,Nu Life,,uyc9YCdhLkw,1800,s00005,v00116
 42,7,1,Whirlpool,Under the Sun,Solarstone Remix,Deep Blue,,uyc9YCdhLkw,2045,s00312,v00720
 42,8,1,Planisphere,Symphotek,,Green Martian,,uyc9YCdhLkw,2529,s00206,v00064
-42,9,1,Yimaz Altanhan,80's,Ozcar Can Mix,Anjunabeats,,uyc9YCdhLkw,,s00972,v02265
+42,9,1,Yimaz Altanhan,80's,Ozcar Can Mix,Anjunabeats,,uyc9YCdhLkw,2901,s00972,v02265
 42,10,1,Matt Hardwick vs Smith & Pledger,Connected,,Anjunabeats,,uyc9YCdhLkw,3198,s00147,v00061
 42,11,1,Signum,Timelord,,ASOT,,uyc9YCdhLkw,3565,s00953,v00756
 42,12,1,Tilt,Twelve,,Lost Language,,uyc9YCdhLkw,4101,s00214,v00073
@@ -682,7 +682,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 42,16,1,Ridgewalkers Feat. El,Find,Andy Moor Remix,Baroque,,uyc9YCdhLkw,5346,s00011,v00018
 42,17,1,Randy Katana,In-Silence,Txitxarro Mix,Reset,,uyc9YCdhLkw,5621,s00073,v00042
 42,18,1,Art of Trance,Mongoose,tek^tonik Remix,Platipus,,uyc9YCdhLkw,6055,s00215,v00074
-42,19,1,White Room,White Room,,Liquid Asset,,uyc9YCdhLkw,,s00202,v00060
+42,19,1,White Room,White Room,,Liquid Asset,,uyc9YCdhLkw,6375,s00202,v00060
 42,20,1,Above & Beyond,No One On Earth,Gabriel & Dresden Remix,Anjunabeats,,uyc9YCdhLkw,6809,s00003,v00130
 43,1,1,Above & Beyond pres. Tranquility Base,Getting Away,Original Mix,,,q3IFVGbFumo,0,s00218,v00299
 43,2,1,DT8 Project feat. Andrea Britton,Winter,Max Graham Sidechain Remix,,,q3IFVGbFumo,423,s02118,v02266
@@ -690,7 +690,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 43,4,1,Ridgewalkers feat. El,Find,Kyau vs. Albert Remix,,Record of the Week,q3IFVGbFumo,1307,s00011,v00782
 43,5,1,Ross Essenhiem,All In The Past,,,,q3IFVGbFumo,1778,s02120,v02268
 43,6,1,Oliver Prime,Mind Games,,,,q3IFVGbFumo,2251,s02121,v02269
-43,7,1,ID,ID,,Record Label won't let A&B name the track,,q3IFVGbFumo,,,
+43,7,1,ID,ID,,Record Label won't let A&B name the track,,q3IFVGbFumo,2710,,
 43,8,1,M.I.K.E. pres. E-Tronic,The Glass House,,,,q3IFVGbFumo,3140,s02122,v02270
 43,9,2,Motive feat. Abagale Fisher,ABE,,,Guest mix,q3IFVGbFumo,3452,s02123,v02271
 43,10,2,Espen & Stian,Comatoast,Original Mix,,,q3IFVGbFumo,3750,s02124,v02272
@@ -703,7 +703,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 43,17,2,Vector 13,G.H.L.I.S.,Smith & Pledger Remix,,,q3IFVGbFumo,6517,s02128,v02277
 46,1,1,Firewall,Sincere,Smith & Pledger Remix,,,J9KtS_yaTPQ,14,s00335,v00300
 46,2,1,LSG,Netherworld 2005,Oliver Prime Remix,JOOF,,J9KtS_yaTPQ,389,s02129,v02278
-46,3,1,Unknown,Unknown,,,,J9KtS_yaTPQ,,,
+46,3,1,Unknown,Unknown,,,,J9KtS_yaTPQ,848,,
 46,4,1,Lustral,Everytime,Pig & Dan Mix,Audiojelly,Record of the Week,J9KtS_yaTPQ,1160,s00533,v02279
 46,5,1,Ross Assenheim,In The Past,,NOYS,,J9KtS_yaTPQ,1586,s02130,v02280
 46,6,1,Sander van Doorn,Bling Bling,,Spinnin',,J9KtS_yaTPQ,2045,s00978,v00784
@@ -764,9 +764,9 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 50,6,1,John C,Masada Sunrise,,CDR,,M7BaSZsrA58,2136,s02148,v02309
 50,7,1,Audiomagnetics,Ghetto Blasta Deluxe,,Little Mountain Records,,M7BaSZsrA58,2540,s02149,v02310
 50,8,1,Holderman,Left/Right Switch,,CDR,,M7BaSZsrA58,2861,s00540,v00303
-50,9,2,Lumon,Untitled,,CDr,Guest mix,M7BaSZsrA58,,s02150,v02311
+50,9,2,Lumon,Untitled,,CDr,Guest mix,M7BaSZsrA58,3194,s02150,v02311
 50,10,2,Forehard,Kabus 8,,CDr,,M7BaSZsrA58,3678,s02151,v02312
-50,11,2,Unknown,Circulation,,CDr,,M7BaSZsrA58,,,
+50,11,2,Unknown,Circulation,,CDr,,M7BaSZsrA58,3928,,
 50,12,2,Eye Wall,Bad Deal,,Armada,,M7BaSZsrA58,4346,s00152,v02313
 50,13,2,Sundawner,Sorrow,Cosmicman Remix,Monster Tunes,,M7BaSZsrA58,4666,s00986,v02314
 50,14,2,Filo & Peri feat Kathleen Fisher,Closer Now,Whiteroom Mix,Empire State,,M7BaSZsrA58,5106,s02152,v02315
@@ -792,12 +792,12 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 51,15,1,Knarf FC,Fortune,Electrokid & Dave Lambert Remix,CDR,,_zw-jGCx60E,5591,s02158,v02323
 51,16,1,Holderman,Left/Right Switch,,CDR,Web Vote Winner,_zw-jGCx60E,5867,s00540,v00303
 51,17,1,Tribal Jedi Feat. Wve,Dark Reveal,Dub,KYR Records,,_zw-jGCx60E,6160,s02159,v02324
-51,18,1,Varian,Trust Me,,Varian Music,,_zw-jGCx60E,,s00989,v00794
+51,18,1,Varian,Trust Me,,Varian Music,,_zw-jGCx60E,6540,s00989,v00794
 52,1,1,Niklas Harding pres. Arcane,Blue Circles,,CDR,,tpT75BBxVpw,37,s00990,v00795
 52,2,1,Thomas Datt,Alone,Inertia Mix,Discover,,tpT75BBxVpw,446,s00336,v00132
 52,3,1,Deepwide,Gorgeous,,CDR,,tpT75BBxVpw,862,s02160,v02325
 52,4,1,Super8 + DJ Tab,First Aid,,Anjunabeats,Record of the Week,tpT75BBxVpw,1212,s00219,v00796
-52,5,1,Unknown,Unknown,,,,tpT75BBxVpw,,,
+52,5,1,Unknown,Unknown,,,,tpT75BBxVpw,1611,,
 52,6,1,Above & Beyond pres. Tranquility Base,Getting Away,Leama & Moor Remix,Anjunabeats,,tpT75BBxVpw,1905,s00218,v00797
 52,7,1,Antech,Home,Sammy S 10am Trance Mix,CDR,,tpT75BBxVpw,2342,s00985,v02326
 52,8,1,Armin van Buuren,Birth Of An Angel,,Armind,,tpT75BBxVpw,2766,s00991,v00798
@@ -814,16 +814,16 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 52,19,2,Varian,Trust Me,,CDR,,tpT75BBxVpw,6800,s00989,v00794
 53,1,1,Super8 + DJ Tab,First Aid,Perry O'Neil Remix,Anjunabeats,,y4Pi7Eicrac,47,s00219,v00305
 53,2,1,Arizona vs. Passiva,Halo,Danjo & Styles Remix,Dedicated,,y4Pi7Eicrac,478,s02163,v02331
-53,3,1,Unknown,Unknown,,,,y4Pi7Eicrac,,,
+53,3,1,Unknown,Unknown,,,,y4Pi7Eicrac,921,,
 53,4,1,Purple Haze,Adrenaline,,Spinnin',Record of the Week,y4Pi7Eicrac,1221,s00993,v00801
 53,5,1,Ljungqvist,People I Used To Know,,CDR,,y4Pi7Eicrac,1695,s02164,v02332
 53,6,1,Solead,Solid,,Erase Records,,y4Pi7Eicrac,2033,s02165,v02333
 53,7,1,Above & Beyond pres. Tranquility Base,Getting Away,Leama & Moor Remix,Anjunabeats,,y4Pi7Eicrac,2462,s00218,v00797
-53,8,1,Ryan G vs. Fillmore,Untitled,Mystery Islands Remix,CDR,,y4Pi7Eicrac,,s00994,v00802
+53,8,1,Ryan G vs. Fillmore,Untitled,Mystery Islands Remix,CDR,,y4Pi7Eicrac,2870,s00994,v00802
 53,9,1,Thomas Datt,Alone,Inertia Mix,Discover,,y4Pi7Eicrac,3235,s00336,v00132
 53,10,2,Ronski Speed & Sebastian Sand,Sole Survivor,Sebastian Sand Mix,,Guest mix,y4Pi7Eicrac,3655,s00543,v02334
 53,11,2,Ronski Speed,The Lights,,,,y4Pi7Eicrac,3878,s00995,v00803
-53,12,2,Unknown,Blackout,Unknown Remix,,,y4Pi7Eicrac,,,
+53,12,2,Unknown,Blackout,Unknown Remix,,,y4Pi7Eicrac,4212,,
 53,13,2,Ronski Speed,2Day,,,,y4Pi7Eicrac,4492,s00992,v00800
 53,14,2,Mirco de Govia & Ronski Speed,Asarja,Ronski Speed Mix,,,y4Pi7Eicrac,4821,s00534,v02335
 53,15,2,Ronski Speed,I.C.,,,,y4Pi7Eicrac,5195,s02166,v02336
@@ -849,7 +849,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 54,15,2,Armin van Buuren,Birth of an Angel,,Armind,,y_r91PXi8VE,5056,s00991,v00798
 54,16,2,Shiodome,Arena,Sugamo Remix,2 Tribe Records,,y_r91PXi8VE,5416,s02173,v02347
 54,17,2,Super8 + DJ Tab,First Aid,Perry O'Neil Remix,Anjunabeats,,y_r91PXi8VE,5607,s00219,v00305
-54,18,2,Ryan G vs. Fillmore,Untitled,Mystery Islands Remix,,Web Vote Winner,y_r91PXi8VE,,s00994,v00802
+54,18,2,Ryan G vs. Fillmore,Untitled,Mystery Islands Remix,,Web Vote Winner,y_r91PXi8VE,5972,s00994,v00802
 54,19,2,Locust,Aerospace,Probspot Remix,Motion,,y_r91PXi8VE,6308,s00999,v00805
 54,20,2,Thomas Datt,Alone,Inertia Mix,Discover,,y_r91PXi8VE,6770,s00336,v00132
 56,1,1,4 Strings,Sunrise,,Spinnin',,LkfkhtRRYsw,15,s00546,v02348
@@ -871,7 +871,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 56,17,1,Zirenz,Utopia,Gavyn Mytchel Remix,CDR,,LkfkhtRRYsw,6488,s00997,v02355
 56,18,1,Classified Project,Starlight Chaser,Agnelli & Nelson Remix,Mondo,,LkfkhtRRYsw,6816,s00996,v02356
 57,1,1,Tek^Tonik,Shine,,,Above & Beyond First Hour,h88upo0l4g4,0,s01000,v00806
-57,2,1,Unknown,Unknown,,,,h88upo0l4g4,,,
+57,2,1,Unknown,Unknown,,,,h88upo0l4g4,430,,
 57,3,1,Digital Blues,Definition,,,,h88upo0l4g4,781,s00987,v00792
 57,4,1,Matt Darey,Liberation 2005,,,,h88upo0l4g4,1119,s01001,v00807
 57,5,1,Sublunar,Sanctuary,Antidote Remix,,,h88upo0l4g4,1557,s02180,v02357
@@ -969,7 +969,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 62,8,1,Agnelli & Nelson,Shiver,,Xtravaganza,,LOvPxkifFo8,2411,s00549,v02409
 62,9,1,Menno de Jong,Tundra,,,,LOvPxkifFo8,2786,s00221,v00135
 62,10,2,Niklas Harding & Tyu,Butterfly Effect,Lucas & Beltram Mix,Varian Records,Guest mix,LOvPxkifFo8,3165,s00550,v02410
-62,11,2,Unknown,Unknown,,,,LOvPxkifFo8,,,
+62,11,2,Unknown,Unknown,,,,LOvPxkifFo8,3549,,
 62,12,2,Lucas & Beltram,Trust Me,Ava Mea Remix,Anjunabeats,,LOvPxkifFo8,4022,s00220,v00133
 62,13,2,Varian,Endless Desire,Mark Otten Energetic Remix,Varian Records,,LOvPxkifFo8,4360,s02221,v02411
 62,14,2,Blackwatch,Loveless,,CDr,,LOvPxkifFo8,4822,s02222,v02412
@@ -999,14 +999,14 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 64,1,1,Menno de Jong,Tundra,,CDR,,XjwFpGalmwI,0,s00221,v00135
 64,2,1,Lange vs. Gareth Emery,X Equal,,Lange Recordings,,XjwFpGalmwI,390,s01015,v00820
 64,3,1,Mike Koglin vs. Jono Grant,Sequential,,Anjunabeats,,XjwFpGalmwI,670,s00048,v00020
-64,4,1,Unknown,Unknown,,CDR,Record of the Week,XjwFpGalmwI,,,
+64,4,1,Unknown,Unknown,,CDR,Record of the Week,XjwFpGalmwI,1013,,
 64,5,1,Max Graham,Automatic Weapon,,CDr,,XjwFpGalmwI,1366,s02231,v02421
 64,6,1,Above & Beyond with Andy Moor,Air For Life,Airwave Remix,Anjunabeats,,XjwFpGalmwI,1798,s00010,v02422
 64,7,1,Kenny Hayes,Daybreaker,Signum Instrumental remix,Turbulence,,XjwFpGalmwI,2151,s00551,v00309
 64,8,1,Miikka Leinonen,Calm Waters,,CDR,,XjwFpGalmwI,2546,s01016,v00821
 64,9,1,Kenneth Thomas & Mike Skye,Varekai,Alt+F4's Blue Screen Remix,Alter Ego Records,,XjwFpGalmwI,2982,s02232,v02423
 64,10,2,Darren Kay,Vent,,,Guest mix,XjwFpGalmwI,3344,s02233,v02424
-64,11,2,Electric Rescue,The Ghost EP,Oxia Remix,,,XjwFpGalmwI,,s02234,v02425
+64,11,2,Electric Rescue,The Ghost EP,Oxia Remix,,,XjwFpGalmwI,3618,s02234,v02425
 64,12,2,Armandi,Philtre,,,,XjwFpGalmwI,3858,s01003,v00810
 64,13,2,Modena,Resonator,,,,XjwFpGalmwI,4111,s02235,v02426
 64,14,2,Kobee,Endless Thoughts,,,,XjwFpGalmwI,4488,s02236,v02427
@@ -1055,7 +1055,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 66,19,2,Ferry Corsten vs. Thrillseekers,Sublime,Thrillseekers mix,Tsunami,,VIc0XGJ1n34,6533,s00552,v00827
 66,20,2,D-Light & Bissen feat Victoria Gross,Like I Do,John O'Callaghan Remix,Deepdive,,VIc0XGJ1n34,6936,s00553,v00310
 67,1,1,Fred Baker pres. Iguana,Sunshine,,,067,YSMLpg5lz_g,14,s02256,v02455
-67,2,1,NR32,Volume Plus,Marcos Remix,,,YSMLpg5lz_g,,s02257,v02456
+67,2,1,NR32,Volume Plus,Marcos Remix,,,YSMLpg5lz_g,458,s02257,v02456
 67,3,1,Antimatter,Absolute Zero,,,,YSMLpg5lz_g,887,s02258,v02457
 67,4,1,Orkan,Shibuya,Got Drums? Mix,Gesture Music,Record of the Week,YSMLpg5lz_g,1261,s00341,v00136
 67,5,1,Paul Van Dyk,See You On The Other Side,,,,YSMLpg5lz_g,1631,s02259,v02458
@@ -1063,10 +1063,10 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 67,7,1,Stan Void,Montavo,,Somatic Sense Vision,,YSMLpg5lz_g,2434,s02261,v02460
 67,8,1,Sonorous,Protonic,Ronski Speed Remix,Euphonic,Stuck in the Box,YSMLpg5lz_g,2769,s00555,v00828
 67,9,1,Ferry Corsten vs. Thrillseekers,Sublime,Thrillseekers Mix,Tsunami,,YSMLpg5lz_g,3289,s00552,v00827
-67,10,2,Dino Lenny,Run,,Frenetica,,YSMLpg5lz_g,5469,s02262,v02461
-67,11,2,Randy Katana,Pleasure Island,,Reset,,YSMLpg5lz_g,5860,s02263,v02462
-67,12,2,2 Devine,Black Is The Colour,,CDR,Web Vote Winner,YSMLpg5lz_g,6209,s00107,v00137
-67,13,2,Tom Porcell,Syncope,,Somatic Sense Vision,,YSMLpg5lz_g,6577,s01020,v00829
+67,10,2,Dino Lenny,Run,,Frenetica,,YSMLpg5lz_g,,s02262,v02461
+67,11,2,Randy Katana,Pleasure Island,,Reset,,YSMLpg5lz_g,,s02263,v02462
+67,12,2,2 Devine,Black Is The Colour,,CDR,Web Vote Winner,YSMLpg5lz_g,,s00107,v00137
+67,13,2,Tom Porcell,Syncope,,Somatic Sense Vision,,YSMLpg5lz_g,,s01020,v00829
 68,1,1,Above & Beyond vs. Andy Moor,Air For Life,Mirco de Govia Remix,Euphonic,,Loap46GCbvk,,s00010,v00830
 68,2,1,Jon'O Bir,Effectual,,CDR,,Loap46GCbvk,,s01021,v00831
 68,3,1,Ronski Speed vs. Sebastian Sand,Soul Survivor,,Euphonic,,Loap46GCbvk,,s01022,v00832
@@ -1083,7 +1083,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 69,1,1,Error V. Essex,The Second Day,Perry O'Neil Remix,CDr,,Z1nqH6PMRHs,16,s02268,v02468
 69,2,1,Carrie Skipper,Time Goes By,David West Vocal Mix,Anjunabeats,,Z1nqH6PMRHs,418,s00154,v00836
 69,3,1,Spiral Story,Spiral Story,Menno de Jong Remix,Enhanced,,Z1nqH6PMRHs,778,s00342,v00837
-69,4,1,Untitled,Helsinki Scorching,,,Record of the Week,Z1nqH6PMRHs,,s02269,v02469
+69,4,1,Untitled,Helsinki Scorching,,,Record of the Week,Z1nqH6PMRHs,1132,s02269,v02469
 69,5,1,Dreas v. Enrapture,Genesis,Original Mix,TRR,,Z1nqH6PMRHs,1688,s01024,v00838
 69,6,1,Aalto,Resolution,Original Mix,Anjunabeats,,Z1nqH6PMRHs,2127,s00049,v00077
 69,7,1,Above & Beyond vs. Andy Moor,Air For Life,Mirco de Govia Remix,Euphonic,,Z1nqH6PMRHs,2530,s00010,v00830
@@ -1096,11 +1096,11 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 69,14,2,Jon'O Bir,Effectual,,CDR,,Z1nqH6PMRHs,7013,s01021,v00831
 70,1,1,2Devine,Black Is The Colour,,CDR,,c5GArURMW5g,,s00107,v00137
 70,2,1,"Dreas pres. Havannah 'By the Beach""""",,,TRR,,c5GArURMW5g,0,s02271,v02472
-70,3,1,Unknown,Unknown,,,,c5GArURMW5g,,,
+70,3,1,Unknown,Unknown,,,,c5GArURMW5g,331,,
 70,4,1,Error v. Essex,Second Day,Perry o'neil remix,CDR,Record of the Week,c5GArURMW5g,664,s00557,v00311
 70,5,1,Above & Beyond vs. Andy Moor,Air For Life,Original Mix,Anjunabeats,,c5GArURMW5g,1003,s00010,v00019
 70,6,1,Sander van Doorn,AKA,,Oxygen,,c5GArURMW5g,1436,s00558,v00839
-70,7,1,Unknown,Unknown,,,,c5GArURMW5g,,,
+70,7,1,Unknown,Unknown,,,,c5GArURMW5g,1737,,
 70,8,1,Sayla,Majestic,,Dedicated,,c5GArURMW5g,2114,s00554,v00840
 70,9,1,Ronski Speed & Sebastian Sand,Sole Survivor,,,,c5GArURMW5g,2446,s00543,v00841
 70,10,2,Hemstock & Jennings,The Passion,John O'Callaghan Mix,White,Guest mix,c5GArURMW5g,2791,s02272,v02473
@@ -1142,9 +1142,9 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 72,9,1,4 Strings,Desire,,Liquid,,8YHfSkhm0hg,3093,s01025,v00843
 72,10,2,Sander van Doorn,A.K.A,Sam Mix,Oxygen,Guest mix,8YHfSkhm0hg,3443,s02284,v02488
 72,11,2,E-Craig,Call It A Day,212 PM Mix,Reset,,8YHfSkhm0hg,3826,s02285,v02489
-72,12,2,TBA,S.O.S,,White Label,,8YHfSkhm0hg,,,
+72,12,2,TBA,S.O.S,,White Label,,8YHfSkhm0hg,4121,,
 72,13,2,Cirez D,Controlfreak,,Mouseville,,8YHfSkhm0hg,4517,s02286,v02490
-72,14,2,Scott Mac,Connection,Mac Zimms,Limit,,8YHfSkhm0hg,,s02287,v02491
+72,14,2,Scott Mac,Connection,Mac Zimms,Limit,,8YHfSkhm0hg,4711,s02287,v02491
 72,15,2,Sayla,Majestic,Original Mix,Dedicated,,8YHfSkhm0hg,4967,s00554,v00840
 72,16,2,Faithless,Insomnia,Sasha B.A Remix,Cheeky) E,,8YHfSkhm0hg,5259,s02288,v02492
 72,17,2,Amurai vs. Static Blue,After The Sunrise,,CDR,Web Vote Winner,8YHfSkhm0hg,5708,s00559,v00312
@@ -1156,7 +1156,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 73,3,1,Agnelli & Nelson,Shiver,John O' Callaghan Mix,Xtravaganza,,fbvLbWU_ViY,848,s00549,v00846
 73,4,1,Jose Amnesia vs. Serp,Second Day,Original Mix,Vandit,Record of the Week,fbvLbWU_ViY,1281,s00343,v02494
 73,5,1,Sander van Doorn,AKA,Sander Mix,Oxygen,,fbvLbWU_ViY,1702,s00558,v02495
-73,6,1,TBA,S.O.S.,,Spinnin',,fbvLbWU_ViY,,,
+73,6,1,TBA,S.O.S.,,Spinnin',,fbvLbWU_ViY,2034,,
 73,7,1,Mint Royale,Singin' In The Rain,Smith & Pledger Mix,Sony,,fbvLbWU_ViY,2424,s00561,v00314
 73,8,1,Armin van Buuren with Roland Klinkenberg,Bounce Back,,Armind,,fbvLbWU_ViY,2721,s00344,v00847
 73,9,1,Wippenberg,Air,,Touched By Sound,,fbvLbWU_ViY,3052,s01028,v00848
@@ -1177,7 +1177,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 74,10,2,Wippenberg,Air,,Touched By Sound,Guest mix,5r02U6Om6cg,5407,s01028,v00848
 74,11,2,Orkidea,Beautiful,Alt + F4 Mix,CDR,Web Vote Winner,5r02U6Om6cg,5706,s00079,v00078
 74,12,2,Agnelli & Nelson,Shiver,John O' Callaghan Mix,Xtravaganza,,5r02U6Om6cg,6134,s00549,v00846
-74,13,2,TBA,S.O.S.,,Spinnin',,5r02U6Om6cg,,,
+74,13,2,TBA,S.O.S.,,Spinnin',,5r02U6Om6cg,6516,,
 74,14,2,Sunny Lax,P.U.M.A,,CDR,,5r02U6Om6cg,6900,s00020,v00004
 76,1,1,Tonk Project,Me,,White,,l-Qabrx7EVk,0,s02293,v02499
 76,2,1,Menno de Jong,Tundra,,Intuition Recordings,,l-Qabrx7EVk,65,s00221,v00135
@@ -1209,7 +1209,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 77,7,1,Montero,Captain Hook,,,,FV4eng1cpAg,2487,s02304,v02514
 77,8,1,Allure,Love's Lost,Tilt Mix,Hooj,,FV4eng1cpAg,2836,s02305,v02515
 77,9,1,Digitalwitchcraft,Fingerpaint,Tarmo Vannas Remix,White,,FV4eng1cpAg,3269,s00564,v00318
-77,10,2,Shane 54,Vampir,Laptop Dj Intro,,Guest mix,FV4eng1cpAg,,s02306,v02516
+77,10,2,Shane 54,Vampir,Laptop Dj Intro,,Guest mix,FV4eng1cpAg,3708,s02306,v02516
 77,11,2,Simon & Garfunkel,The Sounds Of Silence,Shane 54 In Central Park mix,,,FV4eng1cpAg,3793,s02307,v02517
 77,12,2,Andain vs. Shane 54,Beautiful Hitchhikers,Laptop Dj Mashup,,"Koris vs Djule ""Belvedere"" [Mesh mix drum loop]*",FV4eng1cpAg,3934,s02308,v02518
 77,13,2,Sting,Fragile,Acapella,,,FV4eng1cpAg,,s02309,v02519
@@ -1250,7 +1250,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 79,8,1,Perfect Pitch,Innocent,Sunny Lax Remix,CDr,,EeV8aonK8tQ,2664,s01037,v00860
 79,9,1,Miikka,Sircceli,,Five AM,,EeV8aonK8tQ,3137,s02328,v02540
 79,10,1,Carrie Skipper,Time Goes By,Super8 Bangin' Mix,Anjunabeats,,EeV8aonK8tQ,3443,s00154,v02541
-79,11,2,Unknown,Unknown,,White,Guest mix,EeV8aonK8tQ,,,
+79,11,2,Unknown,Unknown,,White,Guest mix,EeV8aonK8tQ,3866,,
 79,12,2,Javier & Fijneman,Sweet Talk,,Outstanding,,EeV8aonK8tQ,4181,s02329,v02542
 79,13,2,Paul van Dyk feat. Wayne Jackson,The Other Side,,Vandit,,EeV8aonK8tQ,4603,s00340,v00835
 79,14,2,Three Drives,Evolution,,Massive Drive,,EeV8aonK8tQ,4898,s02330,v02543
@@ -1437,7 +1437,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 89,8,1,Purple Haze,Rush,,Oxygen,,1wL8OKxIzDw,2796,s00578,v00325
 89,9,1,Freek Geuze,Omega,,,,1wL8OKxIzDw,3116,s02403,v02646
 89,10,2,Incidental vs Espen,Oblivion,,,Guest mix,1wL8OKxIzDw,3527,s02404,v02647
-89,11,2,Sasha Pullin,Untitled,,,,1wL8OKxIzDw,,s02405,v02648
+89,11,2,Sasha Pullin,Untitled,,,,1wL8OKxIzDw,3805,s02405,v02648
 89,12,2,Perry O'Neil,Superstition,,,,1wL8OKxIzDw,4213,s02406,v02649
 89,13,2,Will Holland,Timeless,Deepwide Remix,,,1wL8OKxIzDw,4597,s00571,v02650
 89,14,2,Goldenscan,Halcyon,,,,1wL8OKxIzDw,4980,s01056,v00879
@@ -1505,7 +1505,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 93,3,1,Ronski Speed with Stoneface & Terminal,Incognition,Stoneface & Terminal Mix] Euphonic,,,i0_zY9wp12A,791,s00348,v02679
 93,4,1,Mike Koglin vs. Jono Grant,Sequential,,Anjunabeats,,i0_zY9wp12A,1088,s00048,v00020
 93,5,1,Super8 + DJ Tab,First Aid,,Anjunabeats,,i0_zY9wp12A,1464,s00219,v00796
-93,6,1,TBA,S.O.S.,,Spinnin',,i0_zY9wp12A,,,
+93,6,1,TBA,S.O.S.,,Spinnin',,i0_zY9wp12A,1826,,
 93,7,1,William Orbit,Adagio For Strings,Ferry Corsten vs. A&B Opera Mix,White,,i0_zY9wp12A,2182,s02423,v02680
 93,8,1,Gabriel & Dresden,Arcadia,"/""Tracking Treasure Down""",,,i0_zY9wp12A,2513,s01029,v02681
 93,9,1,Yilmaz Altanhan,Eighties,,,,i0_zY9wp12A,2887,s00150,v00293
@@ -1546,7 +1546,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 95,5,1,Sensorica Pres. Affective,Everything Goes Wrong,,,,VY6wDYfZres,1512,s02434,v02695
 95,6,1,Mode Hookers,Breathe,Sander van Doorm Remix,Armada,,VY6wDYfZres,1887,s02435,v02696
 95,7,1,Thrillseekers,By Your Side,Martin Roth Remix,Adjusted,,VY6wDYfZres,2197,s00222,v00898
-95,8,1,Tom Novy,Take It,,CDR,,VY6wDYfZres,,s01076,v00904
+95,8,1,Tom Novy,Take It,,CDR,,VY6wDYfZres,2646,s01076,v00904
 95,9,1,Absolute,Seven Sins,,Armada,,VY6wDYfZres,2996,s02436,v02697
 95,10,2,Serouj. b,Untitled,,,Guest mix,VY6wDYfZres,,s02437,v02698
 95,11,2,Leon Bolier,My Precious,Original mix,,,VY6wDYfZres,4349,s01058,v00881
@@ -1602,7 +1602,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 98,11,2,Brisky,First Sight,Mike Shiver Remix,Monster Tunes,,smNeQGug1j8,3461,s02455,v02724
 98,12,2,Brisky,Now & Forever,Original,Monster Tunes,,smNeQGug1j8,3851,s02456,v02725
 98,13,2,Chapter G8,State of Mind,Original,Monster Tunes,,smNeQGug1j8,4158,s02457,v02726
-98,14,2,Nunrg,Casino,Brisky Remix,Monster Tunes,,smNeQGug1j8,,s01082,v02727
+98,14,2,Nunrg,Casino,Brisky Remix,Monster Tunes,,smNeQGug1j8,4620,s01082,v02727
 98,15,2,Perry O'Neil,Switched,,Electronic Elements,,smNeQGug1j8,4980,s01079,v00905
 98,16,2,Supermodels From Paris,Keep On,,AnjunaDeep,,smNeQGug1j8,5353,s00584,v02728
 98,17,2,Nitrous Oxide,Frozen Deams,,CDR,Web Vote Winner,smNeQGug1j8,5665,s00582,v00327
@@ -1663,7 +1663,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 101,2,1,Pesh,Treshold,,,,IdkCmviwgE8,446,s02481,v02760
 101,3,1,Electrilogy,Boowai,,Tekelec,,IdkCmviwgE8,890,s02482,v02761
 101,4,1,Kay Stone,Alone,,Mondo,Record of the Week,IdkCmviwgE8,1218,s00346,v00332
-101,5,1,NuNRG,Casino,Stoneface & Terminal Remix,Vandit,,IdkCmviwgE8,,s01082,v02762
+101,5,1,NuNRG,Casino,Stoneface & Terminal Remix,Vandit,,IdkCmviwgE8,1746,s01082,v02762
 101,6,1,Paul Oakenfold,Feed Your Mind,Roman Hunter Mix,Perfecto,,IdkCmviwgE8,2097,s01089,v00913
 101,7,1,Sander van Doorn,Pumpkin,SVD Remix,Spinnin',,IdkCmviwgE8,2388,s00156,v00333
 101,8,1,Airwave,When Things Go Wrong meets Sunspot 2006,,Bonzai,,IdkCmviwgE8,2771,s02483,v02763
@@ -1699,7 +1699,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 103,1,1,Super8 +DJ Tab vs. Armin,Helsinki's Watching,Above & Beyond's Mashup Mix,,,2Dv0coFiFZs,35,s00354,v00143
 103,2,1,Above & Beyond,World On Fire,,Anjunabeats,,2Dv0coFiFZs,471,s00109,v00144
 103,3,1,Junkie X.L.,Today,Unkle Mix,Mostiko,,2Dv0coFiFZs,797,s02500,v02783
-103,4,1,Unknown,Unknown,,CDR,Record of the Week,2Dv0coFiFZs,,,
+103,4,1,Unknown,Unknown,,CDR,Record of the Week,2Dv0coFiFZs,1223,,
 103,5,1,Sied Van Riel,Fearless,Miika Kuisma Remix,Subtraxx,,2Dv0coFiFZs,1571,s00353,v00334
 103,6,1,Judge Jules,Ordinary Day,,CDR,,2Dv0coFiFZs,1962,s00587,v00335
 103,7,1,Alliance,Distant Planet,Menno de Jong Mix,Selective,,2Dv0coFiFZs,2338,s00586,v00912
@@ -1818,7 +1818,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 109,7,1,Stan Void,When You Know,,CDR,,yhq94OEhGrA,2183,s01112,v00941
 109,8,1,Jussi Pollet,High Valley View,,Deep Blue Digital,,yhq94OEhGrA,2573,s02531,v02824
 109,9,1,DJ Tatana,Free,Smith & Pledger Remix,Syrup,,yhq94OEhGrA,2990,s02532,v02825
-109,10,1,Unknown,Unknown,,CDR,,yhq94OEhGrA,,,
+109,10,1,Unknown,Unknown,,CDR,,yhq94OEhGrA,3311,,
 109,11,1,Tania Mann & Peter Dafnous Pres. Apollonia,Remote Kontrol,,,Web Vote Winner,yhq94OEhGrA,3611,s00224,v02826
 109,12,1,Kenneth Thomas feat. Colleen Riley,Ghost In The Machine,,,[Will Holland & Activa Remix] (Enhanced Recordings),yhq94OEhGrA,3987,s00589,v02827
 109,13,1,Armin van Buuren,Control Freak,Sander van Doorn Remix,Armind,[Mike Shiver's Catching Sun Dub],yhq94OEhGrA,4350,s00083,v00013
@@ -1827,7 +1827,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 109,16,2,Sander van Doorn,Pumpkin,SVD Mix,Oxygen,Guest mix,yhq94OEhGrA,5384,s00156,v00333
 109,17,2,Cave,Plutonium,,Spilo,,yhq94OEhGrA,5818,s02534,v02829
 109,18,2,DEEPER,Abstraction,,Captivating Sounds,,yhq94OEhGrA,6015,s02535,v02830
-109,19,2,TBA,SOS,SVD Bootleg,,,yhq94OEhGrA,,,
+109,19,2,TBA,SOS,SVD Bootleg,,,yhq94OEhGrA,6380,,
 109,20,2,Purple Haze,Rush,,Oxygen,,yhq94OEhGrA,6568,s00578,v00325
 109,21,2,Richard Durand,Make Me Scream,,Terminal 4,,yhq94OEhGrA,6890,s02536,v02831
 109,22,2,Tania Mann & Peter Dafnous Pres. Apollonia,Remote Kontrol,Will Holland & Activa Remix,Enhanced Recordings,11th April 2006,yhq94OEhGrA,,s00224,v00337
@@ -1852,7 +1852,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 109,41,2,TOM WAX: Beatbox (Tom Wax Remix),,Phuture Wax,,,yhq94OEhGrA,,s01109,v00938
 109,42,2,SIED VAN RIEL: Fearless,,Subtraxx,,,yhq94OEhGrA,,s01110,v00939
 110,1,1,Mike Shiver & Marc Damon,Water Ripples,Mike Shiver's Catching Sun Mix,Captured Music,,8PqawniAtcs,0,s00590,v00942
-110,2,1,Zirenz,Edge Of Space,Whiteroom Remix,Mondo,,8PqawniAtcs,,s02537,v02832
+110,2,1,Zirenz,Edge Of Space,Whiteroom Remix,Mondo,,8PqawniAtcs,496,s02537,v02832
 110,3,1,Stan Void,When You Know,,CDR,,8PqawniAtcs,909,s01112,v00941
 110,4,1,Nitrous Oxide,North Pole,,Anjunabeats,Record of the Week,8PqawniAtcs,1207,s00039,v00023
 110,5,1,Syndica,Blush,Orkan Remix,Nu Religion,,8PqawniAtcs,1692,s01113,v00943
@@ -1860,7 +1860,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 110,7,1,Vice Versa,Eruption,,CDr,,8PqawniAtcs,2363,s02538,v02833
 110,8,1,Leon Bolier pres. Precursor,Navigator,,Spinnin',,8PqawniAtcs,2519,s02539,v02834
 110,9,1,Tim Davison,Deafening Silence,,Plastic Fantastic,,8PqawniAtcs,2874,s02540,v02835
-110,10,1,Unknown,Unknown,,,Web Vote Winner,8PqawniAtcs,,,
+110,10,1,Unknown,Unknown,,,Web Vote Winner,8PqawniAtcs,3069,,
 110,11,1,Leama & Moor,New Division,,Lost Language,,8PqawniAtcs,3371,s02541,v02836
 110,12,1,2 Divine,Black Is The Colour,Coco Mix,Blanco Y Negro,,8PqawniAtcs,3673,s01111,v00940
 110,13,1,Gabriel & Dresden,Eleven,,Organized Nature,,8PqawniAtcs,4039,s02542,v02837
@@ -1871,11 +1871,11 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 110,18,2,Mike Foyle,Shipwrecked,John O'Callaghan & Mike Foyle Remix,CDr,,8PqawniAtcs,5674,s00357,v02842
 110,19,2,Blank & Jones,Secrets & Lies,Activa Remix,CDr,,8PqawniAtcs,5912,s02546,v02843
 110,20,2,Marc van Linden vs Guiseppe Ottaviani,Until Monday,John Askew Remix,Vandit,,8PqawniAtcs,6201,s02547,v02844
-110,21,2,Selu Vibra,Star Gazing,Maor Levi Mix,Somatic Sense,,8PqawniAtcs,,s02548,v02845
+110,21,2,Selu Vibra,Star Gazing,Maor Levi Mix,Somatic Sense,,8PqawniAtcs,6587,s02548,v02845
 110,22,2,The Filterheadz,Endless Summer,,White,,8PqawniAtcs,6890,s00226,v00330
 110,23,2,Greg Downey,Vivid Intent,,Discover,,8PqawniAtcs,,s00596,v00340
 111,1,1,Nitrous Oxide,North Pole,,Anjunabeats,,ww6fKqUFOQ4,0,s00039,v00023
-111,2,1,NR32 LMY,,Ian Betts Remix,CDR,,ww6fKqUFOQ4,,s02549,v02846
+111,2,1,NR32 LMY,,Ian Betts Remix,CDR,,ww6fKqUFOQ4,549,s02549,v02846
 111,3,1,Syndica,Blush,Orkan Remix,Nu Religion,,ww6fKqUFOQ4,966,s01113,v00943
 111,4,1,Stefan Cambridge,Heaven's Gate,,CDR,Record of the Week,ww6fKqUFOQ4,1127,s01114,v00944
 111,5,1,Static Blue,Under The Sea,,Six Thirty,,ww6fKqUFOQ4,1567,s00597,v00341
@@ -1906,7 +1906,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 112,10,1,Vast Vision,Ellipse,Miikka L Remix,CDR,Web Vote Winner,kcxFpOy2Gsg,3616,s00598,v00945
 112,11,1,Static Blue,Under The Sea,,Six Thirty,,kcxFpOy2Gsg,3980,s00597,v00341
 112,12,1,Defiance,Between Sea & Sky,,Bonzai,,kcxFpOy2Gsg,4261,s02559,v02861
-112,13,1,Fineart,Empathy,Nick Thomson Remix,Alter Ego,,kcxFpOy2Gsg,,s02560,v02862
+112,13,1,Fineart,Empathy,Nick Thomson Remix,Alter Ego,,kcxFpOy2Gsg,4598,s02560,v02862
 112,14,1,Sied van Riel,My Dreams,,CDR,,kcxFpOy2Gsg,4966,s02561,v02863
 112,15,1,Deep Skies,Little Bird,Mike Koglin Dub Mix,Maelstrom Records,,kcxFpOy2Gsg,5236,s01115,v00946
 112,16,2,Boom Jinx,Too Free To Follow,Boom Jinx's Posh Mix,,Guest mix,kcxFpOy2Gsg,5371,s01098,v02864
@@ -1987,10 +1987,10 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 116,10,1,DT8 Project,Till The End,,Mondo,Web Vote Winner,wEdM6uNRMEA,3359,s00359,v00148
 116,11,1,4mal & Matthew Adams feat. Corey Andrews,Computer Parts,Dub Mix,CDR,,wEdM6uNRMEA,3694,s01122,v00954
 116,12,1,Gabriel & Dresden,Enemy,,Organised Nature,,wEdM6uNRMEA,4044,s02596,v02909
-116,13,1,Untitled,Untitled,,CDR,,wEdM6uNRMEA,,s00151,v00044
+116,13,1,Untitled,Untitled,,CDR,,wEdM6uNRMEA,4337,s00151,v00044
 116,14,1,Starecase,Vapour Trails,Matt Rowan & Jaytech Mix,Hope Recordings,,wEdM6uNRMEA,4837,s01124,v00956
 116,15,1,Jaytech,Starbright,Jaytech's Touch Your DJ Mix,Red Seven,,wEdM6uNRMEA,5147,s00111,v00080
-116,16,2,JPL,Ilmola,Leon Bolier Remix,etcr,Guest mix,wEdM6uNRMEA,,s01093,v02910
+116,16,2,JPL,Ilmola,Leon Bolier Remix,etcr,Guest mix,wEdM6uNRMEA,5346,s01093,v02910
 116,17,2,Falkon & Nebula feat. Sasja,So Lost,,Equilibrium,,wEdM6uNRMEA,5592,s01091,v00916
 116,18,2,Electrovoya,Ico,,Fundamental,,wEdM6uNRMEA,5790,s02597,v02911
 116,19,2,Mark Sherry,Fractured,David Forbes Mix,Riot!,,wEdM6uNRMEA,6034,s00567,v02912
@@ -2010,7 +2010,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 117,11,1,Koglin & Pledger,Ultraviolet,,Anjunabeats,,6h_zEjSAFh8,3896,s01123,v00955
 117,12,1,Cats & Sieja,Belmondo,Hammer & Funbashi Remix,Anjunadeep,,6h_zEjSAFh8,4203,s01128,v00960
 117,13,1,Starecase,Vapour Trails,Matt Rowan & Jaytech Mix,Hope Recordings,,6h_zEjSAFh8,4569,s01124,v00956
-117,14,1,Unknown,Unknown,,,,6h_zEjSAFh8,,,
+117,14,1,Unknown,Unknown,,,,6h_zEjSAFh8,4973,,
 117,15,2,8 Wonders,The Morning After,"Octagen Remix]""",Somatic Sence,Guest mix,6h_zEjSAFh8,5354,s00937,v02921
 117,16,2,Chapter G8,Time For Commitment,"Original Mix]""",Monster Tunes,,6h_zEjSAFh8,5729,s02602,v02922
 117,17,2,Nitrous Oxide,North Pole,"Original Mix]""",Anjunabeats,,6h_zEjSAFh8,6059,s00039,v00023
@@ -2019,10 +2019,10 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 117,20,2,Duderstadt,Muhanjala,"Original Mix]""",Afterglow Recordings,,6h_zEjSAFh8,6899,s02604,v02924
 118,1,1,DT8 Project,Narama,JV Remix,Mondo,,Sk1ChZU3R2Y,0,s01126,v02925
 118,2,1,4 Strings,Take Me Away,Purple Haze Remix,Liquid,,Sk1ChZU3R2Y,448,s01130,v02926
-118,3,1,Vardran,Lightform,,CDR,,Sk1ChZU3R2Y,,s00360,v00345
+118,3,1,Vardran,Lightform,,CDR,,Sk1ChZU3R2Y,817,s00360,v00345
 118,4,1,Lostep,Burma,Pillow One Remix,CDR,Record of the Week,Sk1ChZU3R2Y,1240,s00324,v00962
 118,5,1,David West,Suffering Island,Original Mix,Lost Language,,Sk1ChZU3R2Y,1709,s00600,v02927
-118,6,1,Yellow,Oh Yeah,SVD Remix,Spinnin,,Sk1ChZU3R2Y,,s01131,v00963
+118,6,1,Yellow,Oh Yeah,SVD Remix,Spinnin,,Sk1ChZU3R2Y,2164,s01131,v00963
 118,7,1,Danjo & Stiles,What Lies Ahead,,High Contrast Recordings,,Sk1ChZU3R2Y,2557,s02605,v02928
 118,8,1,Mytchel & Vorne,Coincidence,Gavyn Mytchel Remix,Mazeman,,Sk1ChZU3R2Y,2949,s02606,v02929
 118,9,1,Leo G,Supersonic,Martin Roth's Girls Love DJ's Mix,Deep Blue,,Sk1ChZU3R2Y,3325,s02607,v02930
@@ -2044,7 +2044,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 119,5,1,Sander van Doorn,Dark Roast 2006,,Spinnin,,OUaOZaN63RE,1741,s02613,v02939
 119,6,1,Antidote,Come Alive,,Bonzai,,OUaOZaN63RE,2048,s02614,v02940
 119,7,1,Aalto,5,,Anjunabeats - off Volume Four,,OUaOZaN63RE,2458,s00110,v00048
-119,8,1,Unknown,Unknown,,CDr,,OUaOZaN63RE,,,
+119,8,1,Unknown,Unknown,,CDr,,OUaOZaN63RE,2856,,
 119,9,1,Joel Armstrong,Silver Moon,Micah's I'd Like,,,OUaOZaN63RE,3181,s02615,v02941
 119,10,1,Matias Lehtola feat Gina J,Burning Bright,Dub Mix,Captured Music,Web Vote Winneer,OUaOZaN63RE,3469,s01132,v00964
 119,11,1,Planet Funk,Chase The Sun,Vardran Bootleg,CDr,,OUaOZaN63RE,3879,s00603,v00346
@@ -2052,20 +2052,20 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 119,13,1,Tom Cloud,Told You So,,Black Hole,,OUaOZaN63RE,4467,s02616,v02942
 119,14,1,Daniel Kandi,Breathe,Sunny Lax Remix,Anjunabeats - Off Volume Four,,OUaOZaN63RE,4677,s00157,v00950
 119,15,1,Lostep,Burma,Pillow One Remix,CDR,,OUaOZaN63RE,5123,s00324,v00962
-119,16,2,Gavyn Mytchel,Eye Typer,,Noys,Guest mix,OUaOZaN63RE,,s02617,v02943
+119,16,2,Gavyn Mytchel,Eye Typer,,Noys,Guest mix,OUaOZaN63RE,5399,s02617,v02943
 119,17,2,Alex M.O.R.P.H vs Mike Koglin,Shift,,Noys,,OUaOZaN63RE,5817,s01135,v00966
 119,18,2,Mike Koglin vs Seventh Heaven,Sanctuary,,Noys,,OUaOZaN63RE,6138,s00601,v00343
 119,19,2,Armin van Buuren,Control Freak,Sander van Doorn Remix,Armin,,OUaOZaN63RE,6446,s00083,v00013
 119,20,2,Yello,Oh Yeah,SvD Remix,CDr,,OUaOZaN63RE,6766,s01131,v00963
 119,21,2,Mike Koglin,Mercury,,Noys,,OUaOZaN63RE,7016,s02618,v02944
 120,1,1,Gabriel & Dresden ?Dangerous Power?,,,Organized Nature,,CfOOq2G8Wc0,0,s02619,v02945
-120,2,1,Sunny Lax ?M.I.R.A.?,,,Anjunabeats,,CfOOq2G8Wc0,,s02620,v02946
+120,2,1,Sunny Lax ?M.I.R.A.?,,,Anjunabeats,,CfOOq2G8Wc0,431,s02620,v02946
 120,3,1,Mike Koglin vs. P.O.S ?Untitled Audio?,,,Anjunabeats,,CfOOq2G8Wc0,834,s02621,v02947
 120,4,1,Mike Shiver ?Morning Drive?,,,Anjunabeats,Record of the Week,CfOOq2G8Wc0,1102,s02622,v02948
 120,5,1,Redd Square ?Kaleidoscope Eyes?,,,Tsunami,,CfOOq2G8Wc0,1488,s02623,v02949
 120,6,1,Kamil Polner ?Soul Cure?,,,CDR,,CfOOq2G8Wc0,2018,s02624,v02950
 120,7,1,Insigma ?Open Our Eyes?,,Sean Tyas Remix,ATCR,,CfOOq2G8Wc0,2576,s02625,v02951
-120,8,1,Sugartape ?Summerdaze?,,F&W Dub,Big Star,,CfOOq2G8Wc0,,s02626,v02952
+120,8,1,Sugartape ?Summerdaze?,,F&W Dub,Big Star,,CfOOq2G8Wc0,2967,s02626,v02952
 120,9,1,Alex Arestegui ?Discover?,,,CDR,,CfOOq2G8Wc0,3279,s02627,v02953
 120,10,1,Planet Funk ?Chase the Sun?,,Vardran Bootleg,CDR,Web Vote Winner,CfOOq2G8Wc0,3672,s02628,v02954
 120,11,1,Super8 ?Get Off?,,Gabriel Batz Remix,Anjunabeats,,CfOOq2G8Wc0,4033,s02629,v02955
@@ -2132,8 +2132,8 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 123,18,2,The Shadows,Apache,Soliquid Mix 2006,,,9ccvlgkMU94,6685,s02657,v02990
 123,19,2,Soliquid,Harry Fountains 69,,,,9ccvlgkMU94,7124,s02658,v02991
 124,1,1,Keane,Atlantic,A&B Bootleg,CDR,,Xtvea_MgYZ4,0,s02659,v02992
-124,2,1,Unknown,Unknown,,,,Xtvea_MgYZ4,,,
-124,3,1,Unknown,Unknown,,,,Xtvea_MgYZ4,,,
+124,2,1,Unknown,Unknown,,,,Xtvea_MgYZ4,363,,
+124,3,1,Unknown,Unknown,,,,Xtvea_MgYZ4,734,,
 124,4,1,Above & Beyond,World On Fire,,Anjunabeats,,Xtvea_MgYZ4,1147,s00109,v00144
 124,5,1,Cara Dillon vs 2Devine,Black is the Colour,,CDR,,Xtvea_MgYZ4,1487,s00158,v02993
 124,6,1,Maor Levi,Reflect,,Anjunabeats,,Xtvea_MgYZ4,1787,s00023,v00007
@@ -2143,11 +2143,11 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 124,10,1,Sunny Lax,M.I.R.A,Sunny Lax Remix,Anjunabeats,,Xtvea_MgYZ4,3256,s00227,v00974
 124,11,1,Above & Beyond,Stealing Time,A&B Deep Club Mix,Anjunabeats,,Xtvea_MgYZ4,3615,s00159,v00975
 124,12,1,Mike Shiver,Morning Drive,,Anjunabeats,,Xtvea_MgYZ4,4028,s00082,v00022
-124,13,1,Unknown,Unknown,,,,Xtvea_MgYZ4,,,
+124,13,1,Unknown,Unknown,,,,Xtvea_MgYZ4,4371,,
 124,14,1,Mike Koglin vs. P.O.S,Untitled Audio,,Anjunabeats,,Xtvea_MgYZ4,4741,s00113,v00149
 124,15,1,Super8,Get Off,,Anjunabeats,,Xtvea_MgYZ4,4988,s00050,v00014
 124,16,1,Above & Beyond,Alone Tonight,,Anjunabeats,,Xtvea_MgYZ4,5400,s00021,v00046
-124,17,2,ID,ID,Mike Foyle remix,,Guest mix,Xtvea_MgYZ4,,,
+124,17,2,ID,ID,Mike Foyle remix,,Guest mix,Xtvea_MgYZ4,5787,,
 124,18,2,G-SPOTT,Human Rights,,Zzap Recordings,,Xtvea_MgYZ4,6163,s02660,v02995
 124,19,2,Alexander Koning & Ignition Technitian,Esa Lola,Devil Fish Remix,Pitch Records,,Xtvea_MgYZ4,6446,s02661,v02996
 124,20,2,D-Lux,Dock 58,,Phonotech,,Xtvea_MgYZ4,6616,s02662,v02997
@@ -2166,7 +2166,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 125,11,1,Sunny Lax,M.I.R.A,,Anjunabeats,,QAJ7ChzVmQU,3906,s00227,v00957
 125,12,1,Natlife,Critical Situation,,CDr,,QAJ7ChzVmQU,4256,s02669,v03006
 125,13,1,Untouchable 3,Once In A Lifetime,Duderstadt Hard Alternative Dub,Tiger Records,,QAJ7ChzVmQU,4714,s02670,v03007
-125,14,1,RGB,All Night,Original Mix,Plastik Park,,QAJ7ChzVmQU,,s02671,v03008
+125,14,1,RGB,All Night,Original Mix,Plastik Park,,QAJ7ChzVmQU,4994,s02671,v03008
 125,15,2,Miika Kuisma & OlliS,Awakening,Love Parade Edit,CD-R,Guest mix,QAJ7ChzVmQU,5339,s02672,v03009
 125,16,2,Danny Tenaglia,Music Is The Answer,Miika Kuisma & Mr.A Remix,CD-R,,QAJ7ChzVmQU,5607,s01133,v03010
 125,17,2,Miika Kuisma & Mr.A,Smoky Room,Original Mix,Fokused,,QAJ7ChzVmQU,5861,s02673,v03011
@@ -2254,7 +2254,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 129,21,2,Nick Sentience,Tech force,Original Mix,,,8J8KQF9q1Tw,6589,s02709,v03057
 129,22,2,303F,Concept,Original Mix] - Edit,,,8J8KQF9q1Tw,6777,s02710,v03058
 130,1,1,16 Bit Lolitas vs. Motorcycle,Deep Breath Love Over Sedna,Tweaked,Yoshitoshi,,2BsmEUMAFeg,31,s00365,v00353
-130,2,1,Untitled,Untitled,,,,2BsmEUMAFeg,,s00151,v00044
+130,2,1,Untitled,Untitled,,,,2BsmEUMAFeg,410,s00151,v00044
 130,3,1,Chuck Luis,Collision,,Armada,,2BsmEUMAFeg,884,s02711,v03059
 130,4,1,Andy Moor vs. Orkidea,YearZero,Original Mix,Ava Recordings,Record of the Week,2BsmEUMAFeg,1272,s00160,v00354
 130,5,1,Filteheadz,Blue Sky Happiness,Filterheadz's No Clouds Mix,Love Distortion,,2BsmEUMAFeg,1633,s01141,v03060
@@ -2275,15 +2275,15 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 131,7,1,Pilot,Rainbow Hunt,,CDR,,fpFPP06KRlM,2414,s01148,v00990
 131,8,1,Andy Moor vs. Orkidea,YearZero,Original Mix,Ava Recordings,,fpFPP06KRlM,2847,s00160,v00354
 131,9,1,Miika Leinonen,Heavy Silence,,Monster Tunes,,fpFPP06KRlM,3252,s01149,v00991
-131,10,1,Untitled,Untitled,,,Web Vote Winner,fpFPP06KRlM,,s00151,v00044
+131,10,1,Untitled,Untitled,,,Web Vote Winner,fpFPP06KRlM,3713,s00151,v00044
 131,11,1,Oliver Prime,Hesitated,,Spinnin Records,,fpFPP06KRlM,4221,s01150,v00992
 131,12,1,Above & Beyond,Good For Me,Above & Beyond Club Mix,Anjunabeats,,fpFPP06KRlM,4592,s00014,v00005
 131,13,1,16 Bit Lolitas vs. Motorcycle,Deep Breath Love Over Sedna,Tweaked,Yoshitoshi,,fpFPP06KRlM,5065,s00365,v00353
-131,14,2,Elastika,My Whisper (Mischa Daniels Remix - Edit) - Armind,,,Guest mix,fpFPP06KRlM,,s01151,v00993
+131,14,2,Elastika,My Whisper (Mischa Daniels Remix - Edit) - Armind,,,Guest mix,fpFPP06KRlM,5435,s01151,v00993
 131,15,2,Chakra,Love Shines Through (Martin Roth - s In Elektro Love Remix Edit) - CDR,,,,fpFPP06KRlM,5742,s01152,v00994
 131,16,2,David West,Make You Mine (Original Edit) - Ava,,,,fpFPP06KRlM,6110,s01153,v00995
 131,17,2,Primate C,Be Free (Duderstadt Uplifting Dub Edit) - Tiger Records,,,,fpFPP06KRlM,6403,s01154,v00996
-131,18,2,Super 8,Get Off (Edit) - Anjunabeats,,,,fpFPP06KRlM,,s01155,v00997
+131,18,2,Super 8,Get Off (Edit) - Anjunabeats,,,,fpFPP06KRlM,6695,s01155,v00997
 131,19,2,Senses,Alegra (Edit) - A State Of Trance,,,,fpFPP06KRlM,7010,s01156,v00998
 132,1,1,Chakra,Love Shinges Through,Danjo & Styles Remix,Armada,,bSGdm_oLOUQ,0,s02715,v03065
 132,2,1,Energy 52,Cafe del Mar,Three n One Mix,AATW,,bSGdm_oLOUQ,460,s00610,v03066
@@ -2296,7 +2296,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 132,9,1,Redshift & Van der Vleuten,Blue Mountain,,Instant Music,,bSGdm_oLOUQ,3270,s00609,v00355
 132,10,1,Boom Jinx,Remember September,,Anjuna Deep,Web Vote Winner,bSGdm_oLOUQ,3644,s00161,v00152
 132,11,1,Air Hustlers,Downtime,Inner Sanctuary Dub,CDR,,bSGdm_oLOUQ,4063,s02718,v03069
-132,12,1,Unknown,Unknown,,CDR,,bSGdm_oLOUQ,,,
+132,12,1,Unknown,Unknown,,CDR,,bSGdm_oLOUQ,4565,,
 132,13,1,Active Sight,Time Goes By,Syndrome Edit,Armada,,bSGdm_oLOUQ,4926,s02719,v03070
 132,14,2,Sunny Lax,M.I.R.A.,Original Mix Intro Edit,Anjunabeats,Guest mix,bSGdm_oLOUQ,5307,s00227,v03071
 132,15,2,Sunny Lax,Blue Bird,Original Mix,Anjunabeats,,bSGdm_oLOUQ,5528,s00611,v03072
@@ -2335,7 +2335,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 133,11,1,16 Bit Lolitas vs. Motorcycle,Deep Breath Over Sedna,Dave Dresden Mashup,Yoshitoshi,,FyVejzNLfUs,3907,s02726,v03080
 133,12,1,M.I.K.E Pres. Ahead,Back To Reality,,ASOT,,FyVejzNLfUs,4270,s01157,v00999
 133,13,1,Subsphere,First Light,,Cdr,,FyVejzNLfUs,4529,s02727,v03081
-133,14,2,Supuer,Minerva,Estiva Remix,Enhanced Progressive,Guest mix,FyVejzNLfUs,,s01057,v03082
+133,14,2,Supuer,Minerva,Estiva Remix,Enhanced Progressive,Guest mix,FyVejzNLfUs,4965,s01057,v03082
 133,15,2,Sunover,Stella,,Enhanced,,FyVejzNLfUs,5259,s02728,v03083
 133,16,2,Marninx,Aire Azul,Freek Geuze Remix,Enhanced Limited,,FyVejzNLfUs,5565,s02729,v03084
 133,17,2,Orjan Nilsen & R-Lend,Beat Design,,CDR,,FyVejzNLfUs,5899,s02730,v03085
@@ -2356,7 +2356,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 134,13,1,Kuffdam & Plant feat. Terry Ferminal,The Ones We Loved,Original Mix,Vandit,,apg_0qxx2nM,4627,s00612,v00356
 134,14,1,Remy & Roland,Ignite,Danny Oliveira Mix,Electronic Elements,,apg_0qxx2nM,5098,s02737,v03093
 134,15,2,Andy Moor vs. Orkidea,YearZero,Andy's First Light Remix,,Guest mix,apg_0qxx2nM,5373,s00160,v03094
-134,16,2,Jaytech,Startbright,Jaytech's Touch Your DJ Mix,,,apg_0qxx2nM,,s02738,v03095
+134,16,2,Jaytech,Startbright,Jaytech's Touch Your DJ Mix,,,apg_0qxx2nM,5848,s02738,v03095
 134,17,2,David West,Make U Mine,Mike Shiver's Garden Mix,,,apg_0qxx2nM,6048,s02739,v03096
 134,18,2,Super8 & Tab,Won't Sleep Tonight,Moody Vocal Mix,,,apg_0qxx2nM,6404,s00229,v03097
 134,19,2,Mike Foyle,Shipwrecked,Gareth Emery Remix,,,apg_0qxx2nM,6787,s00357,v03098
@@ -2571,7 +2571,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 144,19,1,Aalto,5,,Anjunabeats,,CL70P-2AW_k,6409,s00110,v00048
 144,20,1,Cara Dillon + 2 Divine,Black Is The Colour,Coco & Green Mix,Anjunabeats,,CL70P-2AW_k,6782,s02815,v03206
 144,21,2,Ferry Corsten feat. Guru,Junk,Bart Claessen big phunk rework,Flashover,Guest mix,CL70P-2AW_k,7094,s00606,v03207
-144,22,2,Sidney Samson,Shake And Rock This,Sidney Samson & Tony Cha Cha remix,Spinnin',,CL70P-2AW_k,,s02816,v03208
+144,22,2,Sidney Samson,Shake And Rock This,Sidney Samson & Tony Cha Cha remix,Spinnin',,CL70P-2AW_k,7425,s02816,v03208
 144,23,2,Signalrunners,Aria Epica,Bart Claessen remix,Anjunabeats,,CL70P-2AW_k,7609,s00027,v00026
 144,24,2,Bart Claessen vs. Motorcycle,As Playmo Comes,Shane54 mashup,white,,CL70P-2AW_k,8005,s02817,v03209
 144,25,2,Denga & Manus,The Prophecy,Volition mix,Illuminate,,CL70P-2AW_k,,s02818,v03210
@@ -2582,7 +2582,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 145,4,1,Dan Stone,Spinal Chord,,CDR,Record of the Week,L2pU0i19Xk4,1166,s00358,v00342
 145,5,1,Breakfast,Drunk In The Grass At Sunset,,Flashover Recordings,,L2pU0i19Xk4,1563,s02819,v03211
 145,6,1,Boom Jinx,Remember September,Duderstadt Remix,Anjunabeats,,L2pU0i19Xk4,1913,s00161,v01023
-145,7,1,Delerium Feat. Isabel Bayrakdarian,Angelicus,Andy Moor Remix,Nettwerk,,L2pU0i19Xk4,,s00621,v00363
+145,7,1,Delerium Feat. Isabel Bayrakdarian,Angelicus,Andy Moor Remix,Nettwerk,,L2pU0i19Xk4,2292,s00621,v00363
 145,8,1,Joonas Hahmo,Together,,CDR,,L2pU0i19Xk4,2644,s00364,v00151
 145,9,1,Phalanx,Fields of Dreams,,Drizzly,,L2pU0i19Xk4,3031,s02820,v03212
 145,10,1,Roland Klinkenberg,Bounce & @ 2007,,,,L2pU0i19Xk4,3344,s01177,v01025
@@ -2592,7 +2592,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 145,14,1,Evbointh,One Wish,A&B Re-work,CDR,,L2pU0i19Xk4,4775,s00040,v00360
 145,15,1,Stephen J Kroos,Formalistick,,Anjunabeats,,L2pU0i19Xk4,5096,s00375,v01026
 146,1,1,A/B Project,Eternal Optimism,,Mondo,,uAAQsgs29Lc,35,s00373,v00156
-146,2,1,Unknown,Unknown,,CDR,,uAAQsgs29Lc,,,
+146,2,1,Unknown,Unknown,,CDR,,uAAQsgs29Lc,520,,
 146,3,1,Hydro Aquatic,Hydrosphere,,CDR,,uAAQsgs29Lc,812,s00376,v00364
 146,4,1,Above & Beyond,World On Fire,Maor Levi Re-work,CDR,Record of the Week,uAAQsgs29Lc,1175,s00109,v00365
 146,5,1,Nic Chagall,WYN,Original Extended,High Contrast recordings,,uAAQsgs29Lc,1657,s01176,v01024
@@ -2622,7 +2622,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 147,8,1,Steve Birch feat. U4IC DJs,Full Throttle,,Monster,,Bor2a_wlMTQ,2596,s02828,v03221
 147,9,1,Plastic Angel,Call the Galaxy Taxi,Martin Roth's Nu Style Remix,Afterglow,,Bor2a_wlMTQ,2934,s00622,v00366
 147,10,1,Hydro Aquatic,Hydrosphere,,CDR,,Bor2a_wlMTQ,3261,s00376,v00364
-147,11,1,Unknown,Unknown,,CDR,Web Vote Winner,Bor2a_wlMTQ,,,
+147,11,1,Unknown,Unknown,,CDR,Web Vote Winner,Bor2a_wlMTQ,3608,,
 147,12,1,The Killers,Read My Mind,Gabriel & Dresden Remix,,,Bor2a_wlMTQ,3964,s02829,v03222
 147,13,1,Above & Beyond vs Brian Eno,A Good Ending,Efe Rework,,,Bor2a_wlMTQ,4388,s02830,v03223
 147,14,1,Joonas Hahmo,Together,,CDR,,Bor2a_wlMTQ,4843,s00364,v00151
@@ -2677,7 +2677,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 149,21,2,Signalrunners,Aria Epica,Bart Claessen Remix,Anjunabeats,,g_uGYsQXHHY,6517,s00027,v00026
 149,22,2,Carl B,Cursed,,Fraction Records,,g_uGYsQXHHY,6910,s02840,v03243
 150,1,1,Daniel Kandi,Child,,Anjunabeats,[b]Trance Around The World with Above & Beyond #150,AkstOmQ-F5M,33,s00028,v00002
-150,2,1,Unknown,Unknown,,CDR,,AkstOmQ-F5M,,,
+150,2,1,Unknown,Unknown,,CDR,,AkstOmQ-F5M,338,,
 150,3,1,D-Factor,Mystique,,Armada,,AkstOmQ-F5M,796,s00628,v00373
 150,4,1,Shah & Cosmo Pres. Purple Mood,One Night In Tokyo,,CDR,Record of the Week,AkstOmQ-F5M,1067,s00041,v00049
 150,5,1,Remo-Con,Cold Front,Bart Claesson Remix,Hellhouse,,AkstOmQ-F5M,1507,s00235,v00371
@@ -2685,7 +2685,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 150,7,1,Above & Beyond,Stealing Time,Daniel Kandi Centre of Attention Remix,CDR,,AkstOmQ-F5M,2258,s00159,v01036
 150,8,1,DT8 Project,Hold Me Til The End,Aly & Fila Remix,Mondo,,AkstOmQ-F5M,2618,s01185,v01037
 150,9,1,Tom Daynes,Breathe,Firestorm Remix,FENology,,AkstOmQ-F5M,2951,s02841,v03244
-150,10,1,Activa,Genetic,Original Airflow Mix,Liquid Recordings,,AkstOmQ-F5M,,s00626,v00369
+150,10,1,Activa,Genetic,Original Airflow Mix,Liquid Recordings,,AkstOmQ-F5M,3236,s00626,v00369
 150,11,1,Duderstadt and Anita Kelsey,Smile,Duende Dub Mix,Afterglow,Web Vote Winner,AkstOmQ-F5M,3516,s00627,v00370
 150,12,1,Paul Webster,Corruption,Greg Downey Remix,Armada,,AkstOmQ-F5M,3868,s02842,v03245
 150,13,1,Phatzoo,Big Bash,,In Charge Records,,AkstOmQ-F5M,4214,s02843,v03246
@@ -2694,7 +2694,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 150,16,1,Eddie Sender & Milan Lieskovsky,Lenin,,CDR,,AkstOmQ-F5M,5070,s01186,v01038
 150,17,2,Nic Chagall,What You Need,,,Guest mix,AkstOmQ-F5M,5379,s00377,v03247
 150,18,2,En Mass,Base High,,,,AkstOmQ-F5M,5797,s02844,v03248
-150,19,2,Santiago Nino and Damian Heck,Red Sky,Santiago Nino Dub Mix,,,AkstOmQ-F5M,,s01187,v03249
+150,19,2,Santiago Nino and Damian Heck,Red Sky,Santiago Nino Dub Mix,,,AkstOmQ-F5M,6101,s01187,v03249
 150,20,2,Moonbeam,Eclipse,,,,AkstOmQ-F5M,6461,s02845,v03250
 150,21,2,Markus Schulz vs Chakra,I Am,,,,AkstOmQ-F5M,6668,s00313,v03251
 150,22,2,Sonic Division and Spy School,Panta Rhei,,,,AkstOmQ-F5M,6994,s02846,v03252
@@ -2722,7 +2722,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 152,3,1,Ferry Corsten,Beautiful,Paul Moelands Remix,Flashover Recordings,,97PHEw_hjWY,907,s00380,v00159
 152,4,1,Gabriel Batz,Inner Touch,Mike Shiver's Catching Sun Mix,Monster Tunes,Record of the Week,97PHEw_hjWY,1154,s01188,v01041
 152,5,1,John O'Callaghan,Split Decision,,Discover,,97PHEw_hjWY,1523,s02856,v03265
-152,6,1,Thomas Bronzwaer,Close Horizon,Giuseppi Ottoviani Remix,Vandit,,97PHEw_hjWY,,s00379,v01042
+152,6,1,Thomas Bronzwaer,Close Horizon,Giuseppi Ottoviani Remix,Vandit,,97PHEw_hjWY,1883,s00379,v01042
 152,7,1,Sunny Lax,Bluebird,Daniel Kandi's 147 Remix,Anjunabeats,,97PHEw_hjWY,2299,s00629,v01043
 152,8,1,Sonic Division,Painting the Silence,,Deep Blue,,97PHEw_hjWY,2620,s01189,v01044
 152,9,1,Antidote,Freez Me,,Bonzai,,97PHEw_hjWY,2916,s01190,v01045
@@ -2730,11 +2730,11 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 152,11,1,Shah & Cosmo pres. Purple Mood,One Night In Tokyo,,CDR,Web Vote Winner,97PHEw_hjWY,3644,s00041,v00049
 152,12,1,D-Factor,Mystique,,Armada,,97PHEw_hjWY,4107,s00628,v00373
 152,13,1,Death Cab For Cutie,Marching Bands of Manhattan,Blake Jarrell's Pacha NYC Remix,CDR,,97PHEw_hjWY,4403,s01191,v01046
-152,14,1,Kamil Polner,Equinox,Nitrous Oxide Remix,CDR,,97PHEw_hjWY,,s00236,v01040
+152,14,1,Kamil Polner,Equinox,Nitrous Oxide Remix,CDR,,97PHEw_hjWY,4840,s00236,v01040
 152,15,2,Airbase,Rest In Peace,,Intuition,Guest mix,97PHEw_hjWY,5231,s02858,v03267
 152,16,2,Menno de Jong pres. Myth,Sjamaan,,CDR,,97PHEw_hjWY,5680,s00630,v00374
 152,17,2,Airbase,One Tear Away,,Intuition,,97PHEw_hjWY,6066,s02859,v03268
-152,18,2,ID,ID,,CDR,,97PHEw_hjWY,,,
+152,18,2,ID,ID,,CDR,,97PHEw_hjWY,6506,,
 152,19,2,Thomas Bronzwaer,Close Horizon,Giuseppe Ottaviani Remix,Vandit,,97PHEw_hjWY,6848,s00379,v01039
 153,1,1,Gabriel Batz,Inner Touch,Mike Shiver's Catching Sun Mix,Monster Tunes,,IBYn7eznlwc,31,s01188,v01041
 153,2,1,Thomas Bronzwaer,Close Horizon,Giuseppi Ottoviani Remix,Vandit,,IBYn7eznlwc,368,s00379,v01042
@@ -2873,7 +2873,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 159,7,1,Pryda,Armed,,Pryda,,gjzSEZb5fvM,2316,s01213,v03314
 159,8,1,Summer Sessions feat. Tiff Lacey,By My Side,Signalrunners Fierce Mix,CDR,,gjzSEZb5fvM,2659,s00381,v03315
 159,9,1,Extreme Trax,So Lonely,,Bonzai,,gjzSEZb5fvM,2955,s01209,v01071
-159,10,1,Unknown Artist,Turnmills,,CDR,,gjzSEZb5fvM,,s01214,v01075
+159,10,1,Unknown Artist,Turnmills,,CDR,,gjzSEZb5fvM,3292,s01214,v01075
 159,11,1,Above & Beyond pres. Tranquility Base,Oceanic,,Anjunabeats,Web Vote Winner,gjzSEZb5fvM,3546,s00006,v00085
 159,12,1,Lume,Do While,,Monster Tunes,,gjzSEZb5fvM,3857,s01053,v00877
 159,13,1,Thomas Bronzwaer,Constellation,,Vandit,,gjzSEZb5fvM,4135,s01199,v03316
@@ -2895,14 +2895,14 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 160,7,1,Vincent de Moor,Fly Away,Cosmic Gate Remix,Cloud 9,,lJDS592nTXg,2023,s00238,v00379
 160,8,1,Rozza,Discover,Adam White's Emalodic Remix,Emalodic,,lJDS592nTXg,2487,s02902,v03326
 160,9,1,Purple Mood,One Night In Tokyo,DJ Shah's Savannah Remix,Anjunadeep - From Volume Five,,lJDS592nTXg,2881,s00041,v03327
-160,10,1,Unknown Artist,Turnmills,,CDR,Web Vote Winner,lJDS592nTXg,,s01214,v01075
+160,10,1,Unknown Artist,Turnmills,,CDR,Web Vote Winner,lJDS592nTXg,3286,s01214,v01075
 160,11,1,Remo-con,Cold Front,Bart Claessen Remix,Anjunabeats - From Volume Five,,lJDS592nTXg,3584,s00235,v01076
 160,12,1,Above & Beyond,Home,Above & Beyond Club Mix,Anjunabeats - From Volume Five,,lJDS592nTXg,3988,s00007,v00027
 160,13,1,Above & Beyond pres. Tranquility Base,Razorfish,Bart Claessen 2007 Re-work,Anjunabeats - From Volume Five,,lJDS592nTXg,4407,s00022,v00381
 160,14,1,Chunk & Twist,Battery Life,,Anjunadeep - From Volume Five,,lJDS592nTXg,4779,s00637,v00382
 160,15,1,DJ Remy,Scrap,,68 Recordings,,lJDS592nTXg,5087,s02903,v03328
 160,16,2,Sonorous,Glass Garden 2007,,Euphonic,Guest mix,lJDS592nTXg,5234,s02904,v03329
-160,17,2,Unknown,Untitled,,CDR,,lJDS592nTXg,,,
+160,17,2,Unknown,Untitled,,CDR,,lJDS592nTXg,5587,,
 160,18,2,Junk Science,My Name is Jack,,Anjunadeep - From Volume Five,,lJDS592nTXg,5859,s02905,v03330
 160,19,2,Darude,Tell Me,Original Dub,,,lJDS592nTXg,6147,s02906,v03331
 160,20,2,Mark Pledger and Super8 & Tab,Worldwide,,Anjunabeats - From Volume Five,,lJDS592nTXg,6373,s00638,v03332
@@ -2951,7 +2951,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 162,22,2,Stephen J. Kroos,lol,,,,6JrliwMvjgQ,6536,s02926,v03357
 162,23,2,Jokke Ilsoe good,,"""Rentemoller Remix""",,,6JrliwMvjgQ,6744,s02927,v03358
 162,24,2,Michel de Hey & Grooveyard,Compound,Shinedoe remix,,,6JrliwMvjgQ,6988,s01221,v03359
-163,1,1,Jes (with Deep Sky),Ghost,Phynn Remix,Black Hole,,Xzo-MdWUB6g,,s00639,v01080
+163,1,1,Jes (with Deep Sky),Ghost,Phynn Remix,Black Hole,,Xzo-MdWUB6g,31,s00639,v01080
 163,2,1,Joonas Hahmo,Sound Of Sunday,,Anjunadeep,,Xzo-MdWUB6g,331,s00166,v00086
 163,3,1,Darren Tate,Echoes,,Mondo,,Xzo-MdWUB6g,733,s00385,v00161
 163,4,1,Mike Foyle,Firefly,,Armind,Record of the Week,Xzo-MdWUB6g,1085,s00632,v00376
@@ -2972,7 +2972,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 163,19,2,Dave Spoon,At Night,Org Remix,,,Xzo-MdWUB6g,5772,s02933,v03365
 163,20,2,Martijn ten Velden & Lucien Foort,Bassification,,,,Xzo-MdWUB6g,6140,s02934,v03366
 163,21,2,Fine Taste,Bug Shot,,,,Xzo-MdWUB6g,6500,s02935,v03367
-163,22,2,Delerium,Silence,Simon & Shaker Remix,,,Xzo-MdWUB6g,,s00210,v03368
+163,22,2,Delerium,Silence,Simon & Shaker Remix,,,Xzo-MdWUB6g,6817,s00210,v03368
 164,1,1,Oliver Smith,Nimbus,,Anjunabeats,rance Around The World with Above & Beyond #164,Bx4D9-zDEGk,33,s00165,v00050
 164,2,1,Armin van Buuren,Rush Hour,,Armind,,Bx4D9-zDEGk,358,s01224,v01084
 164,3,1,Joonas Hahmo,Sound Of Sunday,,Anjunadeep,,Bx4D9-zDEGk,779,s00166,v00086
@@ -3058,7 +3058,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 167,19,1,Arabella,Nabucco,,,,D7RyGEWKStA,5478,s02960,v03407
 167,20,1,Super8 & Tab,Needs To Feel,Wippenberg Remix,,,D7RyGEWKStA,5770,s00231,v01094
 167,21,1,Alex M.O.R.P.H. vs. Rank 1,A Life Less Ordinary,Rafael Frost Remix,,,D7RyGEWKStA,6172,s02961,v03408
-167,22,1,ID,ID,,,,D7RyGEWKStA,,,
+167,22,1,ID,ID,,,,D7RyGEWKStA,6391,,
 167,23,1,Santiago Nino & Damien Heck,Redsky,Santiago Nino Dub Mix,,,D7RyGEWKStA,6706,s02962,v03409
 168,1,1,Tiesto (with B.T.),Bright Morningstar,,Black Hole,,zm4_6bYysHk,31,s01231,v01095
 168,2,1,Stephen J Kroos,Formalistick,SJK Remix,Anjunabeats,,zm4_6bYysHk,446,s00375,v03410
@@ -3084,8 +3084,8 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 169,2,1,Above & Beyond pres. Tranquility Base,Oceanic,Sean Tyas Remix,Anjunabeats,,7_QWbPLCB_Y,,s00006,v00028
 169,3,1,Paul Webster Presents JPW,Wavelength,,Fraction Records,,7_QWbPLCB_Y,,s02968,v03419
 169,4,1,David West,Welsh Morphology,,Anjunadeep,Record of the Week,7_QWbPLCB_Y,623,s00239,v00087
-169,5,1,deadmau5,Faxing Berlin,,mau5trap,,7_QWbPLCB_Y,,s00648,v00391
-169,6,1,Markus Schulz,Fly To Colors,Signalrunners Remix,Coldharbour Recordings,,7_QWbPLCB_Y,,s00645,v03420
+169,5,1,deadmau5,Faxing Berlin,,mau5trap,,7_QWbPLCB_Y,970,s00648,v00391
+169,6,1,Markus Schulz,Fly To Colors,Signalrunners Remix,Coldharbour Recordings,,7_QWbPLCB_Y,1315,s00645,v03420
 169,7,1,Tiesto (with B.T.),Bright Morningstar,,Black Hole,,7_QWbPLCB_Y,1523,s01231,v01095
 169,8,1,Miikka Leinonen,Shadow Hearts,,Alter Ego Digital,,7_QWbPLCB_Y,,s02969,v03421
 169,9,1,Alex Bartlet,Touch The Sun,Duende Dub Mix,Duende Music,,7_QWbPLCB_Y,,s00387,v00389
@@ -3142,7 +3142,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 171,15,1,Ahnken,First Division,,CDR,,4Xg80SltY28,4797,s01240,v01105
 171,16,1,Tim Preijers,Glazed Eyes,Will Holland Remix,Enhanced,,4Xg80SltY28,5088,s02983,v03441
 171,17,2,Paul Kalkbrenner,Keule,,CDR,Guest mix,4Xg80SltY28,5407,s02984,v03442
-171,18,2,ID,ID,,,,4Xg80SltY28,,,
+171,18,2,ID,ID,,,,4Xg80SltY28,5654,,
 171,19,2,Mandy Reid,Up The Tempo,,CDR,,4Xg80SltY28,5849,s02985,v03443
 171,20,2,Activa,Flashpoint,,Spinnin,,4Xg80SltY28,6179,s00642,v01099
 171,21,2,Simon Patterson,We'll See,,Spinnin,,4Xg80SltY28,6511,s00652,v00395
@@ -3161,7 +3161,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 172,12,1,Oliver Moldan & Isma-Ae,Five Five Zero,,Hope Recordings,,g-8hFWZmPxw,3980,s00651,v01110
 172,13,1,Moonforce,Pacific Moon,,Magic Island,,g-8hFWZmPxw,4166,s01236,v01101
 172,14,1,M.I.K.E,Nu Sensation,Club Mix,Club Elite,,g-8hFWZmPxw,4465,s01238,v01103
-172,15,1,Ben Gold,Roll Cage,Aly & Fila Mix,Discover,,g-8hFWZmPxw,,s02987,v03445
+172,15,1,Ben Gold,Roll Cage,Aly & Fila Mix,Discover,,g-8hFWZmPxw,4793,s02987,v03445
 172,16,1,Sander van Doorn,Riff,,Spinnin',,g-8hFWZmPxw,5146,s01243,v01111
 172,17,2,Alex Bartlett,Touch The Sun,Rank1 Remix,,Guest mix,g-8hFWZmPxw,,s00387,v03446
 172,18,2,Booka Shade,In White Room,Ronski Speed Rework,,,g-8hFWZmPxw,,s02988,v03447
@@ -3233,7 +3233,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 175,18,2,Paul Oakenfold,Not Over Yet,Robert Vadney's 3am Goodbye Mix,,Guest mix,-UtbRk_Hyuc,5345,s03011,v03480
 175,19,2,Jan Johnston,Sleeping Satellite,Kenneth Thomas Remix,,,-UtbRk_Hyuc,5797,s03012,v03481
 175,20,2,Bad Apples,Get It On,Nat Monday Remix,,,-UtbRk_Hyuc,6229,s03013,v03482
-175,21,2,Jeckyll & Hyde,Frozen Flame,Nat Monday Mix,,,-UtbRk_Hyuc,,s03014,v03483
+175,21,2,Jeckyll & Hyde,Frozen Flame,Nat Monday Mix,,,-UtbRk_Hyuc,6507,s03014,v03483
 175,22,2,Paul Oakenfold,No Compromise,Mark Norman Mix,,,-UtbRk_Hyuc,6813,s03015,v03484
 176,1,1,Bjorn Akesson,Sunchaser,,CDR,,pLBfTblPsvk,34,s00392,v00398
 176,2,1,Signalrunners,Recoil,,AVA Recordings,,pLBfTblPsvk,369,s00654,v00399
@@ -3253,7 +3253,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 176,16,2,David West,True Love,Vadim Soloviev Remix,,Guest mix,pLBfTblPsvk,5426,s00388,v03488
 176,17,2,Mike Shiver,Untitled,,,,pLBfTblPsvk,5801,s03018,v03489
 176,18,2,Mainx,88 to Piano,D-Factor Remake,,,pLBfTblPsvk,6156,s03019,v03490
-176,19,2,White Label,Run to You,Rafael Frost Remix,,,pLBfTblPsvk,,s03020,v03491
+176,19,2,White Label,Run to You,Rafael Frost Remix,,,pLBfTblPsvk,6416,s03020,v03491
 176,20,2,Remo Con,Cold Front,Bart Claessen Remix,,,pLBfTblPsvk,6750,s00235,v01076
 177,1,1,Markus Schulz & Andy Moor,Daydream,,Coldharbour,,b9rTtUwRwBU,31,s00168,v00167
 177,2,1,Talla 2XLC,No In Between,Duderstadt Dub,Breathe,,b9rTtUwRwBU,395,s00656,v00403
@@ -3266,7 +3266,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 177,9,1,Jon O'Bir Pres. Outlaws,Ways & Means,,Conspiracy,,b9rTtUwRwBU,2805,s00655,v00401
 177,10,1,Simon Patterson,We'll See,,Spinnin',,b9rTtUwRwBU,3043,s00652,v00395
 177,11,1,Adam Nickey,Never Gone,Sequentia Remix,Anjunabeats,Web Vote Winner,b9rTtUwRwBU,3440,s00052,v00402
-177,12,1,Armin van Buuren,The Sound of Goodbye,Nic Chagall Drumbeat Re-Edit,Armada,,b9rTtUwRwBU,,s03023,v03495
+177,12,1,Armin van Buuren,The Sound of Goodbye,Nic Chagall Drumbeat Re-Edit,Armada,,b9rTtUwRwBU,3840,s03023,v03495
 177,13,1,Michael Cassette,David,Allende Remix,Anjunadeep,,b9rTtUwRwBU,4177,s00386,v00406
 177,14,1,Kris O'Neil vs Daniel Kandi,Back Home,Original Mix,Mondo,,b9rTtUwRwBU,4501,s01252,v01117
 177,15,1,Terry Ferminal,Deep Inside,,Be Yourself Music,,b9rTtUwRwBU,4830,s00657,v00404
@@ -3334,7 +3334,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 180,11,1,Maor Levi,Shapes,Oliver Smith Remix,Anjunabeats,Web Vote Winner,JxI22EiemfU,3634,s00121,v00029
 180,12,1,Dennis Sheperd,A Tribute to Life,Martin Roth Remix,MPFS Records,,JxI22EiemfU,4019,s00394,v00409
 180,13,1,Nitrous Oxide,Amnesia,Vadran Remix,Anjunabeats,,JxI22EiemfU,4290,s00164,v03517
-180,14,1,Monogato 'Gearbox',,,CDR,,JxI22EiemfU,,s03038,v03518
+180,14,1,Monogato 'Gearbox',,,CDR,,JxI22EiemfU,4585,s03038,v03518
 180,15,1,Ferry Corsten,Brainbox,,Flashover Recordings,,JxI22EiemfU,5033,s03039,v03519
 180,16,2,Solarstone+Alucard,Late Summer Fields,Deeper Sunrise Mix edit,Solaris,Guest mix,JxI22EiemfU,5439,s00395,v03520
 180,17,2,Markus Schulz,Perfect,,,,JxI22EiemfU,5762,s00396,v03521
@@ -3367,7 +3367,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 181,21,2,Carlos,Alanda,Leon Bolier Remix,,,TGWZuD11fgg,6720,s03052,v03537
 181,22,2,Evbointh,One Wish,Daniel Kandi Remix,,,TGWZuD11fgg,6991,s00040,v03538
 182,1,1,Ronski Speed,Love All The Pain Away,Kyau & Albert Dub Mix,Euphonic,,K0eXwDYWaAs,31,s00242,v03539
-182,2,1,Unknown,Passion,Sly One vs. Jurrane Remix,CDr,,K0eXwDYWaAs,,,
+182,2,1,Unknown,Passion,Sly One vs. Jurrane Remix,CDr,,K0eXwDYWaAs,274,,
 182,3,1,Maor Levi,Shapes,Oliver Smith Remix,Anjunabeats,,K0eXwDYWaAs,610,s00121,v00029
 182,4,1,Bissen,Quicksand,,Armada,Record of the Week,K0eXwDYWaAs,942,s00243,v00412
 182,5,1,Above and Beyond Pres. Tranquility Base,Buzz,Breakfast Remix,Anjunabeats,,K0eXwDYWaAs,1342,s00042,v00411
@@ -3380,7 +3380,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 182,12,1,Red Carpet,Alright,Chris Barratt Remix,,,K0eXwDYWaAs,4019,s03054,v03542
 182,13,1,Lange,Songless,,Lange Recordings,,K0eXwDYWaAs,4479,s00053,v00172
 182,14,1,Espen,Wet Sequence,,Moki,,K0eXwDYWaAs,4805,s03055,v03543
-182,15,1,Jaytech,Essence,,Anjunadeep,,K0eXwDYWaAs,,s01237,v01102
+182,15,1,Jaytech,Essence,,Anjunadeep,,K0eXwDYWaAs,5100,s01237,v01102
 182,16,2,Judge Jules,Laid Bare,,,Guest mix,K0eXwDYWaAs,5336,s03056,v03544
 182,17,2,Kyau & Albert,7 Skies,,,,K0eXwDYWaAs,5709,s01246,v03545
 182,18,2,Gareth Emery,More Than Anything,,,,K0eXwDYWaAs,5890,s00660,v03546
@@ -3394,7 +3394,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 183,5,1,The Thrillseekers,New Life,Mike Koglin Remix,Adjusted,,eIhl2zUvvwc,1456,s00321,v03548
 183,6,1,Bissen,Quicksand,,ASOT,,eIhl2zUvvwc,1750,s00243,v00412
 183,7,1,Randy Boyer & Eric Tadla,Stemcell,Nisona vs. Static Blue Remix,Flashover Recordings,,eIhl2zUvvwc,2111,s01261,v03549
-183,8,1,E.B.T.G.,Missing,Tenishia Bootleg,CDR,,eIhl2zUvvwc,,s03058,v03550
+183,8,1,E.B.T.G.,Missing,Tenishia Bootleg,CDR,,eIhl2zUvvwc,2502,s03058,v03550
 183,9,1,JPL,Colder Than You,Funabashi Remix,Captured Digital,,eIhl2zUvvwc,2844,s03059,v03551
 183,10,1,B.E.N. vs. Digital Nature feat. Brandon A. Godfrey,Save Me God,Sied van Riel Mix,Total Digital,,eIhl2zUvvwc,3172,s03060,v03552
 183,11,1,Ronski Speed,Love All The Pain Away,Kyau & Albert Remix,Euphonic,Web Vote Winner,eIhl2zUvvwc,3469,s00242,v01120
@@ -3426,9 +3426,9 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 184,15,1,Allende,Tricky Waters,,CDR,,4hcfR9S07Eg,4686,s03070,v03567
 184,16,1,D-Factor,Raw & Nasty,,Captivating Sounds,,4hcfR9S07Eg,5107,s01260,v01126
 184,17,2,Adam K & Soha,Twilight,Deadmau5 remix,HotBox Digital,Guest mix,4hcfR9S07Eg,5365,s01256,v03568
-184,18,2,Unknown,Rest Here,,CDR,,4hcfR9S07Eg,,,
+184,18,2,Unknown,Rest Here,,CDR,,4hcfR9S07Eg,5640,,
 184,19,2,Nic Chagell,Borderline,,High Contrast,,4hcfR9S07Eg,6052,s01251,v01116
-184,20,2,Polymental,Chapter One,,Five AM / Flutterspark,,4hcfR9S07Eg,,s03071,v03569
+184,20,2,Polymental,Chapter One,,Five AM / Flutterspark,,4hcfR9S07Eg,6448,s03071,v03569
 184,21,2,Orjan Nilsen pres. Dominic Dominion,Black Mamba,,Octavius,,4hcfR9S07Eg,6752,s03072,v03570
 185,1,1,Mark Norman,Niagara,Extended Version,Magik Musik,,HfPcZMd2yX0,31,s03073,v03571
 185,2,1,Signalrunners,Electric Sheep,,Anjunabeats,,HfPcZMd2yX0,339,s00120,v00168
@@ -3511,7 +3511,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 188,18,2,Roland Klinkenberg & Dj Remy,Mexico Can Wait,,68 Recordings,,JcN0bcyU95w,5389,s03090,v03600
 188,19,2,Infintize,Devlish,Dj Remy & Roland Klinkenberg remix,CDR,,JcN0bcyU95w,5744,s03091,v03601
 188,20,2,Glenn Morrison,Circles,,Pilot 6 Records,,JcN0bcyU95w,6002,s00399,v00173
-188,21,2,Unknown,,,,,JcN0bcyU95w,,,
+188,21,2,Unknown,,,,,JcN0bcyU95w,6357,,
 188,22,2,Gerry Menu,Pay and Lay,,CDR,,JcN0bcyU95w,6652,s03092,v03602
 188,23,2,King Unique,Yohkoh,,Curfew,,JcN0bcyU95w,6894,s03093,v03603
 189,1,1,8 Wonders,Rendezvous,,Armada,,zg2evGZkRX4,34,s01279,v01143
@@ -3661,7 +3661,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 196,3,1,Brian Eno,An Ending,Leama & Moor Mix,White,,vsaTd3313bY,,s00943,v03656
 196,4,1,Probspot,Foreplay,,Lost Language,,vsaTd3313bY,560,s00940,v00746
 196,5,1,Sarah McLachlan,World On Fire,Junkie XL Mix,BMG,,vsaTd3313bY,875,s00148,v00041
-196,6,1,White Room,White Room,,Liquid Asset,,vsaTd3313bY,,s00202,v00060
+196,6,1,White Room,White Room,,Liquid Asset,,vsaTd3313bY,1316,s00202,v00060
 196,7,1,Li Kwan,Point Zero,Leama & Moor Mix,Liquid Asset,,vsaTd3313bY,1743,s00203,v00717
 196,8,1,Planisphere,Symphotek,,Bonzai,,vsaTd3313bY,2111,s00206,v00064
 196,9,1,Oliver Prime,Radiance,,Reset,,vsaTd3313bY,2394,s00318,v00283
@@ -3734,7 +3734,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 199,13,1,Mike Mikhjian,Endless Existence,Soliquid Walking On Clouds Remix,Alter Ego,,0Ek8DrQE2Ck,4453,s01297,v01170
 199,14,1,Markus Schossow presents Progesia,Tears Behind Sunglasses,,Liquid,,0Ek8DrQE2Ck,4828,s01298,v01171
 199,15,2,Breakfast &,Big Mike,"Saint-Jules ""Only Two Should Know""",CDR,Guest mix,0Ek8DrQE2Ck,5157,s03145,v03676
-199,16,2,ID,ID,,,,0Ek8DrQE2Ck,,,
+199,16,2,ID,ID,,,,0Ek8DrQE2Ck,5550,,
 199,17,2,Ferry Corsten,Into The Dark,Breakfast Mix,Flashover,,0Ek8DrQE2Ck,5908,s00671,v03677
 199,18,2,Paul Oakenfold,Southern Sun,Tiesto Remix,Perfecto,,0Ek8DrQE2Ck,6366,s01299,v03678
 199,19,2,Breakfast,The Horizon,,Flashover,,0Ek8DrQE2Ck,6875,s00245,v00174
@@ -3851,7 +3851,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 202,18,2,Glenn Morrison,Blue Skies with Linda,,,Guest mix,fGFv9zkmB_s,5389,s03163,v03707
 202,19,2,Envio,For You,The Blizzard Remix,,,fGFv9zkmB_s,5807,s03164,v03708
 202,20,2,Utah Saints,Something Good,J Scott G + Anthony Ross Remix,,,fGFv9zkmB_s,6219,s03165,v03709
-202,21,2,ID,ID,,,,fGFv9zkmB_s,,,
+202,21,2,ID,ID,,,,fGFv9zkmB_s,6510,,
 202,22,2,Dirty dot,Heat of Pain,Monogato Remix,,,fGFv9zkmB_s,6850,s03166,v03710
 203,1,1,Anjunabeats,Volume One,7 Skies & Static Blue Remix,Anjunabeats,,mnGIlrcEk_I,19,s00352,v01182
 203,2,1,Mark Pledger & Matt Hardwick,Fallen Tides,Simon Patterson Remix,Anjunabeats,,mnGIlrcEk_I,436,s00029,v00430
@@ -3895,7 +3895,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 204,17,2,Royal Kinks,Borrowed Time,Michael Cassette Remix,,Guest mix,TjieKSAJ-0A,5431,s03186,v03734
 204,18,2,Super8 & Dj Tab,Helsinki Scorchin',Michael Cassette Remix,,,TjieKSAJ-0A,5920,s00026,v00418
 204,19,2,Squash 84,Lacrosse,,,,TjieKSAJ-0A,6307,s01310,v01186
-204,20,2,whitelabel,,,,,TjieKSAJ-0A,,s03187,v03735
+204,20,2,whitelabel,,,,,TjieKSAJ-0A,6656,s03187,v03735
 204,21,2,Michael Cassette,Shadow's Movement,,,,TjieKSAJ-0A,7009,s00119,v00089
 205,1,1,Markus Schulz feat. Dauby,Perfect,Agnelli & Nelson Remix,Coldharbour Recordings,,KorLg0pQQrI,31,s00396,v00431
 205,2,1,Prospekt,Electrofly,Nitrous Oxide Remix,Lost Language,,KorLg0pQQrI,382,s01311,v01187
@@ -3923,9 +3923,9 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 206,4,1,Stoneface & Terminal,Pictures,Club Mix,Euphonic,Record of the Week,_UYufItxbF0,1074,s00407,v00183
 206,5,1,Markus Schulz feat. Dauby,Perfect,Agnelli & Nelson Remix,Coldharbour Recordings,,_UYufItxbF0,1394,s00396,v00431
 206,6,1,Arnej,"people Come, People Go",Maor Levi Remix,Armada,,_UYufItxbF0,1758,s01313,v01189
-206,7,1,Chad Cisneros,Forever,,CDR,,_UYufItxbF0,,s03194,v03745
+206,7,1,Chad Cisneros,Forever,,CDR,,_UYufItxbF0,2171,s03194,v03745
 206,8,1,DJ Tommyboy,The Insider,Kilholm Remix,Infrasonic Recordings,,_UYufItxbF0,2504,s03195,v03746
-206,9,1,N20 vs Cell,X-414,,Monster Force,,_UYufItxbF0,,s03196,v03747
+206,9,1,N20 vs Cell,X-414,,Monster Force,,_UYufItxbF0,2842,s03196,v03747
 206,10,1,Prospekt,Electrofly,Nitrous Oxide Remix,Lost Language,,_UYufItxbF0,3232,s01311,v01187
 206,11,1,Adam Nickey,Shift,,Anjunabeats,Web Vote Winner,_UYufItxbF0,3650,s00673,v00432
 206,12,1,Airbase pres. Parc,Kingpin,Steve Allen & Ben Alonzi remix,Diverted Recordings,,_UYufItxbF0,4021,s01307,v01184
@@ -3936,7 +3936,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 206,17,2,Simon Patterson,Smack,,Spinnin',,_UYufItxbF0,5795,s00676,v00434
 206,18,2,Activa,Remember,,Vandit,,_UYufItxbF0,6167,s03198,v03750
 206,19,2,Armin,If You Should Go,John O'Callaghan Remix,Armind,,_UYufItxbF0,6501,s00674,v03751
-206,20,2,Unknown feat. Unknown,Unknown,Unknown Mix,Unknown Recordings,,_UYufItxbF0,,,
+206,20,2,Unknown feat. Unknown,Unknown,Unknown Mix,Unknown Recordings,,_UYufItxbF0,6821,,
 207,1,1,Oceanlab,Sirens Of The Sea,Above & Beyond Club Mix,Anjunabeats,,YihtwxYm-yY,32,s00013,v00184
 207,2,1,Stoneface & Terminal,Pictures,Club Mix,Euphonic,,YihtwxYm-yY,405,s00407,v00183
 207,3,1,Adam Nickey,Shift,,Anjunabeats,,YihtwxYm-yY,690,s00673,v00432
@@ -3944,9 +3944,9 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 207,5,1,Simon Patterson,Smack,,Reset Recordings,,YihtwxYm-yY,1436,s00676,v00434
 207,6,1,Markus Schulz feat. Dauby,Perfect,Agnelli & Nelson Remix,Coldharbour Recordings,,YihtwxYm-yY,1751,s00396,v00431
 207,7,1,Van Riel & Huinink,Minimal Symphony,Original Mix / A&B Edit,Spinnin',,YihtwxYm-yY,2059,s01316,v03752
-207,8,1,Tritonal,Forever,,CDr,,YihtwxYm-yY,,s01317,v01194
+207,8,1,Tritonal,Forever,,CDr,,YihtwxYm-yY,2321,s01317,v01194
 207,9,1,Erik de Koning,Dream Flight,Mike Nichol Remix,ASOT,,YihtwxYm-yY,2631,s03199,v03753
-207,10,1,Prospekt,Elektrofly,Nitrous Oxide Remix,Lost Language,,YihtwxYm-yY,,s01318,v01195
+207,10,1,Prospekt,Elektrofly,Nitrous Oxide Remix,Lost Language,,YihtwxYm-yY,3000,s01318,v01195
 207,11,1,David Newsum,From Dubai with Love,,Discover,Web Vote Winner,YihtwxYm-yY,3410,s00675,v00433
 207,12,1,Richard Grey,All In,,Greyhome,,YihtwxYm-yY,3762,s03200,v03754
 207,13,1,Alex Costa,Pull & Bear,Komytea Remix,Presslab,,YihtwxYm-yY,4058,s03201,v03755
@@ -3956,7 +3956,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 207,17,2,Mirco de Govia,Sleeping Beauty,,Euphonic,Guest mix,YihtwxYm-yY,5333,s00678,v03758
 207,18,2,Gianluca Motta ft Molly,Not Alone,Deadmau5 Remix,WeLoveMuzik,,YihtwxYm-yY,5572,s00249,v01191
 207,19,2,Cressida,6AM,Kyau & Albert Remix,Euphonic,,YihtwxYm-yY,5953,s00086,v00094
-207,20,2,ID,ID,,,,YihtwxYm-yY,,,
+207,20,2,ID,ID,,,,YihtwxYm-yY,6237,,
 207,21,2,Martin Roth & Alex Bartlett,Off The World,Lange Remix,Vandit,,YihtwxYm-yY,6571,s03202,v03759
 207,22,2,Stoneface & Terminal,Pictures,Club Mix,Euphonic,,YihtwxYm-yY,6910,s00407,v00183
 208,1,1,Stoneface & Terminal,Pictures,Club Mix,Euphonic,,RMlFsp40Sfs,122,s00407,v00183
@@ -3997,7 +3997,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 209,13,1,Adam White V Rozza,Love Angles,,Emalodic,,zoY8XlatO_w,4297,s01328,v01206
 209,14,1,The Filterheadz,Untitled,,CDr,,zoY8XlatO_w,4662,s03218,v03776
 209,15,1,Squash 84,Lacrosse,,CDr,,zoY8XlatO_w,4955,s01310,v01186
-209,16,2,Pryda,F12,,,Guest mix,zoY8XlatO_w,,s03219,v03777
+209,16,2,Pryda,F12,,,Guest mix,zoY8XlatO_w,5280,s03219,v03777
 209,17,2,Jay Lumen,Calypso,,,,zoY8XlatO_w,5581,s00406,v00182
 209,18,2,Electrobios & Interplay,With You,,,,zoY8XlatO_w,5839,s00125,v00093
 209,19,2,Armin van Buuren,If You Should Go,Inpetto vs Duderstadt Instrumental,,,zoY8XlatO_w,6098,s00674,v03778
@@ -4061,8 +4061,8 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 212,12,1,Esmaye,Secret Garden,Myon & Shane54 Dub,CDR,,nkVIjPMlBGU,,s03240,v03808
 212,13,1,DJ Shultz & The Immoral Monkeys vs. Elad Efrati,Boena Ya Manyak,,CDR,,nkVIjPMlBGU,4758,s00685,v00437
 212,14,1,Armin van Buuren feat. Jenifer Rene,Fine Without You,,Armada,,nkVIjPMlBGU,5099,s00409,v01216
-212,15,2,Coleman and Melvoin,Theme to Heroes,Filo and Peri Remix,,Guest mix,nkVIjPMlBGU,,s03241,v03809
-212,16,2,ID,ID,,,,nkVIjPMlBGU,,,
+212,15,2,Coleman and Melvoin,Theme to Heroes,Filo and Peri Remix,,Guest mix,nkVIjPMlBGU,5406,s03241,v03809
+212,16,2,ID,ID,,,,nkVIjPMlBGU,5665,,
 212,17,2,Markus Schulz vs Andy Moor,Daydream,Edit,,,nkVIjPMlBGU,5959,s00168,v03810
 212,18,2,Matt Hardwick vs Gulf,Impossible,,,,nkVIjPMlBGU,6086,s03242,v03811
 212,19,2,Plastic Boy,Rise Up,,,,nkVIjPMlBGU,6226,s01334,v01217
@@ -4174,7 +4174,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 217,15,1,Jaytech,Groove Nova,Original Mix,Anjundeep,,0miGq_A7XiI,4495,s00688,v03865
 217,16,1,Darren Tate,On the 7th Day,,Mondo,,0miGq_A7XiI,4789,s00686,v00439
 217,17,1,Johan Vermeulen,Do Not Cross,,Anjunadeep,,0miGq_A7XiI,5212,s00672,v00428
-217,18,2,ID,ID,,,Guest mix,0miGq_A7XiI,,,
+217,18,2,ID,ID,,,Guest mix,0miGq_A7XiI,5466,,
 217,19,2,Paul Van Dyk,Let Go,Emanuele Esposito Mix,Vandit,,0miGq_A7XiI,5666,s00403,v03866
 217,20,2,Panoptic,Surface,,,,0miGq_A7XiI,6290,s03276,v03867
 217,21,2,Jay Lumen,Calypso,Original Mix,Anjunadeep,,0miGq_A7XiI,6650,s00406,v00182
@@ -4217,7 +4217,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 219,15,1,Hydro Aquatic,Aurora,,CDR,,LFRxZM28Ank,4722,s03292,v03888
 219,16,1,Tritonal,Essence of Kea,,Levare,,LFRxZM28Ank,5056,s03293,v03889
 219,17,2,Robert Babicz,Dark Flower,Joris Voorn Remix,Audiomatique,Guest mix,LFRxZM28Ank,5380,s01352,v03890
-219,18,2,Unknown,Unknown,,,,LFRxZM28Ank,,,
+219,18,2,Unknown,Unknown,,,,LFRxZM28Ank,5710,,
 219,19,2,Wippenberg pres. Sphaera,Back,,Black Hole,,LFRxZM28Ank,6083,s03294,v03891
 219,20,2,Wippenberg pres. Sphaera,Front,,Black Hole,,LFRxZM28Ank,6496,s03295,v03892
 219,21,2,Zoo Brazil,Kalle,,Nero,,LFRxZM28Ank,6907,s03296,v03893
@@ -4329,7 +4329,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 224,20,2,Ali Wilson,Off Key,,,,hF2QWVNTzz8,6475,s03332,v03939
 224,21,2,Simon Patterson vs Sean Tyas,Somethin's Up,,,,hF2QWVNTzz8,6819,s01362,v01242
 225,1,1,OceanLab,Good Day,Album mix,Anjunabeats,,zUM1MC7Xius,31,s03333,v03940
-225,2,1,Jon O'Bir,Sunrise,Extended Album Version,Vandit,,zUM1MC7Xius,,s03334,v03941
+225,2,1,Jon O'Bir,Sunrise,Extended Album Version,Vandit,,zUM1MC7Xius,368,s03334,v03941
 225,3,1,Signalrunners,These Shoulders,Oliver Smith Remix,Anjunabeats,,zUM1MC7Xius,579,s00008,v00015
 225,4,1,Gianluca Motta,Not Alone,Martin Roth Nu-Style DUB,WeLoveMuzik,Record of the Week,zUM1MC7Xius,874,s00249,v00453
 225,5,1,Marco V & Sander van Doorn,Organic,,In Charge Records,,zUM1MC7Xius,1258,s03335,v03942
@@ -4347,7 +4347,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 225,17,1,OceanLab,On The Beach,Album Mix,Anjunabeats,,zUM1MC7Xius,5111,s03342,v03949
 225,18,2,Joonas Hahmo,Sound Of Sunday,Tech Club Mix,Anjunadeep,Guest mix,zUM1MC7Xius,5388,s00166,v03950
 225,19,2,Proff,Sydney,CDR,,,zUM1MC7Xius,5626,s03343,v03951
-225,20,2,ID,ID,,,,zUM1MC7Xius,,,
+225,20,2,ID,ID,,,,zUM1MC7Xius,5941,,
 225,21,2,Joonas Hahmo,Cocktail Bar,,Anjunadeep,,zUM1MC7Xius,6301,s00417,v00451
 225,22,2,Paul Keeley,A Sort Of Home Coming,Michael Cassette Remix,Anjunadeep,,zUM1MC7Xius,6637,s03344,v03952
 225,23,2,Alex Kunnari,Unstable,Joonas Hahmo Remix,In Trance We Trust,,zUM1MC7Xius,6937,s01366,v01247
@@ -4386,7 +4386,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 227,10,1,Mansun,Wide Open Space,Greg Downety Remix,CDR,,Mr0RW3fnjWw,2971,s03356,v03971
 227,11,1,Above & Beyond pres. OceanLab,Breaking Ties,A&B's 2008 Analog Haven Mix,,,Mr0RW3fnjWw,3228,s00015,v03972
 227,12,1,Kiholm,Fragile,Daniel Kandi Remix,CDR,,Mr0RW3fnjWw,3590,s00412,v03973
-227,13,1,ID,ID,,,,Mr0RW3fnjWw,,,
+227,13,1,ID,ID,,,,Mr0RW3fnjWw,3896,,
 227,14,1,Above & Beyond pres. Tranquility base,Oceanic,Sean Tyas Remix - A&B edit,Anjunabeats,,Mr0RW3fnjWw,4230,s00006,v03974
 227,15,1,Above & Beyond,Alone Tonight,edit,Anjunabeats,,Mr0RW3fnjWw,4522,s00021,v03975
 227,16,1,Above & Beyond pres. OceanLab,Miracle,A&B Club Mix,Anjunabeats,,Mr0RW3fnjWw,4917,s00044,v03976
@@ -4411,7 +4411,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 228,11,1,John Askew,Fade To Black,,Discover,,gUlvIVIcU08,3245,s03363,v03987
 228,12,1,OceanLab,On A Good Day,12 inch mix,Anjunabeats,Web Vote Winner,gUlvIVIcU08,3596,s00002,v03988
 228,13,1,Alexander Popov,Awakening,,Vandit,,gUlvIVIcU08,4018,s03364,v03989
-228,14,1,MattHardwick,Untitled,Original Progressive Mix,CDR,,gUlvIVIcU08,,s03365,v03990
+228,14,1,MattHardwick,Untitled,Original Progressive Mix,CDR,,gUlvIVIcU08,4299,s03365,v03990
 228,15,1,Arcane Science,Twisted Intent,Mike Koglin Remix,NOYS,,gUlvIVIcU08,4496,s03366,v03991
 228,16,1,Projex,Alive,Dreas Remix,CDR,,gUlvIVIcU08,4792,s03367,v03992
 228,17,1,Airborne Angel,The Unit,Paul Miller Remix,Nudepth,,gUlvIVIcU08,5099,s03368,v03993
@@ -4442,7 +4442,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 229,19,2,tyDi,Hide,Andy Moor's Eco-Rub,AVA recordings,,WU_MErwIy-Y,5859,s01367,v04013
 229,20,2,Lange,Out of the Sky,Kyau & Albert Remix,Maelstrom,,WU_MErwIy-Y,6258,s00173,v00455
 229,21,2,Paul van Dyk,New York City,Super8 & Tab Remix,Vandit,,WU_MErwIy-Y,6529,s00118,v00195
-229,22,2,ID,ID,Dub,AVA Recordings,,WU_MErwIy-Y,,,
+229,22,2,ID,ID,Dub,AVA Recordings,,WU_MErwIy-Y,6972,,
 230,1,1,Paul van Dyk & Starkillers & Austin Leeds feat. Ashley Tomberlin,New York City,Super8 & Tab Remix,,,,37,s00118,v00195
 230,2,1,Shah & Cosmo pres. Purple Mood,Chinese Theatre,Shah & Cosmo Original Mix,,,,319,s03380,v04014
 230,3,1,Tritonal,Forever,,,,,594,s01317,v01194
@@ -4619,8 +4619,8 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 238,10,1,Kyau & Albert,Hide & Seek,Club Mix,Euphonic,,Njr3vpMWXNo,3256,s00706,v01265
 238,11,1,Kandi & Neumann,Let Go,,Anjunabeats,Web Vote Winner,Njr3vpMWXNo,3527,s00416,v00463
 238,12,1,Marcus Schossow,The Last Pluck,Fluffy Mix,Tone Diary,,Njr3vpMWXNo,3893,s01393,v01278
-238,13,1,ID,,,,,Njr3vpMWXNo,,,
-238,14,1,Mat Zo,Defined,,Anjunabeats,,Njr3vpMWXNo,4487,s01387,v01266
+238,13,1,ID,,,,,Njr3vpMWXNo,4845,,
+238,14,1,Mat Zo,Defined,,Anjunabeats,,Njr3vpMWXNo,,s01387,v01266
 238,15,1,Skytech,ID,,,,Njr3vpMWXNo,,,
 238,16,1,Sia,Buttons,Markus Schulz Return To Coldharbour Dub,Coldharbour Recordings,,Njr3vpMWXNo,5218,s00709,v04103
 238,17,2,Leon Bolier,Dnipro,,2 Play Records,Guest mix,Njr3vpMWXNo,5451,s03436,v04104
@@ -4799,7 +4799,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 246,18,2,Oliver Smith,Cirrus,,,Guest mix,dJ88gL1fjmo,5290,s00087,v00096
 246,19,2,Bryan Kearney,You Will Never Be Forgotten,Activa Remix,,,dJ88gL1fjmo,5636,s03498,v04184
 246,20,2,Ben Gold,Way Of Life,Sean Tyas Remix,,,dJ88gL1fjmo,5995,s03499,v04185
-246,21,2,Unknown,,,,,dJ88gL1fjmo,,,
+246,21,2,Unknown,,,,,dJ88gL1fjmo,6361,,
 246,22,2,Simon Patterson,Thump,,,,dJ88gL1fjmo,6775,s01413,v01303
 247,1,1,Dreas vs. Alex Robert,Mormugao,,Motion Music,,_Ega6DNpKao,38,s00426,v00202
 247,2,1,Tritonal,What I Say,Dub,AvA,,_Ega6DNpKao,399,s01383,v04186
@@ -4814,7 +4814,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 247,11,1,Sebastian Sand,Steam,,Euphonic,Web Vote Winner,_Ega6DNpKao,3478,s01410,v01301
 247,12,1,Mr. Sam & ClAud9,Cygnes,,Appia Music,,_Ega6DNpKao,3794,s00710,v04190
 247,13,1,Fast Distance,Playa de Oro,,Wildchild,,_Ega6DNpKao,4142,s01412,v01302
-247,14,1,Dean Coleman feat DCLA,I Want You,Andrew Bayer Remix,Yoshitoshi,,_Ega6DNpKao,,s00719,v00473
+247,14,1,Dean Coleman feat DCLA,I Want You,Andrew Bayer Remix,Yoshitoshi,,_Ega6DNpKao,4474,s00719,v00473
 247,15,1,Sclavonia,Thalia,,Addictive Global,,_Ega6DNpKao,4749,s03501,v04191
 247,16,1,Mark Pledger vs. Matt Hardwick feat. Melinda Gareh,Fallen Tides,Mat Zo Remix,Anjunabeats,,_Ega6DNpKao,5023,s00029,v04192
 247,17,2,NOP,Cubic Loop,D Nox & Beckers Remix,Bus,Guest mix,_Ega6DNpKao,5320,s03502,v04193
@@ -4850,7 +4850,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 249,5,1,Ferry Corsten feat. Betsie Larkin,Made Of Love,Super8 & Tab Remix,Flashover,,EuM112zlxgQ,1420,s00130,v01308
 249,6,1,Mr. Sam & Cloud9,Cygnes,,Appia Music,,EuM112zlxgQ,1832,s01415,v04201
 249,7,1,Mike Koglin feat. Tania Laila,Find Me,Orjan Nielsen Dub,NOYS,,EuM112zlxgQ,2195,s00721,v01309
-249,8,1,Dean Coleman feat DCLA,I Want You,Andrew Bayer Remix,Yoshitoshi,,EuM112zlxgQ,,s00719,v00473
+249,8,1,Dean Coleman feat DCLA,I Want You,Andrew Bayer Remix,Yoshitoshi,,EuM112zlxgQ,2504,s00719,v00473
 249,9,1,Nitrous Oxide,Show Me,,Anjunabeats,,EuM112zlxgQ,2819,s00175,v00051
 249,10,1,Solarstone and Essence,Lunar Rings,Tritonal Dub,Solaris,,EuM112zlxgQ,3187,s00718,v01304
 249,11,1,Hydroid,The Eternal,Activa Remix,Vandit,,EuM112zlxgQ,3525,s00711,v01277
@@ -4909,7 +4909,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 251,17,2,Cosmic Gate,Not Enough Time Feat. Emma Hewitt,Club Mix,,,9RYr6-7pHBw,5743,s00722,v04214
 251,18,2,Ronald Steyn,Revolution,,,,9RYr6-7pHBw,6193,s03515,v04215
 251,19,2,Armin van Buuren,Rain,Cosmic Gate Remix,,,9RYr6-7pHBw,6446,s03516,v04216
-251,20,2,Sam Sharp,Roundabout,,,,9RYr6-7pHBw,,s01421,v04217
+251,20,2,Sam Sharp,Roundabout,,,,9RYr6-7pHBw,6932,s01421,v04217
 252,1,1,Nitrous Oxide,Magenta,,Anjunabeats,,InWa5j_38Pw,31,s00720,v00474
 252,2,1,Mike Sonar,Luna,,White,,InWa5j_38Pw,375,s03517,v04218
 252,3,1,Boom Jinx & Oliver Smith,Sunrise,Van der Vleuten's Sunset Remix,Anjunabeats,,InWa5j_38Pw,698,s00089,v00475
@@ -4967,7 +4967,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 254,18,2,Ian Betts & Dan Stone,Colliding Circles,Solar Movement Remix,Conspiracy,,f8NjI_zYL1E,5605,s03534,v04238
 254,19,2,Dan Stone,Touchdown In Singapore,,ASOT,,f8NjI_zYL1E,5953,s00418,v00194
 254,20,2,Mark Eteson feat. Dan Stone,Midas Touch,Onova Remix,Monster Force,,f8NjI_zYL1E,6357,s00244,v01326
-254,21,2,ID,ID,,,,f8NjI_zYL1E,,,
+254,21,2,ID,ID,,,,f8NjI_zYL1E,6746,,
 255,1,1,Cosmic Gate ft. Emma Hewitt,Not Enough Time,Andy Duguid Remix,Black Hole,,rWr56B4Mhtg,31,s00722,v01327
 255,2,1,Treadstone,Galaxia 2009,,flashover Recordings,,rWr56B4Mhtg,365,s03535,v04239
 255,3,1,Armin van Buuren,Face To Face,Martin Roth Remix,Armind,,rWr56B4Mhtg,700,s03536,v04240
@@ -4995,9 +4995,9 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 256,4,1,Mark Eteson & Zirenz,The Hymn,Original Mix,Anjunabeats,Record of the Week,Bv9Wh5HcoXU,1010,s00726,v01333
 256,5,1,Mat Zo,Lucky Strike,,Anjunabeats,,Bv9Wh5HcoXU,1446,s00429,v00204
 256,6,1,Activa,Rise Above,,Vandit,,Bv9Wh5HcoXU,1785,s03547,v04252
-256,7,1,Marcos feat. Emi Jarvi,Cosmicstring 2009,Activa Instrumental Remix,Cloud 9,,Bv9Wh5HcoXU,,s03548,v04253
+256,7,1,Marcos feat. Emi Jarvi,Cosmicstring 2009,Activa Instrumental Remix,Cloud 9,,Bv9Wh5HcoXU,2147,s03548,v04253
 256,8,1,Passive Progressive 'Hide Away',,7Skies & Static Blue Dub,Armada Music,,Bv9Wh5HcoXU,2537,s01433,v04254
-256,9,1,Maarten Hercules,Lightning Buzzyear,,Intuition,,Bv9Wh5HcoXU,,s03549,v04255
+256,9,1,Maarten Hercules,Lightning Buzzyear,,Intuition,,Bv9Wh5HcoXU,2927,s03549,v04255
 256,10,1,Signum,Jewellery by Nature,M6 Remix,Armind,,Bv9Wh5HcoXU,3237,s01429,v01329
 256,11,1,Paul Miller pres. Motion Blur,Liquidity,Suncatcher Remix,Nu Depth,Web Vote Winner,Bv9Wh5HcoXU,3561,s01430,v01330
 256,12,1,Bartlett & Dyor,Floating Beyond,Lange Remix,Lange Recordings,,Bv9Wh5HcoXU,3892,s03550,v04256
@@ -5029,7 +5029,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 257,17,2,Armin van Buuren feat. Jennifer Rene 'Fine Without You',,Sied Van Riel Remix,Armada Music,,ACPRD_tPIEE,5896,s03571,v04280
 257,18,2,DJ Eco 'Lost Angeles',,Breakfast Remix,Lunatique Records,,ACPRD_tPIEE,6193,s03572,v04281
 257,19,2,Ronski Speed 'Overfloat',,Ronski Speed pres. Sun Decade Mix,Euphonic,,ACPRD_tPIEE,6595,s03573,v04282
-257,20,2,Steve Noxx 'All Sound And Fury',,Marcos Remix,Lange Recordings,,ACPRD_tPIEE,,s03574,v04283
+257,20,2,Steve Noxx 'All Sound And Fury',,Marcos Remix,Lange Recordings,,ACPRD_tPIEE,6863,s03574,v04283
 258,1,1,Oliver Smith,Restless,Signalrunners Remix,Anjunabeats,,1PnBfjaG6r0,36,s00724,v00477
 258,2,1,Cressida,Nevermind,,Euphonic,,1PnBfjaG6r0,467,s03575,v04284
 258,3,1,Rapid Factor,Smokey Air,,CDr,,1PnBfjaG6r0,826,s01434,v04285
@@ -5117,7 +5117,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 262,12,1,Danilo Ercole,Wrong Place,,Captivating Sounds,,9ITLirgwx_I,4057,s03597,v04320
 262,13,1,Cosmic Gate,Whatever,Album Mix,Black Hole,,9ITLirgwx_I,4437,s01443,v01343
 262,14,1,Gai Barone,Lilith,,Afterglow Records,,9ITLirgwx_I,4735,s03598,v04321
-262,15,1,Unknown,Unknown,,Euphonic,,9ITLirgwx_I,,,
+262,15,1,Unknown,Unknown,,Euphonic,,9ITLirgwx_I,5023,,
 262,16,2,OceanLab,Lonely Girl,Gareth Emery Remix,Anjunabeats,Guest mix,9ITLirgwx_I,5296,s00017,v00032
 262,17,2,Audible,White Mouse,,Nellie,,9ITLirgwx_I,5707,s03599,v04322
 262,18,2,Dark Providers,Nasicilia,Ben Preston Remix,Armada,,9ITLirgwx_I,5967,s03600,v04323
@@ -5166,7 +5166,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 264,20,2,Ehren Stowers,Solar Dreams,Woody Van Eyden Remix,,,rpkdAQzTg28,6306,s03617,v04348
 264,21,2,Alex M.O.R.P.H.,Purple Audio,Woody Van Eyden Remix,,,rpkdAQzTg28,6422,s03618,v04349
 264,22,2,Armin van Buuren,Going Wrong,Alex M.O.R.P.H. B2B Woody Van Eyden Remix,,,rpkdAQzTg28,6562,s00408,v04350
-264,23,2,Woody Van Eyden,B.O.B.,No Break Dub,,,rpkdAQzTg28,,s03619,v04351
+264,23,2,Woody Van Eyden,B.O.B.,No Break Dub,,,rpkdAQzTg28,6871,s03619,v04351
 265,1,1,OceanLab,Lonely Girl,Gareth Emery Remix,Anjunabeats,,nGfCmrR4m5E,45,s00017,v00032
 265,2,1,Andy Moor & Ashley Wallbridge feat. Meighan Nealon,Faces,,CDr,,nGfCmrR4m5E,427,s00181,v00483
 265,3,1,Galen Behr & Leon Bolier,Wet Dream,,Violent Music,,nGfCmrR4m5E,749,s01449,v01352
@@ -5266,7 +5266,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 269,13,1,OceanLab,Lonely Girl,Ronski Speed Remix,Anjunabeats,,fSC8OfYOl5U,4313,s00017,v00486
 269,14,1,Chicane,Popiholla,,EMI/Modena,,fSC8OfYOl5U,4787,s00735,v01365
 269,15,1,Arty and Misha Kitone,Inside of Me,,Red Silver,,fSC8OfYOl5U,5137,s01462,v01363
-269,16,2,Yankle,Puppet Killer,,Intro,Guest mix,fSC8OfYOl5U,,s03652,v04399
+269,16,2,Yankle,Puppet Killer,,Intro,Guest mix,fSC8OfYOl5U,5424,s03652,v04399
 269,17,2,Yankle Pres. Yoni Yarchi,Modular Brain,,Proxoz,,fSC8OfYOl5U,5460,s03653,v04400
 269,18,2,Sissy,So Comfortable,Pillow One 'Genetics' Mix,White,,fSC8OfYOl5U,5780,s03654,v04401
 269,19,2,The Killers,Spaceman,Sander van Doorn Mix 2,White,,fSC8OfYOl5U,6067,s03655,v04402
@@ -5281,7 +5281,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 270,7,1,Filo & Peri,Drops Of Jupiter,Progressive Mix,Vandit,,prbkom8vig0,2265,s00737,v01368
 270,8,1,Ronski Speed,Are You?,Sun Decade Dub,Euphonic,,prbkom8vig0,2633,s00436,v01370
 270,9,1,Radion6,Starlight,,Oxygen,,prbkom8vig0,2931,s01467,v01371
-270,10,1,Jones & Stephenson,First Rebirth,Carlo Resoort Remix,Liquid,,prbkom8vig0,,s01468,v01372
+270,10,1,Jones & Stephenson,First Rebirth,Carlo Resoort Remix,Liquid,,prbkom8vig0,3193,s01468,v01372
 270,11,1,AMR,Sand Dunes,Daniel Kandi Remix,Enhanced,Web Vote Winner,prbkom8vig0,3525,s01464,v04407
 270,12,1,Sean Tyas,Seven Weeks,,Doorn,,prbkom8vig0,3867,s03660,v04408
 270,13,1,Nic Chagall,This Moment,Progressive Mix,High Contrast,,prbkom8vig0,4195,s00437,v00206
@@ -5304,7 +5304,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 271,10,1,Rasmus Faber,Are You Ready,Jerome Isma-Ae Dub Mix,CDR,,z1ZdLfFHwhU,3053,s03664,v04413
 271,11,1,Ferry Tayle & Static Blue,L'Acrobat,Andy Blueman Remix,Enhanced,Web Vote Winner,z1ZdLfFHwhU,3409,s00131,v00489
 271,12,1,OceanLab,Lonely Girl,Ronski Speed Remix,Anjunabeats,,z1ZdLfFHwhU,3894,s00017,v00486
-271,13,1,Jones & Stephenson,First Rebirth,Carlo Resoort Remix,Liquid,,z1ZdLfFHwhU,,s01468,v01372
+271,13,1,Jones & Stephenson,First Rebirth,Carlo Resoort Remix,Liquid,,z1ZdLfFHwhU,4217,s01468,v01372
 271,14,1,OceanLab,Secret,Andrew Bayer Remix,Anjunabeats,,z1ZdLfFHwhU,4569,s00734,v00487
 271,15,1,Nic Chagall,This Moment,Progressive Mix,High Contrast,,z1ZdLfFHwhU,4958,s00437,v00206
 271,16,2,Mike Koglin,Antidote,Khaomeha Remix,Time Unlimited,Guest mix,z1ZdLfFHwhU,5375,s03665,v04414
@@ -5353,7 +5353,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 273,17,2,Pancake,Don't Turn Your Back,Sander van Doorn Remix,,,,5889,s03689,v04443
 273,18,2,Pascal Feliz,Smack My 2 Core Up,,,,,6182,s01459,v01360
 273,19,2,Blank & Jones,Lazy Life,Martin Roth Summer Vibe Remix,,,,6930,s03690,v04444
-274,1,1,Chicane,Popiholla,Thrillseekers Remix,Modena,,-vJ6y5liYLw,,s00735,v04445
+274,1,1,Chicane,Popiholla,Thrillseekers Remix,Modena,,-vJ6y5liYLw,38,s00735,v04445
 274,2,1,Airwave pres. Lolo,Trampoline,,Bonzai,,-vJ6y5liYLw,436,s01472,v01377
 274,3,1,Rank 1,Symfo,,High Contrast Recordings,,-vJ6y5liYLw,844,s01473,v01378
 274,4,1,Paul van Dyk,Nothing But You,Super8 & Tab Remix,Vandit,Record of the Week,-vJ6y5liYLw,1174,s00439,v00207
@@ -5372,7 +5372,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 274,17,2,Anguilla Project,ID,Hodel Remix,CDr,,-vJ6y5liYLw,5689,,
 274,18,2,Nitrous Oxide,Aurora,,Anjunabeats,,-vJ6y5liYLw,5994,s00180,v00098
 274,19,2,Phillip Alpha,Sudden Changes,,CDr,,-vJ6y5liYLw,6328,s01475,v01380
-274,20,2,Nitrous Oxide & Mysterious Movement,The Journey,,CDr,,-vJ6y5liYLw,,s03694,v04452
+274,20,2,Nitrous Oxide & Mysterious Movement,The Journey,,CDr,,-vJ6y5liYLw,6606,s03694,v04452
 274,21,2,3rd Moon,Monsun,,ASOT,,-vJ6y5liYLw,6976,s03695,v04453
 275,1,1,Paul van Dyk,Nothing But You,Super8 & Tab Remix,Vandit,,yIjVSGAZtBA,36,s00439,v00207
 275,2,1,Smart Apes ft. Kate Miles,Smile,,Black Hole,,yIjVSGAZtBA,437,s03696,v04454
@@ -5426,7 +5426,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 277,10,1,Ron van den Beuken,Timeless 2009,Ron van den Beuken vs. Maarten de Jong Edit,Spinnin',,vluf5s0PCXI,3142,s03711,v04476
 277,11,1,Suncatcher,Good Morning,Original Mix,Ask4,Web Vote Winner,vluf5s0PCXI,3391,s01482,v01386
 277,12,1,Corderoy,Kyrie,Original Dub Mix,Mondo,,vluf5s0PCXI,3841,s01485,v01390
-277,13,1,Jerome Isma-Ae,My Tribute To The King Of Pop,,CDr,,vluf5s0PCXI,,s03712,v04477
+277,13,1,Jerome Isma-Ae,My Tribute To The King Of Pop,,CDr,,vluf5s0PCXI,4175,s03712,v04477
 277,14,1,Majai,Strange,Cressida Remix,Tetsuo,,vluf5s0PCXI,4525,s03713,v04478
 277,15,1,Solarity,41 Long,,Anjunadeep,,vluf5s0PCXI,4866,s03714,v04479
 277,16,2,Mat Zo,Rush 09,,Anjunabeats,Guest mix,vluf5s0PCXI,5156,s03715,v04480
@@ -5467,7 +5467,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 279,9,1,John O' Callaghan feat. Lo-Fi Sugar,Never Fade Away,Giuseppe Ottaviani Remix,Armada,,PBLDiezMTT4,2911,s01488,v04498
 279,10,1,Dreastic,Blade Runner,Dreas Bangin Mix,ASOT,,PBLDiezMTT4,3293,s01486,v01391
 279,11,1,Adam Nickey,Callista,,Anjunabeats,Web Vote Winner,PBLDiezMTT4,3626,s00132,v00495
-279,12,1,John 00 Fleming & Digital Blonde,Oxygene,Anton Chernikov Remix,JooF,,PBLDiezMTT4,,s03727,v04499
+279,12,1,John 00 Fleming & Digital Blonde,Oxygene,Anton Chernikov Remix,JooF,,PBLDiezMTT4,3995,s03727,v04499
 279,13,1,Daniel Portman,Dark Is The Night For All,,Sirup,,PBLDiezMTT4,4291,s01490,v01396
 279,14,1,Jonathan Allyn,Near You,Jaytech Remix,AVA Blue,,PBLDiezMTT4,4578,s03728,v04500
 279,15,1,Dirty Vegas,Tonight,Above & Beyond Remix,Toolroom Records - out now,,PBLDiezMTT4,4911,s00259,v00101
@@ -5548,7 +5548,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 283,6,1,Way Out West,Only Love,Isma-Ae Dub Mix,Hope,,qBFY5xTjomY,1945,s03749,v04529
 283,7,1,M.I.K.E.,Sunrise At Palamos 2009,Gareth Emery Remix,Garuda,,qBFY5xTjomY,2248,s00749,v00501
 283,8,1,Escala,Children,Jerome Isma-Ae Remix,Sony,,qBFY5xTjomY,2655,s00442,v00209
-283,9,1,Reset Point,Air Stream,PROFF Remix,Kontakt,,qBFY5xTjomY,,s01499,v01405
+283,9,1,Reset Point,Air Stream,PROFF Remix,Kontakt,,qBFY5xTjomY,3021,s01499,v01405
 283,10,1,Mike Shiver,On The Surface,Original Mix,Captured,,qBFY5xTjomY,3319,s00263,v04530
 283,11,1,Above & Beyond,Anjunabeach,,Anjunabeats,Web Vote Winner,qBFY5xTjomY,3627,s00057,v00210
 283,12,1,Three Drives,Automatic City,Fast Distance Remix,Sunset to Sunrise,,qBFY5xTjomY,4067,s00748,v00500
@@ -5560,7 +5560,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 283,18,2,Jochen Miller,Brace Yourself,,High Contrast,,qBFY5xTjomY,6215,s03751,v04532
 283,19,2,Artento Divini,Biding My Time,Original Mix,High Contrast,,qBFY5xTjomY,6546,s03752,v04533
 283,20,2,Eddie Sender,Conspiration,Eddie's Corrupted Remix,In Trance We Trust,,qBFY5xTjomY,,s03753,v04534
-283,21,2,ID,ID,,,,qBFY5xTjomY,,,
+283,21,2,ID,ID,,,,qBFY5xTjomY,6858,,
 284,1,1,Jer Martin,Ten Minutes To Midnight,,CDr,,MY0MX2DysPg,38,s00024,v00009
 284,2,1,Ilya Soloviev & Poshout,Leaving Planet,,Timeline,,MY0MX2DysPg,404,s01500,v01406
 284,3,1,Akesson,Flavour Park,,FSOE,,MY0MX2DysPg,838,s01501,v01407
@@ -5573,7 +5573,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 284,10,1,Estiva,I Feel Fine,Piano Mix,Enhanced,Web Vote Winner,MY0MX2DysPg,3401,s00752,v00503
 284,11,1,Adiva feat. Vicky Fee,How Does It Feel,Myon & Shane 54 Dub Mix,Coldharbour,,MY0MX2DysPg,3870,s03757,v04538
 284,12,1,Stew Ewens & Louk,Bad Habit,DINKA Remix,Joyride,,MY0MX2DysPg,4274,s03758,v04539
-284,13,1,Reset Point,Air Stream,PROFF Remix,Kontakt,,MY0MX2DysPg,,s01499,v01405
+284,13,1,Reset Point,Air Stream,PROFF Remix,Kontakt,,MY0MX2DysPg,4549,s01499,v01405
 284,14,1,Above & Beyond,Anjunabeach,,Anjunabeats,,MY0MX2DysPg,4864,s00057,v00210
 284,15,2,Sebastian Ingrosso,Kidsos,Wippenberg Remix,Refune,Guest mix,MY0MX2DysPg,5254,s03759,v04540
 284,16,2,Mike Shiver,On The Surface,Alex M.O.R.P.H. Remix,Captured Music,,MY0MX2DysPg,5519,s00263,v00505
@@ -5663,7 +5663,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 288,14,1,Matt Darey pres. Urban Astronauts,See The Sun,Aurosonic Remix,Nocturnal Global,,G46DlTYfPLc,4636,s00447,v00511
 288,15,1,Ferry Corsten feat. Novastar,Because The Remix,Extended Dub,Flashover,,G46DlTYfPLc,5035,s01509,v04574
 288,16,2,Cold Blue,30 Degrees At Midnight,,Anjunabeats,Guest mix,G46DlTYfPLc,5386,s00448,v00214
-288,17,2,ID,ID,,CDr,,G46DlTYfPLc,,,
+288,17,2,ID,ID,,CDr,,G46DlTYfPLc,5808,,
 288,18,2,Dennis Sheperd & Cold Blue,Freefalling,Dennis Sheperd Mix,High Contrast Recordings,,G46DlTYfPLc,6215,s03786,v04575
 288,19,2,Cold Blue,Fever,,Monster Tunes,,G46DlTYfPLc,6561,s03787,v04576
 288,20,2,Cold Blue,Downhill,,Anjunabeats,,G46DlTYfPLc,6858,s00756,v00512
@@ -5737,7 +5737,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 292,4,1,Imogen Heap,Canvas,Mark Eteson Re-Paint,CDr,Record of the Week,H30UqTGvXtk,1067,s01514,v01424
 292,5,1,Lange pres. Firewall,Wanderlust,Sunny Lax Chunky Mix,Anjunabeats,,H30UqTGvXtk,1410,s00134,v01425
 292,6,1,Oliver Smith,Pacific,,Anjunabeats,,H30UqTGvXtk,1726,s00757,v00513
-292,7,1,Darren Tate,As The Days,,CDr,,H30UqTGvXtk,,s00758,v00518
+292,7,1,Darren Tate,As The Days,,CDr,,H30UqTGvXtk,2069,s00758,v00518
 292,8,1,Bobina,Honestly,Ilya Soloviev Dub,New State,,H30UqTGvXtk,2503,s03809,v04606
 292,9,1,Super8 & Tab,Irufushi,Sean Tyas Remix,Anjunabeats,,H30UqTGvXtk,2786,s00046,v00515
 292,10,1,Josh Gabriel pres. Winter Kills,Deep Down,Alex M.O.R.P.H. Remix,Different Pieces,,H30UqTGvXtk,3151,s01513,v01422
@@ -5879,7 +5879,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 298,18,2,PROFF,Deep Orange,Intro mix,Anjunadeep,Guest mix,cUsQylLLOUE,5351,s01441,v04656
 298,19,2,Above & Beyond Pres. Oceanlab,Lonely Girl,PROFF Remix,Anjunabeats,,cUsQylLLOUE,5720,s00017,v04657
 298,20,2,Tilt,World Doesn't Know,PROFF Remix,Lost Language,,cUsQylLLOUE,6063,s00518,v04658
-298,21,2,ID,ID,,,,cUsQylLLOUE,,,
+298,21,2,ID,ID,,,,cUsQylLLOUE,6413,,
 298,22,2,PROFF,My Personal Summer,,Anjunadeep,,cUsQylLLOUE,6740,s00414,v00191
 299,1,1,Nitrous Oxide & Adam Nickey,Moon Dust,,Anjunabeats,,tEhwmVs8kaE,34,s01526,v01443
 299,2,1,Mat Zo,24 Hours,,Anjunabeats,,tEhwmVs8kaE,457,s00092,v00530
@@ -5936,11 +5936,11 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 302,14,1,John O'Callaghan,Every Lesson Learned,Matt Hardwick Dub,Whitelabel,,XXsb-_77erE,4385,s01529,v01446
 302,15,1,Faithless,The Sun To Me,Jerome Isma Ae Remix,Nate's Tunes,,XXsb-_77erE,4673,s01533,v01449
 302,16,1,16 Bit Lollitas,Cold Energy,,Anjunadeep,,XXsb-_77erE,4987,s03854,v04670
-302,17,2,ID,,,,Guest mix,XXsb-_77erE,,,
+302,17,2,ID,,,,Guest mix,XXsb-_77erE,5291,,
 302,18,2,Lange pres Firewall,Wanderlust,,Anjunabeats,,XXsb-_77erE,5580,s00134,v00514
 302,19,2,Above and Beyond pres. Oceanlab,I Am What I Am,Lange Remix,Anjunabeats,,XXsb-_77erE,5906,s00255,v00097
 302,20,2,Ferry Corsten feat. Novastar,Because The Remix,,Flashover,,XXsb-_77erE,6285,s01509,v04671
-302,21,2,ID,,,,,XXsb-_77erE,,,
+302,21,2,ID,,,,,XXsb-_77erE,6629,,
 302,22,2,Setrise vs Kay Wilder,Poetry Clash,,SPX,,XXsb-_77erE,6925,s03855,v04672
 303,1,1,Estiva & Temple One,November Lovely,,Enhanced,,_veF24KO98Q,35,s00768,v04673
 303,2,1,Mike Shiver & Aruna,Everywhere You Are,Mike Shiver's Catching Sun Mix,Anjunabeats,,_veF24KO98Q,397,s00133,v00533
@@ -5966,7 +5966,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 304,1,1,Ferry Tayle & Static Blue,Trapeze,Arty Intro Mix,Enhanced,,FGQjrq3SGIo,37,s00262,v04683
 304,2,1,Mat Zo,24 Hours,Oliver Smith Remix,Anjunabeats,,FGQjrq3SGIo,287,s00092,v00535
 304,3,1,MaRLo,Capture,Mike Koglin Remix,Noys,,FGQjrq3SGIo,668,s00762,v01453
-304,4,1,7Skies,Caffeine,Original Mix,Anjunabeats,Record of the Week,FGQjrq3SGIo,,s00093,v00035
+304,4,1,7Skies,Caffeine,Original Mix,Anjunabeats,Record of the Week,FGQjrq3SGIo,1085,s00093,v00035
 304,5,1,Cold Blue,Downhill,,Anjunabeats,,FGQjrq3SGIo,1534,s00756,v00512
 304,6,1,DJ Eco pres. Pacheco,Staring At The Sea,Masoud Remix,Flashover,,FGQjrq3SGIo,1903,s03865,v04684
 304,7,1,Hodel & JP Bates,Mirrors,Sunny Lax Remix,Perceptive,,FGQjrq3SGIo,2303,s03866,v04685
@@ -5992,7 +5992,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 305,8,1,Suncatcher,Wildflowers,,Enhanced,,G2vUDLzYwcw,2580,s01538,v01456
 305,9,1,Ferry Tayle & Static Blue,Trapeze,Daniel Kandi's Emotional Remix,Enhanced,,G2vUDLzYwcw,2931,s00262,v00537
 305,10,1,Andy Tau,Late Nights,Akira Kayosa and Eldritch Project Remix,Deep Blue,,G2vUDLzYwcw,3226,s01539,v01457
-305,11,1,7Skies,Caffeine,Original Mix,Anjunabeats,Web Vote Winner,G2vUDLzYwcw,,s00093,v00035
+305,11,1,7Skies,Caffeine,Original Mix,Anjunabeats,Web Vote Winner,G2vUDLzYwcw,3507,s00093,v00035
 305,12,1,Ankhen,Green Line,Ronski Speed Remix,Anjunabeats,,G2vUDLzYwcw,3914,s01534,v01450
 305,13,1,Jamie Matrix,Gold Rush,,Anjunadeep,,G2vUDLzYwcw,4243,s00769,v00534
 305,14,1,Rex Mundi,Techanza,Haunted Mix,Coldharbour Red,,G2vUDLzYwcw,4583,s03872,v04691
@@ -6189,7 +6189,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 314,14,1,Dan Stone,Crafted,,Anjunabeats,,1zvpBQWLCG4,4777,s01556,v01481
 314,15,1,Mark Pledger feat. Melinda Gareh,Time Stands Still,7 Skies Dub Mix,Solaris,,1zvpBQWLCG4,5102,s00185,v00544
 314,16,2,Marcus Schossow pres. Progresia,Sommar,,Tone Diary,Guest mix,1zvpBQWLCG4,5398,s03928,v04761
-314,17,2,ID,,,,,1zvpBQWLCG4,,,
+314,17,2,ID,,,,,1zvpBQWLCG4,5772,,
 314,18,2,Progresia & Nifra,Different Ways,,Tone Diary,,1zvpBQWLCG4,6035,s03929,v04762
 314,19,2,BT,The Emergency,Marcus Schossow Remix,Black Hole Recordings,,1zvpBQWLCG4,6418,s00270,v00546
 314,20,2,Leon Bolier & Marcus Schossow,2099,,Tone Diary,,1zvpBQWLCG4,6837,s03930,v04763
@@ -6231,7 +6231,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 316,15,1,Aeonism ft. Empire of the Sun,Rule The World,Dub,Myth,,jNRx01qbepY,5045,s03939,v04773
 316,16,2,Jon Hopkins,Light Through The Veins,Edit,Double Six,Guest mix,jNRx01qbepY,5410,s03940,v04774
 316,17,2,Velvetine,Safe,Rank1 Remix Edit,Anjunabeats,,jNRx01qbepY,5594,s00458,v04775
-316,18,2,ID,ID,,CDr,,jNRx01qbepY,,,
+316,18,2,ID,ID,,CDr,,jNRx01qbepY,5756,,
 316,19,2,Cold Blue,Orient Sun,,Anjunabeats,,jNRx01qbepY,6106,s00460,v00225
 316,20,2,Nitrous Oxide fest. Sean Ryan,Come Into My World,,Anjunabeats,,jNRx01qbepY,6462,s01558,v04776
 316,21,2,Hydro Aquatic & Vir2l Vision,Vigor,Cold Blue Remix,Monster Tunes,,jNRx01qbepY,6769,s01548,v01470
@@ -6255,7 +6255,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 317,18,2,D-Mad,She Gave Happiness,Arty Remix,Enhanced,,NYo13c74yAU,5579,s00780,v00548
 317,19,2,Alex Pich,Tinctures,Arty Remix,Perceptive Deep,,NYo13c74yAU,5768,s01552,v01476
 317,20,2,Sneijder,Away From Here,Arty Remix,Vandit,,NYo13c74yAU,6002,s00465,v00231
-317,21,2,ID,,,,,NYo13c74yAU,,,
+317,21,2,ID,,,,,NYo13c74yAU,6175,,
 317,22,2,Arty,Rush,Tech Fix,Anjunabeats,,NYo13c74yAU,6483,s00061,v04782
 317,23,2,Arty,Hope,Club Mix,Flashover,,NYo13c74yAU,6714,s00274,v04783
 317,24,2,Mathias Faint vs Delirium,Hooverlist Silence,Arty Bootleg,CDR,,NYo13c74yAU,6947,s03945,v04784
@@ -6514,7 +6514,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 329,15,1,BT,Forget Me,Michael Cassette Remix,Black Hole,,tqZCQb4QykY,5082,s00467,v00236
 329,16,2,Andrew Bayer,The Taxi Driver,,,Guest mix,tqZCQb4QykY,5400,s00277,v00561
 329,17,2,Morgan Page,Fight For You,Sultan & Ned Shepard Remix,Nettwerk,,tqZCQb4QykY,5796,s01497,v04872
-329,18,2,EDX,Thrive,EDX's Fe5tival Mix,S2 Records,,tqZCQb4QykY,,s04014,v04873
+329,18,2,EDX,Thrive,EDX's Fe5tival Mix,S2 Records,,tqZCQb4QykY,6037,s04014,v04873
 329,19,2,David Tort & Norman Doray,Chase The Sun,,Nero Recordings,,tqZCQb4QykY,6269,s04015,v04874
 329,20,2,Quivver,In Your Boat,,Bedrock Records,,tqZCQb4QykY,6599,s04016,v04875
 329,21,2,Pryda,The Gift,,Pryda Recordings,,tqZCQb4QykY,6922,s04017,v04876
@@ -6757,7 +6757,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 340,19,2,Jon O'Bir,Stringer,,Liquid,,q5jOPsSCBJo,5650,s04092,v04976
 340,20,2,Jonathan Stone,Pandorum,,High Contrast,,q5jOPsSCBJo,5973,s04093,v04977
 340,21,2,Jon O'Bir feat. Julie Harrington,Never Enough,,Liquid,,q5jOPsSCBJo,6270,s00799,v00571
-340,22,2,Unknown,Unknown,,CD-R,,q5jOPsSCBJo,,,
+340,22,2,Unknown,Unknown,,CD-R,,q5jOPsSCBJo,6564,,
 340,23,2,Jon O'Bir feat. Fisher,Found A Way,Joint Operation Center Remix),Liquid,,q5jOPsSCBJo,6787,s00787,v04978
 341,1,1,Jon O'Bir feat. Julie Harrington,Never Enough,,Liquid,,lrFnRg_8838,34,s00799,v00571
 341,2,1,Sneijder,Away From Here,Arty Remix,Vandit,,lrFnRg_8838,276,s00465,v00231
@@ -6829,7 +6829,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 344,4,1,Nitrous Oxide,Downforce,,Anjunabeats,Record of the Week,folxFIDp-NQ,846,s00060,v00547
 344,5,1,Gal Abutbul,Genelec,,Coldharbour,,folxFIDp-NQ,1243,s01625,v01579
 344,6,1,Solarity,Start,Soundprank Remix,Anjunadeep,,folxFIDp-NQ,1638,s04111,v05000
-344,7,1,Hybrid,Disappear Here,Maor Levi Revealed Mix,Distinctive) ****,,folxFIDp-NQ,,s00475,v01581
+344,7,1,Hybrid,Disappear Here,Maor Levi Revealed Mix,Distinctive) ****,,folxFIDp-NQ,1940,s00475,v01581
 344,8,1,Aruna with Mark Eteson,Let Go,Nic Chagall Remix,Anjunabeats,,folxFIDp-NQ,2318,s00034,v00242
 344,9,1,Dinka,Hive,,Unreleased Digital,,folxFIDp-NQ,2704,s01626,v01580
 344,10,1,Phillip Alpha & Daniel Kandi,Sticks & Stones,Beat Service Remix,Enhanced,,folxFIDp-NQ,3029,s00802,v01586
@@ -6843,7 +6843,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 344,18,2,Solex & Ian Flux,Flora,,Whitelabel,,folxFIDp-NQ,5621,s04113,v05004
 344,19,2,Sunny Lax,Elysium,,Whitelabel,,folxFIDp-NQ,5879,s04114,v05005
 344,20,2,Sunny Lax & Solex,Out Of This World,Mike Koglin Remix,Anjunabeats,,folxFIDp-NQ,6194,s00281,v00576
-344,21,2,Juventa,A Thousand Words,,Enhanced,,folxFIDp-NQ,,s04115,v05006
+344,21,2,Juventa,A Thousand Words,,Enhanced,,folxFIDp-NQ,6495,s04115,v05006
 344,22,2,Sunny Lax,Heliotrope,,Dowalve,,folxFIDp-NQ,6834,s04116,v05007
 345,1,1,Phillip Alpha & Daniel Kandi,Sticks & Stones,Beat Service Remix,Enhanced,,tDVU-FAvxeY,32,s00802,v01586
 345,2,1,Slim Colt,Fly Above The Stars,Rizen Remix,Unearthed,,tDVU-FAvxeY,398,s01631,v01588
@@ -6920,12 +6920,12 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 347,14,1,Juventa,Beauty Catch,Club Mix,Enhanced Progressive,,-XSeBbGMHOk,4386,s01638,v01596
 347,15,1,Michael Cassette,Memories,90's Piano Mix,Anjunadeep,,-XSeBbGMHOk,4700,s00477,v00247
 347,16,1,Michael Cassette,Ghost In The Machine,Komytea Remix,Anjunadeep,,-XSeBbGMHOk,5058,s00282,v05039
-347,17,2,Nitrous Oxide,ID,,CDR,Guest mix,-XSeBbGMHOk,6506,,
-347,18,2,Alan Morris,Jericho,,Transistic Records,,-XSeBbGMHOk,,s04138,v05040
-347,19,2,Skytech,Planet,,Coldharbour,,-XSeBbGMHOk,,s04139,v05041
-347,20,2,Dave Schiemann,Toddler,,High Contrast,,-XSeBbGMHOk,,s04140,v05042
-347,21,2,Nitrous Oxide,Downforce,Mike Shiver's Garden State Mix,Anjunabeats,,-XSeBbGMHOk,,s00060,v05043
-347,22,2,Nitrous Oxide & Adam Kancerski,Day Break,,CDR,,-XSeBbGMHOk,,s04141,v05044
+347,17,2,Nitrous Oxide,ID,,CDR,Guest mix,-XSeBbGMHOk,5356,,
+347,18,2,Alan Morris,Jericho,,Transistic Records,,-XSeBbGMHOk,5596,s04138,v05040
+347,19,2,Skytech,Planet,,Coldharbour,,-XSeBbGMHOk,5857,s04139,v05041
+347,20,2,Dave Schiemann,Toddler,,High Contrast,,-XSeBbGMHOk,6167,s04140,v05042
+347,21,2,Nitrous Oxide,Downforce,Mike Shiver's Garden State Mix,Anjunabeats,,-XSeBbGMHOk,6506,s00060,v05043
+347,22,2,Nitrous Oxide & Adam Kancerski,Day Break,,CDR,,-XSeBbGMHOk,6855,s04141,v05044
 348,1,1,Super8 & Tab feat. Julie Thompson,My Enemy,Rank 1 Remix,Anjunabeats,,hadiJFEWubw,34,s00139,v00578
 348,2,1,M.I.K.E.,The Art Of Love,Proculture Remix,Club Elite,,hadiJFEWubw,452,s00804,v01595
 348,3,1,Kostya Veter,Ad Astra,,Vendace Records,,hadiJFEWubw,844,s01639,v01597
@@ -7185,7 +7185,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 359,5,1,Nitrous Oxide feat. Aneym,Follow You (Maor Levi Remix),Record Of The Week,,Record of the Week,Kt26WqFHsD0,990,s04195,v05131
 359,6,1,Joonas Hahmo,Western,,,,Kt26WqFHsD0,1377,s04196,v05132
 359,7,1,The Japanese Pop Stars,Song For Lisa,Benny Benassi Remix,,,Kt26WqFHsD0,1641,s01657,v01617
-359,8,1,Andrew Bayer,Distractions,,Movement 2,,Kt26WqFHsD0,,s00287,v00109
+359,8,1,Andrew Bayer,Distractions,,Movement 2,,Kt26WqFHsD0,1933,s00287,v00109
 359,9,1,Lange pres. LNG,Brandalism,,,,Kt26WqFHsD0,2312,s00813,v05133
 359,10,1,Stoneface & Terminal,Here To Stay,,,,Kt26WqFHsD0,2610,s00814,v00593
 359,11,1,Claessen & Martens,The Man Who Knew Too Much,,,,Kt26WqFHsD0,2944,s00286,v00252
@@ -7288,7 +7288,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 363,16,1,Alex Kunnari,New Life,,In Trance We Trust,,uTnp7eAv00c,4996,s01671,v01632
 363,17,2,Mat Zo,Synapse Dynamics,Arty Remix,Anjunabeats,Guest mix,uTnp7eAv00c,5291,s00178,v00250
 363,18,2,Tiesto vs. Umek,Surrounded By Slap,Gabriel & Dresden Mashup,Whitelabel,,uTnp7eAv00c,5704,s04220,v05167
-363,19,2,Drive Dealers,Colours,Jim Pavloff Remix,Send Records,,uTnp7eAv00c,,s04221,v05168
+363,19,2,Drive Dealers,Colours,Jim Pavloff Remix,Send Records,,uTnp7eAv00c,6007,s04221,v05168
 363,20,2,Aurum Beats,Peak Of Ecstasy,,Sundesire,,uTnp7eAv00c,6182,s04222,v05169
 363,21,2,Gabriel & Dresden ft. Molly Bancroft,Tracking Treasure Down,,Organized Nature,,uTnp7eAv00c,6494,s00025,v00021
 363,22,2,Above & Beyond ft. Richard Bedford,Sun & Moon,,Anjunabeats,,uTnp7eAv00c,6962,s00018,v01603
@@ -7531,7 +7531,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 374,18,2,Ozo Effy,White Wind,,Solaris,,ovWXh-pFIoQ,5791,s04289,v05265
 374,19,2,Majera,Escapade,,Solaris,,ovWXh-pFIoQ,6109,s04290,v05266
 374,20,2,Aly & Fila,Still,Solarstone Remix,FSOE,,ovWXh-pFIoQ,6349,s04291,v05267
-374,21,2,Mory Kante,Yeke Yeke,Solarstone Deep & Throbbing Mix,Loverush UK!,,ovWXh-pFIoQ,,s01598,v05268
+374,21,2,Mory Kante,Yeke Yeke,Solarstone Deep & Throbbing Mix,Loverush UK!,,ovWXh-pFIoQ,6713,s01598,v05268
 374,22,2,Tilt,I Dream,Nick Rowland Remix,Solaris,,ovWXh-pFIoQ,7018,s04292,v05269
 375,1,1,Kyau & Albert,Velvet Morning,Super8 & Tab Remix,Anjunabeats,,3w5_UwHQ-yA,38,s00315,v01678
 375,2,1,Genix,TBA,,CDR,,3w5_UwHQ-yA,348,,
@@ -7552,8 +7552,8 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 375,17,1,Above & Beyond pres. OceanLab,Beautiful Together,Signum Remix,Anjunabeats,Stuck in the Box,3w5_UwHQ-yA,5068,s00248,v05275
 375,18,2,Paul Thomas,Skaramoosh,Original Mix,Toolroom,Guest mix,3w5_UwHQ-yA,5395,s04298,v05276
 375,19,2,Filterheadz,Everything Explained,Original Mix,Doorn,,3w5_UwHQ-yA,5663,s01690,v01667
-375,20,2,ID,ID,,,,3w5_UwHQ-yA,,,
-375,21,2,ID,ID,,,,3w5_UwHQ-yA,,,
+375,20,2,ID,ID,,,,3w5_UwHQ-yA,5948,,
+375,21,2,ID,ID,,,,3w5_UwHQ-yA,6250,,
 375,22,2,Jerome Isma-Ae & Weekend Heroes,A Monster In My Closet,Original Mix,Sirup,,3w5_UwHQ-yA,6584,s01694,v01674
 375,23,2,EDX,Embrace,Original Mix,Toolroom,,3w5_UwHQ-yA,6948,s00481,v00592
 376,1,1,Arty,Around The World,,Anjunabeats,,NZwA3XW1qyI,33,s00488,v00258
@@ -7618,7 +7618,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 378,15,1,Above & Beyond,Good For Me,,Anjunabeats,Stuck in the Box,CH0ftGWr96A,4962,s00014,v05302
 378,16,2,Massive Attack,Teardrop,Bart Claessen & Tom Fall tastemaker intro snippet,CDR,Guest mix,CH0ftGWr96A,5423,s00490,v05303
 378,17,2,Who.Is vs. Armin van Buuren feat. Susana,The.Shivers.We.Are,Who.Is.alt.mash,CDR,,CH0ftGWr96A,5530,s04319,v05304
-378,18,2,ID,ID,,CDR,,CH0ftGWr96A,,,
+378,18,2,ID,ID,,CDR,,CH0ftGWr96A,5907,,
 378,19,2,La Fuente vs. Sander van Doorn feat. Carol Lee,Love Is Bang Bang,Who.Is.alt.mash,CDR,,CH0ftGWr96A,6284,s04320,v05305
 378,20,2,Who.Is,Cryptanalysis,,Anjunabeats,,CH0ftGWr96A,6565,s00197,v00615
 378,21,2,Bart Claessen vs. Blank & Jones feat. Elles de Graaf,Wonderful Light Of The First Mind,Who.Is.alt.mash,CDR,,CH0ftGWr96A,6839,s04321,v05306
@@ -7639,7 +7639,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 379,15,1,Aalto,5,,Anjunabeats,Stuck in the Box,S9SgS9Kw2jY,5001,s00110,v00048
 379,16,2,Ørjan Nilsen feat.. Neev Kennedy,Anywhere But Here,Original Mix,Armind,Guest mix,S9SgS9Kw2jY,5352,s04325,v05311
 379,17,2,Ørjan Nilsen,Down The Line,Original Mix,Armind,,S9SgS9Kw2jY,5707,s04326,v05312
-379,18,2,ID,ID,Ørjan Nilsen Remix,CDr,,S9SgS9Kw2jY,,,
+379,18,2,ID,ID,Ørjan Nilsen Remix,CDr,,S9SgS9Kw2jY,5986,,
 379,19,2,Ørjan Nilsen,The Mule,Original Mix,Armind,,S9SgS9Kw2jY,6338,s04327,v05313
 379,20,2,Ørjan Nilsen,In My Opinion,Original Mix,Armind,,S9SgS9Kw2jY,6571,s04328,v05314
 379,21,2,Ørjan NIlsen,Between The Rays,Original Mix,Armind,,S9SgS9Kw2jY,6884,s01701,v01687
@@ -8117,9 +8117,9 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 401,16,1,Demabiah & Andrew Bayer vs. Hybrid,Formula Du Monde,Matt Lange Bootleg,CDr,,2BTz8pbajQE,4754,s04447,v05489
 401,17,1,Super8 & Tab,Suru,Martin Roth NU-STYLE Remix,Anjunabeats,Stuck in the Box,2BTz8pbajQE,5020,s00001,v00163
 401,18,2,Max Graham Feat Neev Kennedy,Sun In The Winter,KhoMha Remix,Coldharbour,Guest mix,2BTz8pbajQE,5360,s00777,v05490
-401,19,2,ID,ID,,,,2BTz8pbajQE,,,
+401,19,2,ID,ID,,,,2BTz8pbajQE,6595,,
 401,20,2,ID,ID,,,,2BTz8pbajQE,,,
-401,21,2,Orjan Nilsen,Lucky Strike,,Armada,,2BTz8pbajQE,6289,s04448,v05491
+401,21,2,Orjan Nilsen,Lucky Strike,,Armada,,2BTz8pbajQE,,s04448,v05491
 401,22,2,ID,ID,,,,2BTz8pbajQE,,,
 401,23,2,Protoculture,Topaz,,Re*brand,,2BTz8pbajQE,6858,s04449,v05492
 402,1,1,Sunny Lax,Viva La Revolucion,,Songbird,,U4tqSVL2nTc,32,s01741,v01740
@@ -8650,7 +8650,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 424,21,2,Super8 & Tab feat. Jan Burton,Black Is Back,Classic Vocal Mix,Anjunabeats,,7VVT-TZiYOg,6469,s00309,v05683
 424,22,2,James Dymond,Overthrow,Protoculture Remix,Arisa Audio,,7VVT-TZiYOg,6827,s04586,v05684
 425,1,1,Arty,Open Space,,Anjunabeats,,KAPDFB6dUkg,31,s00890,v00685
-425,2,1,letthemusicplay,All I Can Give You,Norin & Rad Remix,letthemusicplay,,KAPDFB6dUkg,,s04587,v05685
+425,2,1,letthemusicplay,All I Can Give You,Norin & Rad Remix,letthemusicplay,,KAPDFB6dUkg,338,s04587,v05685
 425,3,1,Genix,Aura,,,,KAPDFB6dUkg,578,s00891,v01823
 425,4,1,Above & Beyond feat. Richard Bedford,On My Way To Heaven,Above & Beyond Club Mix,Anjunabeats,Record of the Week,KAPDFB6dUkg,840,s00035,v00059
 425,5,1,Maarten De Jong,Raw,Shato & Paul Rockseek Remix,Vandit,,KAPDFB6dUkg,1228,s01799,v01824
@@ -8659,7 +8659,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 425,8,1,Tempo Giusto,Dive Into The Echo,Mike Koglin Remix,CDR,,KAPDFB6dUkg,2239,s01800,v01825
 425,9,1,Oliver Smith,Progress,Nitrous Oxide Remix,"taken from ""Anjunabeats Worldwide 04""",,KAPDFB6dUkg,2602,s00505,v01826
 425,10,1,Ashley Wallbridge,Zorro,Club Mix,AVA,,KAPDFB6dUkg,2935,s00877,v00672
-425,11,1,Sterojackers,Offshore,Joonas Hahmo Remix,Maelstrom,,KAPDFB6dUkg,,s04588,v05686
+425,11,1,Sterojackers,Offshore,Joonas Hahmo Remix,Maelstrom,,KAPDFB6dUkg,3227,s04588,v05686
 425,12,1,Pryda,Allein,,Pryda,Web Vote Winner,KAPDFB6dUkg,3522,s00888,v00684
 425,13,1,letthemusicplay,Don't Weigh Me Down,Ost & Meyer Remix,letthemusicplay,,KAPDFB6dUkg,3797,s04589,v05687
 425,14,1,Jaytech,Overdrive,2012 Remix,,,KAPDFB6dUkg,4103,s00299,v01821
@@ -9246,7 +9246,7 @@ episode,position,hour,artist,title,mix,label,tag,video_id,start_s,song_id,versio
 449,21,1,Super8 & Tab,Helsinki Scorchin,,Anjunabeats,,uadjdQ7P6Ys,5179,s00026,v00047
 449,22,1,Andrew Bayer,From The Earth,Breakfast Remix,Anjunabeats,,uadjdQ7P6Ys,5377,s00032,v00037
 449,23,1,Above & Beyond,Can't Sleep,,Anjunabeats,,uadjdQ7P6Ys,5719,s00000,v00006
-449,24,1,White Room,White Room,,Liquid Asset,,uadjdQ7P6Ys,,s00202,v00060
+449,24,1,White Room,White Room,,Liquid Asset,,uadjdQ7P6Ys,5997,s00202,v00060
 449,25,1,Super8 & Tab,Suru,,Anjunabeats,,uadjdQ7P6Ys,6310,s00001,v00001
 449,26,1,Sarah McLachlan,Fallen,Gabriel & Dresden Remix,Arista,,uadjdQ7P6Ys,6463,s00511,v01748
 449,27,1,Above & Beyond Pres. OceanLab,Breaking Ties,Above & Be,,,uadjdQ7P6Ys,6836,s00015,v05924
