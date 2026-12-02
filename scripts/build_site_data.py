@@ -10,7 +10,7 @@ import re
 import sys
 from collections import defaultdict
 
-out = sys.argv[1] if len(sys.argv) > 1 else "../docs/data"
+out = sys.argv[1] if len(sys.argv) > 1 else "site/data"
 os.makedirs(out, exist_ok=True)
 
 episodes = {e["episode"]: e for e in json.load(open("episodes.json"))}
@@ -27,6 +27,7 @@ for r in csv.DictReader(open("tracks.csv")):
     tracks[int(r["episode"])].append([
         song_index.get(r["song_id"], -1),  # -1 = intro / ID / unknown
         r["artist"], r["title"], r["mix"], r["label"], r["tag"], int(r["hour"]),
+        int(r["start_s"]) if r.get("start_s") else None,  # seconds into the video, from CueNation
     ])
 
 eps = []

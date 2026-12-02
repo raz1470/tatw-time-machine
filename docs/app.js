@@ -42,7 +42,23 @@
   window.onYouTubeIframeAPIReady = () => { ytReady = true; };
   if (window.YT && window.YT.Player) ytReady = true;
 
+  let PLAYER = null, PLAYER_ID = null;
+  const clock = (x) => { const h = Math.floor(x / 3600), m = Math.floor(x / 60) % 60, sec = x % 60;
+    return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(sec).padStart(2, "0"); };
+
+  // Jump the video to a track's start time (from the CueNation cue sheets)
+  function seek(sec) {
+    if (PLAYER && PLAYER.seekTo) { PLAYER.seekTo(sec, true); PLAYER.playVideo && PLAYER.playVideo(); }
+    else if (PLAYER_ID) {
+      const f = document.querySelector("#player iframe");
+      if (f) f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(PLAYER_ID) + "?rel=0&autoplay=1&start=" + sec;
+    }
+    const box = document.getElementById("player");
+    if (box && box.getBoundingClientRect().top < 0) box.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
   function mountPlayer(ep, partIdx) {
+    PLAYER = null; PLAYER_ID = null;
     const box = document.getElementById("player");
     const parts = ep.v.filter((v) => !v[1].startsWith("alt"));
     const alts = ep.v.filter((v) => v[1].startsWith("alt"));
@@ -59,8 +75,10 @@
       if (open) open.href = "https://www.youtube.com/watch?v=" + encodeURIComponent(id);
       if (ytReady) {
         box.innerHTML = '<div id="yt"></div>';
-        new YT.Player("yt", { videoId: id, playerVars: { rel: 0, playsinline: 1 }, events: { onError: () => tryAt(i + 1) } });
+        PLAYER_ID = id;
+        PLAYER = new YT.Player("yt", { videoId: id, playerVars: { rel: 0, playsinline: 1 }, events: { onError: () => tryAt(i + 1) } });
       } else {
+        PLAYER_ID = id;
         box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?rel=0" title="Trance Around The World ' + ep.n + '" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
       }
     };
@@ -69,12 +87,15 @@
 
   // ---------- episode page (This week + #ep-N) ----------
   function trackRow(t, i) {
-    const [s, artist, title, mix, label, tag] = t;
+    const [s, artist, title, mix, label, tag, , start] = t;
     const song = s >= 0 ? SONGS[s] : null;
     const name = esc(artist) + (title ? " — " + esc(title) : "");
     const sub = [mix, label].filter(Boolean).map(esc).join(" · ");
 
-    return '<li><span class="no">' + (i + 1) + '</span><span class="who"><span class="name">' +
+    const num = start != null
+      ? '<button class="no seek" data-seek="' + start + '" aria-label="Play from ' + clock(start) + '">' + clock(start) + "</button>"
+      : '<span class="no">' + (i + 1) + "</span>";
+    return "<li>" + num + '<span class="who"><span class="name">' +
       (song ? '<a href="#tracks" data-song="' + s + '">' + name + "</a>" : name) + "</span>" +
       (sub ? '<span class="sub">' + sub + "</span>" : "") +
       (tag && tag !== "Guest mix" ? '<span class="tag">' + esc(tag) + "</span>" : "") + "</span></li>";
@@ -82,7 +103,9 @@
 
   function tracklist(ep) {
     if (!ep.t.length) return '<p class="sub">No tracklist was found for this episode.</p>';
-    let html = "", n = 0;
+    let html = ep.t.some((t) => t[7] != null)
+      ? '<p class="sub seek-tip">Tap a time to jump to that track. Times from <a href="https://cuenation.com/?page=cues&amp;folder=tatw" target="_blank" rel="noopener">CueNation</a>.</p>'
+      : "", n = 0;
     for (const hour of [1, 2]) {
       const ts = ep.t.filter((t) => t[6] === hour);
       if (!ts.length) continue;
@@ -317,7 +340,7 @@
       '<p class="sub sources">Sources: <a href="https://en.wikipedia.org/wiki/Above_%26_Beyond_(band)" target="_blank" rel="noopener">Wikipedia: Above &amp; Beyond</a> · ' +
       '<a href="https://djmag.com/top100djs/2012/8/Above-&amp;-Beyond" target="_blank" rel="noopener">DJ Mag Top 100 (2012)</a> · ' +
       '<a href="https://www.last.fm/tag/tatw+stuck+in+the+box" target="_blank" rel="noopener">Last.fm: Stuck in the Box</a> · ' +
-      '<a href="https://www.missmalini.com/2012/11/13/top-10-things-that-made-trance-around-the-world-in-bangalore-epic" target="_blank" rel="noopener">MissMalini on TATW 450</a>. Episode and track figures come from this site’s own data.</p>' +
+      '<a href="https://www.missmalini.com/2012/11/13/top-10-things-that-made-trance-around-the-world-in-bangalore-epic" target="_blank" rel="noopener">MissMalini on TATW 450</a>. Episode and track figures come from this site’s own data; track times and many air dates come from the cue sheets shared on <a href="https://cuenation.com/?page=cues&amp;folder=tatw" target="_blank" rel="noopener">CueNation</a>.</p>' +
       "</article>";
   }
 
@@ -340,6 +363,8 @@
 
   // A song link in a tracklist opens Every track filtered to that song
   app.addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-seek]");
+    if (b) { seek(+b.dataset.seek); return; }
     const a = e.target.closest("a[data-song]");
     if (!a) return;
     const i = +a.dataset.song;

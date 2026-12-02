@@ -146,3 +146,6 @@ a.pick-t:hover { color: var(--blue); }
 }
 .pick .btn { align-self: flex-start; margin-top: 6px; }
 .yt-tip { margin: -6px 0 0; font-size: 13px; color: var(--mute); }
+.tl .seek { flex: none; align-self: flex-start; width: 64px; height: 32px; padding: 0 6px; margin-top: -4px; border: 1px solid var(--line2); border-radius: 6px; background: transparent; color: var(--blue); font: 600 12px Inter, sans-serif; text-align: center; font-variant-numeric: tabular-nums; }
+.tl .seek:hover { background: var(--raise); }
+.seek-tip { margin: 0 0 10px; }

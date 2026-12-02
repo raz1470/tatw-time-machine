@@ -1,30 +1,30 @@
-track plays: 8665
-distinct as written: 6081
-distinct versions after merging: 5610
-distinct songs after merging: 4536
-fuzzy artist merges: 130
+track plays: 9272
+distinct as written: 6465
+distinct versions after merging: 5939
+distinct songs after merging: 4799
+fuzzy artist merges: 151
 
 most played songs:
-   18  Above & Beyond - Can't Sleep
-   18  Super8 & Tab - Suru
+   19  Above & Beyond - Can't Sleep
+   19  Super8 & Tab - Suru
+   18  Above & Beyond - No One On Earth
+   18  Luminary - Amsterdam
    18  Above & Beyond pres. OceanLab - On A Good Day
-   17  Above & Beyond - No One On Earth
-   17  Luminary - Amsterdam
-   15  Above & Beyond pres. Tranquility Base - Oceanic
-   15  Signalrunners - These Shoulders
+   16  Above & Beyond pres. Tranquility Base - Oceanic
+   16  Above & Beyond - Home
+   16  Signalrunners - These Shoulders
+   14  Above & Beyond pres. Tranquility Base - Surrender
    14  Above & Beyond vs. Andy Moor - Air For Life
-   14  Above & Beyond - Home
    13  OceanLab - Satellite
-   13  Above & Beyond pres. Tranquility Base - Surrender
+   13  Ridgewalkers feat. El - Find
    13  P.O.S. - Gravity
+   13  OceanLab - Sirens Of The Sea
+   13  Above & Beyond - Good For Me
+   13  OceanLab - Breaking Ties
+   13  Signalrunners - Meet Me In Montauk
    13  OceanLab - Lonely Girl
    13  Above & Beyond feat. Richard Bedford - Sun & Moon
    13  Above & Beyond feat. Zoe Johnston - You Got To Go
-   12  Sunny Lax - P.U.M.A
-   12  Above & Beyond - Alone Tonight
-   12  Above & Beyond - Good For Me
-   11  Ridgewalkers feat. El - Find
-   11  Gabriel & Dresden - Tracking Treasure Down
 
 fuzzy merges (check):
 'i am': 'chakra markus schulz' -> 'chakra'
@@ -51,17 +51,24 @@ fuzzy merges (check):
 'air for life': 'a b' -> 'a andy b moor'
 'without love': 'judge jules' -> 'amanda judge jules'
 'butterfly effect': 'harding niklas tya' -> 'harding niklas tyu'
+'without you near': 'markus schulz' -> 'departure f markus schulz'
+'without you near': 'markus schulz' -> 'marcus schulz'
+'sublime': 'corsten ferry' -> 'corsten ferry thrillseekers'
+'resolution': 'aaolto' -> 'aalto'
 'black is the colour': '2devine' -> '2devine cara dillon'
 'black is the colour': 'cara devine dillon' -> '2devine cara dillon'
+'black is the colour': '2devine cara dillion' -> '2devine cara dillon'
 'black is the colour': '2 cara devine dillon' -> '2devine cara dillon'
 'black is the colour': '2 cara dillon divine' -> '2devine cara dillon'
 'black is the colour': '2devine' -> 'devine'
 'black is the colour': 'cara devine dillon' -> 'devine'
 'black is the colour': '2 cara devine dillon' -> 'devine'
+'black is the colour': '2devine cara dillion' -> '2devine'
 'black is the colour': '2 cara dillon divine' -> 'divine'
+'black is the colour': '2devine cara dillion' -> 'cara devine dillon'
 'black is the colour': '2 cara devine dillon' -> 'cara devine dillon'
+'black is the colour': '2 cara devine dillon' -> '2devine cara dillion'
 'black is the colour': '2 cara dillon divine' -> '2 cara devine dillon'
-'resolution': 'aaolto' -> 'aalto'
 'second day': 'amnesia jose' -> 'amnesia jose serp'
 'second day': 'error essex v' -> 'error essex'
 'bounce back': 'armin buuren van' -> 'armin buuren klinkenberg roland van'
@@ -71,11 +78,13 @@ fuzzy merges (check):
 'my all': 'amnesia jose mitiska shawn' -> 'amnesia jose mitiskan shawn'
 'incognition': 'ronski speed stoneface terminal' -> 'ronski speed stonface terminal'
 'so many faces': 'above beyond petter unkle' -> 'petter unkle'
+'so many faces': 'above beyond petter unkle' -> 'above beyond'
 'vital spark': 'di govia mirco' -> 'de govia mirco'
 'pagoda': 'harding niklas redshift' -> 'harding nicklas redshift'
 'let me be': 'hanson n parker' -> 'hanson parker'
 'come play perfect': 'boomjinx' -> 'boom jinx'
 'come play perfect': 'boomjinx' -> 'boomjix'
+'zocalo': 'armin buuren dresden gabriel van' -> 'armin dresden gabriel'
 'helsinki scorchin': 'dj super8 tab' -> 'super8 tab'
 'ignite': 'kilinkenberg remy roland' -> 'dj klinkenberg remy roland'
 'ignite': 'remy roland' -> 'dj klinkenberg remy roland'
@@ -87,8 +96,8 @@ fuzzy merges (check):
 'oh yeah': 'yello' -> 'yellow'
 'burning bright': 'lehtola matias' -> 'lehtola mattias'
 'blue sky happiness': 'filteheadz' -> 'filterheadz'
-'wont sleep tonight': 'super8 tab' -> 'dj super8 tab'
 'your loving arms': 'amnesia jose karen overton' -> 'karen overton'
+'wont sleep tonight': 'super8 tab' -> 'dj super8 tab'
 'destination': 'dt8 project' -> 'dt8'
 'louder': 'amnesia jos' -> 'amnesia jose'
 'greece 2000': 'drives' -> 'drives three'
@@ -107,17 +116,22 @@ fuzzy merges (check):
 'touch the sun': 'alex bartlett' -> 'alex bartlet'
 'five five zero': 'isma jerome moldan oliver' -> 'ae isma moldan oliver'
 'falling': 'first state' -> 'anita first kelsey state'
+'soulseeker': 'ronski speed stoneface terminal' -> 'ronski speed stoneface terminal w'
 'ways and means': 'jon obir' -> 'john obir'
+'new york city': 'austin dyk leeds paul starkillers van' -> 'dyk paul van'
 'eternal reminiscence': 'boomjinx' -> 'boom jinx'
+'a tribute to life': 'dennis shepherd' -> 'dennis sheperd'
 'midas touch': 'dan eteson mark stone' -> 'eteson mark'
 'technology': 'brandt sebastian' -> 'brand sebastian'
 'cause you know': 'elevation markus schulz' -> 'markus schulz'
 'cause you know': 'departure f markus schulz' -> 'markus schulz'
 'into the dark': 'corsten ferry' -> 'corsten ferry howard jones'
+'southern sun': 'oakenfold' -> 'oakenfold paul'
 'if you should go': 'armin' -> 'armin buuren van'
 'from dubai with love': 'david newsom' -> 'david newsum'
 'minimal symphony': 'geert huinink riel sied van' -> 'huinink riel van'
 'going wrong': 'armin buuren van' -> 'armin buuren dj shah van'
+'love angles': 'adam rozza white' -> 'adam rozza v white'
 'out of nowhere': 'callaghan john o' -> 'john ocallaghan'
 'again': 'album bobina from newstate spinning' -> 'bobina'
 'again': 'album bobina from invisible newstate touch' -> 'bobina'
@@ -130,8 +144,13 @@ fuzzy merges (check):
 'madness': 'bart classen dave schiemann' -> 'bart claessen david schiemann'
 'these shoulders': 'julie signalrunners thompson' -> 'signalrunners'
 'so much more': 'andy carrie moor skipper' -> 'andy moor'
+'elektra crash': 'ali dj nadia super8 tab' -> '8 ali nadia super tab'
+'cygnes': 'mr sam' -> 'claud9 mr sam'
 'cygnes': 'cloud9 mr sam' -> 'claud9 mr sam'
 'cygnes': 'clau9 mr sam' -> 'claud9 mr sam'
+'cygnes': 'cloud9 mr sam' -> 'mr sam'
+'cygnes': 'clau9 mr sam' -> 'mr sam'
+'stereo love': 'nino santiago' -> 'ni o santiago'
 'as the rush comes': 'dresden gabriel motorcycle present' -> 'motorcycle'
 'black sun': 'dennis shepherd' -> 'dennis sheperd'
 'origin': 'hanegem m6 van william' -> 'hanegem m6 van willem'
@@ -157,3 +176,5 @@ fuzzy merges (check):
 'all around you': '54 aruna cosmic gate myon shane' -> 'aruna cosmic gate myon shane54'
 'viking': 'nilsen orjan' -> 'nilsen rjan'
 'capetown': 'bluestone ilan' -> 'bluestone'
+'must be the love': 'ali arty bt nadia' -> 'arty bt'
+'rada': 'esten kamil' -> 'esten kamil slavix'
